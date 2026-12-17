@@ -362,6 +362,19 @@ NO_F1 = rx(
     r"not (eligible|accept\w*|consider\w*|support\w*)[^.]{0,40}\b(cpt|opt|f-?1)\b",
     r"\b(no|without) (cpt|opt)\b",
 )
+# Statements that rule out OPT/STEM OPT workers too (they need sponsorship "in the future").
+NO_FUTURE_SPONSOR = rx(
+    r"now or in the future", r"currently or in the future", r"at any time in the future",
+    r"authori[sz]ed to work[^.]{0,80}without[^.]{0,40}sponsorship", r"without (the need for )?(current or future |now or future )?(visa |employer )?sponsorship",
+    r"permanent(ly)? (work )?authori[sz]", r"unrestricted (work )?authori[sz]", r"not (eligible|accept\w*|consider\w*)[^.]{0,40}\b(opt|stem opt|ead)\b",
+    r"\b(opt|stem opt|ead)\b[^.]{0,40}not (be )?(eligible|accepted|considered)",
+)
+# Postings that say OPT / STEM OPT / F-1 candidates are welcome.
+OPT_YES = rx(
+    r"\b(stem[- ]opt|opt|cpt|f-?1)\b[^.]{0,50}\b(welcome|accepted|eligible|encouraged|considered|supported)",
+    r"(welcome|accept\w*|consider\w*|support\w*|open to)[^.]{0,40}\b(stem[- ]opt|opt|cpt|f-?1)\b",
+    r"e-?verify[^.]{0,60}stem opt|stem opt[^.]{0,60}e-?verify",
+)
 SPONSOR_YES = rx(
     r"(will|can|does|do|is able to|are able to) (provide |offer )?(visa |h-?1b |immigration )?sponsor(ship)?\b(?! is not)",
     r"(visa |h-?1b )?sponsorship (is )?(available|provided|offered)", r"we sponsor (visas|h-?1b)",
@@ -518,11 +531,14 @@ def evaluate(job: Job, profile: dict, sponsors: SponsorIndex) -> bool:
         return False
     is_intern = job.type == "Internship"
     says_no_sponsor = bool(NO_SPONSOR.search(desc)) or note == "does not offer sponsorship"
+    rules_out_opt = bool(NO_FUTURE_SPONSOR.search(desc))
+    opt_ok = bool(OPT_YES.search(desc)) and not rules_out_opt
     if is_intern:
         if NO_F1.search(desc):
             return False
-    elif says_no_sponsor:
-        return False
+    elif rules_out_opt:
+        return False  # "authorized without sponsorship now or in the future" excludes OPT too
+    # A full-time posting that only says it won't sponsor H-1B still accepts OPT / STEM OPT: keep, tag NO-H1B.
 
     # ---- level
     years = years_required(desc)
@@ -541,9 +557,9 @@ def evaluate(job: Job, profile: dict, sponsors: SponsorIndex) -> bool:
     if CAP_EXEMPT_TEXT.search(desc) or UNIVERSITY.search(job.company) or job.cap_exempt_hint:
         flag = "CAP-EXEMPT"
         detail.append("University or college employer" if UNIVERSITY.search(job.company) else "Posting says cap-exempt")
-    elif is_intern and says_no_sponsor:
+    elif says_no_sponsor:
         flag = "NO-H1B"
-        detail.append("Posting says it won't sponsor H-1B (internship on CPT/OPT still possible)")
+        detail.append("Posting says it won't sponsor H-1B; OPT / STEM OPT work is still possible")
     elif (match or sponsor_text) and everify:
         flag = "SPONSORS + E-VERIFY"
     elif match or sponsor_text:
@@ -559,6 +575,9 @@ def evaluate(job: Job, profile: dict, sponsors: SponsorIndex) -> bool:
             detail.append("Posting says it offers visa sponsorship")
         if everify:
             detail.append("Posting mentions E-Verify")
+    if opt_ok:
+        detail.insert(0, "Posting says OPT / STEM OPT / F-1 candidates are welcome")
+    job.opt_ok = opt_ok
     job.flag = flag
     job.flag_rank = ["CAP-EXEMPT", "SPONSORS + E-VERIFY", "SPONSORS", "E-VERIFY", "UNKNOWN", "NO-H1B"].index(flag)
     job.flag_detail = "; ".join(detail)
@@ -587,8 +606,9 @@ def evaluate(job: Job, profile: dict, sponsors: SponsorIndex) -> bool:
     if job.posted:
         age = (TODAY - date.fromisoformat(job.posted)).days
         fresh = 5 if age <= 7 else 3 if age <= 21 else 1
+    opt_bonus = 5 if opt_ok else 0
     dream = 5 if any(d.lower() in job.company.lower() for d in profile.get("dream_employers", [])) else 0
-    job.score = int(round(min(role_pts + qual_pts + loc_pts + level_pts + fresh + dream, 100)))
+    job.score = int(round(min(role_pts + qual_pts + loc_pts + level_pts + fresh + dream + opt_bonus, 100)))
 
     if years is not None:
         job.notes.append(f"Asks for {years}+ years: your graduate AI/ML projects and enterprise IT years may count")

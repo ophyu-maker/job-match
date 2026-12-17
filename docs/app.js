@@ -44,6 +44,7 @@ const TABS = [
   ["ai", "AI Engineer", (j) => j.group === "ai"],
   ["ml", "ML Engineer", (j) => j.group === "ml"],
   ["intern", "Internships", (j) => j.type === "Internship"],
+  ["opt", "OPT / STEM OPT friendly", (j) => j.opt_ok || j.flag === "CAP-EXEMPT" || j.flag.includes("E-VERIFY")],
   ["cap", "Cap-Exempt & University", (j) => j.flag === "CAP-EXEMPT"],
   ["sponsors", "Sponsors", (j) => j.flag.startsWith("SPONSORS")],
   ["other", "All Other Qualified", (j) => j.group === "other" && j.type !== "Internship" && j.flag !== "CAP-EXEMPT" && !j.flag.startsWith("SPONSORS")],
@@ -80,6 +81,7 @@ function visible(j, ignoreSearch = false) {
 function listFor(tabId) {
   const test = TABS.find((t) => t[0] === tabId)[2];
   const list = jobs.filter((j) => test(j) && visible(j));
+  if (tabId === "opt") return list.sort((a, b) => b.opt_ok - a.opt_ok || a.flag_rank - b.flag_rank || b.score - a.score);
   if (tabId === "top") return list.sort((a, b) => b.score - a.score || a.flag_rank - b.flag_rank);
   return list.sort((a, b) => a.flag_rank - b.flag_rank || b.score - a.score);
 }
@@ -102,6 +104,7 @@ function card(j) {
   const tags = li.querySelector(".tags");
   const tag = (text, cls = "", title = "") => tags.append(el("span", { className: "tag " + cls, textContent: text, title }));
   tag(j.flag, `flag flag-${j.flag_rank}`, j.flag_detail || "No official record found for this employer");
+  if (j.opt_ok) tag("OPT / STEM OPT OK", "flag flag-0", "The posting says OPT / STEM OPT / F-1 candidates are welcome");
   if (j.enrollment_check) tag("ENROLLMENT CHECK", "warn", j.enrollment_check);
   if (j.timing) tag("TIMING", "warn", j.timing);
   tag(j.type);

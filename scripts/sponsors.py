@@ -1,7 +1,11 @@
 """H-1B sponsor lookup built from the U.S. Department of Labor's LCA disclosure data.
 
-Build or refresh the index (run monthly by .github/workflows/update-sponsors.yml):
-    python scripts/sponsors.py
+Build or refresh the index:
+    python scripts/sponsors.py                         # try downloading from dol.gov
+    python scripts/sponsors.py LCA_Disclosure_Data_FY2026_Q4.xlsx ...   # files downloaded by hand
+
+dol.gov refuses requests from GitHub's servers, so the files usually have to be downloaded by hand from
+https://www.dol.gov/agencies/eta/foreign-labor/performance (LCA Program, Disclosure Data).
 
 It downloads the latest quarterly LCA disclosure files from dol.gov, keeps certified H-1B
 applications, and writes data/h1b_sponsors.json: {normalized employer name: [name as filed, count]}.
@@ -101,10 +105,16 @@ def download_latest(max_files: int = 4) -> list[tuple[str, bytes]]:
     return found
 
 
-def build() -> int:
+def build(paths: list[str]) -> int:
     from python_calamine import CalamineWorkbook
 
-    files = download_latest()
+    if paths:  # files downloaded by hand from DOL (dol.gov blocks GitHub's servers)
+        files = []
+        for p in paths:
+            m = re.search(r"FY(\d{4})_Q(\d)", p)
+            files.append((f"FY{m.group(1)} Q{m.group(2)}" if m else Path(p).stem, Path(p).read_bytes()))
+    else:
+        files = download_latest()
     if not files:
         print("No LCA disclosure files found; keeping the existing index.")
         return 1
@@ -135,4 +145,4 @@ def build() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(build())
+    sys.exit(build(sys.argv[1:]))

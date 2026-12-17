@@ -1,13 +1,9 @@
 name: Update H-1B sponsor list
 
 # Rebuilds data/h1b_sponsors.json from the Department of Labor's quarterly LCA disclosure data.
+# dol.gov currently refuses GitHub's servers, so this only runs when started by hand.
 on:
-  schedule:
-    - cron: "0 9 5 * *"   # 5th of each month
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [scripts/sponsors.py]
 
 permissions:
   contents: write
