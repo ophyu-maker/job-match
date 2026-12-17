@@ -1,34 +1,11 @@
 {
- "updated": "2026-12-17T21:41+00:00",
- "scanned": 17295,
+ "updated": "2026-12-17T21:44+00:00",
+ "scanned": 17270,
  "sponsor_data": "",
  "failed_sources": [
-  "workday:nvidia: HTTPError",
-  "workday:workday: HTTPError",
-  "workday:adobe: HTTPError",
-  "workday:intel: HTTPError",
-  "workday:cisco: HTTPError",
-  "workday:bah: HTTPError",
-  "workday:accenture: HTTPError",
-  "workday:guidehouse: HTTPError",
-  "workday:pwc: HTTPError",
-  "workday:mastercard: HTTPError",
-  "workday:visa: HTTPError",
-  "workday:freddiemac: HTTPError",
-  "workday:thomsonreuters: HTTPError",
-  "workday:tmobile: HTTPError",
-  "workday:comcast: HTTPError",
-  "workday:morganstanley: HTTPError",
-  "workday:umd: HTTPError",
-  "workday:uva: HTTPError",
-  "workday:american: HTTPError",
-  "workday:cmu: HTTPError",
-  "workday:usc: HTTPError",
-  "workday:uchicago: HTTPError",
-  "workday:osu: HTTPError",
-  "workday:psu: HTTPError",
-  "workday:utaustin: HTTPError",
-  "workday:rochester: HTTPError"
+  "workday:humana: HTTPError",
+  "workday:howard: HTTPError",
+  "workday:northeastern: HTTPError"
  ],
  "jobs": [
   {
@@ -67,7 +44,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer 4 (Gen AI Platform Services: Agentic Systems)",
@@ -105,7 +83,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Mid-Market Enterprise",
@@ -139,7 +118,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Master's Machine Learning Engineer, Intern",
@@ -175,7 +155,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)",
@@ -204,7 +185,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Partner Applied AI Engineer ",
@@ -239,7 +221,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Enterprise",
@@ -274,7 +257,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Codex Core Agent",
@@ -308,7 +292,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed AI Engineer",
@@ -340,7 +325,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Distinguished Agentic AI Engineer",
@@ -372,7 +358,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer",
@@ -404,7 +391,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)",
@@ -442,7 +430,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer 5 (FM Hosting, LLM Inference)",
@@ -480,7 +469,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Engineer",
@@ -508,7 +498,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI & ML Engineer",
@@ -536,7 +527,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer Entry Level",
@@ -564,7 +556,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer Intern",
@@ -594,7 +587,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer Intern",
@@ -624,7 +618,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer",
@@ -652,7 +647,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Full Stack AI Engineer",
@@ -683,7 +679,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer",
@@ -711,7 +708,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer, Core Experimentation",
@@ -746,7 +744,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Internship - Search Machine Learning Engineer",
@@ -780,7 +779,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Cyber Partner Applied AI Architect",
@@ -813,51 +813,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Associate AI Engineer",
-   "company": "Northeastern University",
-   "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Associate-AI-Engineer_R141445",
-   "locations": [
-    "Boston, MA (Main Campus)"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-11-23",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$87,785.00 - $123,998.75",
-   "score": 81,
-   "group": "ai",
-   "flag": "CAP-EXEMPT",
-   "flag_detail": "University or college employer",
-   "flag_rank": 0,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [
-    "python",
-    "sql",
-    "pytorch",
-    "machine learning",
-    "nlp",
-    "llm",
-    "prompt engineering",
-    "evaluation",
-    "statistics",
-    "data visualization",
-    "rest api",
-    "testing",
-    "bachelor's"
-   ],
-   "gaps": [
-    "fine-tuning",
-    "airflow",
-    "mlops"
-   ],
-   "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Beneficial Deployments (Non-Profits)",
@@ -888,7 +845,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect",
@@ -922,7 +880,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Partner Applied AI Engineer, Oracle and Cloud ISV",
@@ -955,7 +914,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer",
@@ -987,7 +947,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
@@ -1017,7 +978,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer, Internal Tools",
@@ -1050,7 +1012,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Cyber Specialist ",
@@ -1081,7 +1044,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Healthcare & Life Sciences",
@@ -1115,7 +1079,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Perplexity Computer",
@@ -1146,7 +1111,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Plugins",
@@ -1180,7 +1146,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Cyber",
@@ -1215,7 +1182,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Startups",
@@ -1250,7 +1218,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Digital Natives",
@@ -1284,7 +1253,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect",
@@ -1318,7 +1288,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer",
@@ -1353,7 +1324,8 @@
     "fine-tuning"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Enterprise ",
@@ -1387,7 +1359,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Intern",
@@ -1417,7 +1390,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineering & AI Intern",
@@ -1447,7 +1421,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data & AI Intern",
@@ -1478,7 +1453,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Agentic AI Intern - AI for Drug Discovery",
@@ -1508,7 +1484,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer",
@@ -1536,7 +1513,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Junior Data & AI Engineer",
@@ -1564,7 +1542,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer",
@@ -1592,7 +1571,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Research Intern (Summer 2027)",
@@ -1627,7 +1607,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Fullstack",
@@ -1664,7 +1645,8 @@
     "react"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Strategic Projects Lead, Generative AI",
@@ -1699,7 +1681,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed AI Engineer",
@@ -1737,7 +1720,8 @@
     "kubernetes"
    ],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
@@ -1776,7 +1760,8 @@
     "spark"
    ],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "AI Intern",
@@ -1806,7 +1791,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "HR Operations & AI Intern",
@@ -1838,7 +1824,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Intern",
@@ -1868,7 +1855,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Labs Rotational Fellowship, Emerging Talent",
@@ -1905,7 +1893,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Partner Applied AI Engineer, Google Cloud ",
@@ -1943,7 +1932,8 @@
     "kubernetes"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Associate, Office of the CEO",
@@ -1976,7 +1966,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Labs Summer Internship, Emerging Talent",
@@ -2011,7 +2002,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Junior AI Engineer Intern",
@@ -2041,7 +2033,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineering Co-op",
@@ -2071,7 +2064,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer New Grad",
@@ -2099,7 +2093,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Associate, Data Scientist - US Card",
@@ -2131,7 +2126,8 @@
    "notes": [
     "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineering Intern",
@@ -2161,7 +2157,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer Intern",
@@ -2191,7 +2188,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Policy Development, Technical AI Governance",
@@ -2219,7 +2217,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer Intern",
@@ -2249,7 +2248,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer Intern",
@@ -2279,7 +2279,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineering Intern - IntentCX AI Agents Team",
@@ -2309,7 +2310,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineering Co-op Intern",
@@ -2339,7 +2341,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "College Intern - AI Engineering",
@@ -2374,7 +2377,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Science Co-op - Agentic Personalization",
@@ -2404,7 +2408,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "College Intern - AI Engineering",
@@ -2439,7 +2444,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Associate AI/ML Engineer",
@@ -2467,7 +2473,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
@@ -2495,7 +2502,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer, New Grad - Warp Speed",
@@ -2523,7 +2531,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
@@ -2553,7 +2562,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer, Internship - US Government",
@@ -2581,7 +2591,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer, Internship - US Government",
@@ -2609,7 +2620,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist, Forward Deployed Engineering",
@@ -2640,7 +2652,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
@@ -2675,7 +2688,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
@@ -2710,7 +2724,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -2740,7 +2755,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -2772,7 +2788,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Intern - HR CDAO",
@@ -2802,7 +2819,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Commercial",
@@ -2836,7 +2854,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Democratic Partnerships ",
@@ -2868,7 +2887,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Recruiter, Applied AI",
@@ -2901,7 +2921,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Public Sector (State & Local Government)",
@@ -2934,7 +2955,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Public Sector (Federal Civilan)",
@@ -2967,7 +2989,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Startups (Physical AI)",
@@ -3000,7 +3023,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer, Implicit Signals",
@@ -3034,7 +3058,8 @@
     "fine-tuning"
    ],
    "notes": [],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Startups",
@@ -3067,7 +3092,8 @@
    "notes": [
     "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Enterprise Tech",
@@ -3100,7 +3126,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Frontier Agents Engineer (Applied AI)",
@@ -3130,7 +3157,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer, Sign in with ChatGPT",
@@ -3164,7 +3192,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Partnerships ",
@@ -3196,7 +3225,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Commercial",
@@ -3229,7 +3259,8 @@
    "notes": [
     "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect- West ",
@@ -3262,7 +3293,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer",
@@ -3297,7 +3329,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Industries",
@@ -3330,7 +3363,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning & AI Intern",
@@ -3360,7 +3394,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning & AI Intern",
@@ -3390,7 +3425,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Analytics and AI Intern - Cloud Applications",
@@ -3420,7 +3456,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Engineering Automation and AI Intern",
@@ -3450,7 +3487,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "GenAI & Automation Intern",
@@ -3480,7 +3518,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Cyber Healthcare ",
@@ -3514,7 +3553,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Agentic AI Intern",
@@ -3544,7 +3584,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
@@ -3574,7 +3615,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer - Go To Market",
@@ -3617,7 +3659,8 @@
     "azure"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer Intern",
@@ -3647,7 +3690,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Edge AI Engineer Intern",
@@ -3677,7 +3721,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineering Intern",
@@ -3707,7 +3752,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "IT AI Engineering Intern",
@@ -3737,7 +3783,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Associate AI Engineer",
@@ -3765,7 +3812,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Engineer 1",
@@ -3793,7 +3841,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Agentic AI Engineer Intern - Summer 2027",
@@ -3825,7 +3874,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Science & AI Engineer Intern",
@@ -3855,7 +3905,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "AI Deployment Strategist ",
@@ -3886,7 +3937,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Advanced AI Engineer",
@@ -3914,7 +3966,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer Intern",
@@ -3944,7 +3997,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Junior AI Engineer",
@@ -3972,7 +4026,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer New Grad - AI/ML and Agent Harnessing",
@@ -4000,7 +4055,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer 3, Agentic Integrations",
@@ -4030,7 +4086,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Enforcement Analyst, Agentic Alignment",
@@ -4059,7 +4116,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Infrastructure Engineer, Safeguards Research",
@@ -4087,7 +4145,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Research Engineer, Machine Learning (RL Velocity)",
@@ -4117,7 +4176,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Researcher, Safety Training Evals",
@@ -4146,7 +4206,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Compiler Engineer - Machine Learning Engineering",
@@ -4177,7 +4238,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "ML Engineer",
@@ -4205,7 +4267,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Partner Applied AI Engineer, AWS ",
@@ -4236,7 +4299,8 @@
     "aws"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Quality & Operations Lead, Gen AI",
@@ -4272,7 +4336,8 @@
    "notes": [
     "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer, Assistance Engineering",
@@ -4310,7 +4375,8 @@
     "reinforcement learning"
    ],
    "notes": [],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Data Analytics and GenAI Intern",
@@ -4340,7 +4406,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Analytics and Generative AI Intern",
@@ -4370,7 +4437,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Intern",
@@ -4400,7 +4468,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Intern",
@@ -4430,7 +4499,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
@@ -4460,7 +4530,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Spatial AI Intern",
@@ -4491,7 +4562,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Intern",
@@ -4521,7 +4593,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Fuels and Energy Data and AI Intern",
@@ -4551,7 +4624,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Distinguished Forward Deployed AI Engineer",
@@ -4599,7 +4673,8 @@
     "kubernetes"
    ],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Supply Chain Data & AI Intern",
@@ -4629,7 +4704,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Intern - RAG & Agents",
@@ -4659,7 +4735,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Product Development AI Intern",
@@ -4689,7 +4766,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer Intern",
@@ -4719,7 +4797,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
@@ -4747,7 +4826,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Engineer & Applied Researcher - Early Stage Projects",
@@ -4775,7 +4855,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Engineer",
@@ -4804,7 +4885,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Engineer Intern - Generative AI",
@@ -4834,7 +4916,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Engineer Intern",
@@ -4864,7 +4947,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer/Consultant Intern",
@@ -4894,7 +4978,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data AI Engineer Intern",
@@ -4925,7 +5010,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer",
@@ -4953,7 +5039,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Junior AI Engineer",
@@ -4981,7 +5068,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Agentic AI Engineer Intern",
@@ -5013,7 +5101,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer Intern",
@@ -5044,7 +5133,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer, Backend, AI Ventures",
@@ -5073,7 +5163,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer, Backend, AI Spend Management",
@@ -5102,7 +5193,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Professor of Analytics and AI",
@@ -5131,7 +5223,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Enterprise AI Development Strategist",
@@ -5163,7 +5256,8 @@
    "notes": [
     "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer, Monetization AI/ML",
@@ -5198,7 +5292,8 @@
     "fine-tuning"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Infrastructure Operations, Demand Planning",
@@ -5227,7 +5322,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer, Forward Deployed, AI Solutions",
@@ -5262,7 +5358,8 @@
     "rag"
    ],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Product Strategy and Corporate Development Lead, AI",
@@ -5290,7 +5387,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Support Engineer, AI & Automations",
@@ -5321,7 +5419,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI/ML Research Solutions Intern",
@@ -5351,7 +5450,37 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Applied AI Architect, Enterprise",
+   "company": "Notion",
+   "url": "https://jobs.ashbyhq.com/notion/f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
+   "locations": [
+    "San Francisco, California",
+    "New York, New York",
+    "Remote"
+   ],
+   "source": "Ashby",
+   "type": "Full-time",
+   "posted": "2026-12-17",
+   "terms": [],
+   "work_mode": "Hybrid",
+   "salary": "$250,000 - $310,000 per year",
+   "score": 72,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Level not stated",
+   "met": [],
+   "gaps": [],
+   "notes": [],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/Machine Learning Engineering Intern",
@@ -5381,7 +5510,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -5411,7 +5541,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer – Early Career",
@@ -5439,7 +5570,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -5471,7 +5603,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Project Intern - Global Monetization Product and Technology",
@@ -5501,7 +5634,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
@@ -5531,7 +5665,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Research Intern",
@@ -5563,7 +5698,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "ADAS Perception & Machine Learning Engineering Intern",
@@ -5593,7 +5729,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Risk Discovery Analyst, Agentic Risks",
@@ -5632,7 +5769,8 @@
    "notes": [
     "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Solutions Engineer",
@@ -5670,7 +5808,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed AI Engineer",
@@ -5721,7 +5860,8 @@
     "kubernetes"
    ],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE), Financial Services- NYC",
@@ -5754,7 +5894,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer",
@@ -5786,7 +5927,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Research Engineer, Post-Training Model Evaluations",
@@ -5819,7 +5961,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer, Internship - US Government",
@@ -5847,7 +5990,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Enablement Engineer - Customer Success",
@@ -5877,7 +6021,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer - Warp Speed",
@@ -5907,7 +6052,8 @@
    "notes": [
     "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Enablement Engineer - Customer Success",
@@ -5937,7 +6083,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer",
@@ -5968,7 +6115,8 @@
    "notes": [
     "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Scientist - Frontier Research, AI for Drug Discovery",
@@ -5996,7 +6144,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer",
@@ -6030,7 +6179,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Applied Scientist - Machine Learning",
@@ -6058,7 +6208,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Agentic AI Solutions Intern",
@@ -6088,7 +6239,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Intern",
@@ -6119,7 +6271,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect, Industries",
@@ -6153,7 +6306,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Intern - Vehicle Infotainment - Summer 2027",
@@ -6183,7 +6337,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Intern",
@@ -6213,7 +6368,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed AI Engineer",
@@ -6259,7 +6415,8 @@
     "kubernetes"
    ],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "AI Intern",
@@ -6291,7 +6448,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Science Generative AI Intern",
@@ -6325,7 +6483,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Robotics & Physical AI Intern",
@@ -6355,7 +6514,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Full Stack Engineer 4- People Tech- GenAI & Agentic Systems (LangChain, LangGraph)",
@@ -6394,7 +6554,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
@@ -6424,7 +6585,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
@@ -6456,7 +6618,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -6487,7 +6650,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion",
@@ -6517,7 +6681,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
@@ -6547,7 +6712,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -6577,7 +6743,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Intern",
@@ -6607,7 +6774,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer",
@@ -6635,7 +6803,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer - Machine Learning Engineering",
@@ -6663,7 +6832,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -6693,7 +6863,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer New Grad",
@@ -6721,7 +6892,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
@@ -6755,7 +6927,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Applied Machine Learning Intern - Applied Machine Learning",
@@ -6785,7 +6958,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -6816,7 +6990,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI and Analytics Intern",
@@ -6847,7 +7022,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "ML Engineer Intern",
@@ -6877,7 +7053,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer 3, Agentic Integrations",
@@ -6907,7 +7084,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Engineer, Agentic Systems",
@@ -6941,7 +7119,8 @@
     "fine-tuning"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Adoption Specialist - Infrastructure & Agentic ",
@@ -6982,7 +7161,8 @@
     "kubernetes"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applied AI Architect",
@@ -7024,7 +7204,8 @@
     "azure"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Systems Engineer, Codex Agents",
@@ -7062,7 +7243,8 @@
     "rust"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer - Machine Learning",
@@ -7096,7 +7278,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "AI Field Developer",
@@ -7124,7 +7307,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Generalist AI Trainer - Visual Evaluator",
@@ -7152,7 +7336,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Associate AI Software Engineer",
@@ -7180,7 +7365,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Healthcare Operations Intern",
@@ -7210,7 +7396,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Junior AI Product Engineer",
@@ -7238,7 +7425,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Native Engineer - Technology",
@@ -7280,7 +7468,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Data Scientist Intern",
@@ -7310,7 +7499,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "AI Builder Intern",
@@ -7340,7 +7530,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Development Intern - Analytics & AI",
@@ -7370,7 +7561,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer - AI Expert",
@@ -7398,7 +7590,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Full Stack Software Engineer - Sovereign AI Platform",
@@ -7431,7 +7624,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE), Legal-SF",
@@ -7463,7 +7657,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning/Artificial Intelligence Scientist Intern",
@@ -7495,7 +7690,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "AI Engineer",
@@ -7532,7 +7728,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Post-Doctoral AI Researcher (2 year Fixed-Term)",
@@ -7574,7 +7771,8 @@
    "notes": [
     "Mentions a PhD: check whether it's required or only preferred"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Resident - Human Centered Machine Learning",
@@ -7604,7 +7802,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Resident - Machine Intelligence Neural Design",
@@ -7634,7 +7833,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Resident - Multimodal Intelligence",
@@ -7664,7 +7864,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Resident - Machine Learning Research",
@@ -7692,7 +7893,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Research Intern",
@@ -7723,7 +7925,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Entry-Level Research Engineer - AI/ML Assurance",
@@ -7751,7 +7954,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Generative AI Software Engineer Intern",
@@ -7781,7 +7985,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist Entry Level - LLMs for Fraud Detection",
@@ -7809,7 +8014,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Artificial Intelligence/Machine Learning Engineer Intern - Search and Recommender Systems",
@@ -7839,7 +8045,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -7869,7 +8076,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist, Integrity",
@@ -7904,7 +8112,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer Intern",
@@ -7934,7 +8143,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Assistant Professor of Data Science",
@@ -7963,7 +8173,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist, Analytics Enablement",
@@ -7994,7 +8205,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Product Data Scientist - Youth, Families and Learning",
@@ -8026,7 +8238,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Commercial Legal Specialist, Technical AI Implementation",
@@ -8059,7 +8272,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist, Safety",
@@ -8093,7 +8307,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist, Core Experimentation ",
@@ -8124,7 +8339,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Product Strategy and Corporate Development Lead, AI",
@@ -8152,7 +8368,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer - AI Platforms",
@@ -8182,7 +8399,8 @@
    "notes": [
     "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer - AI Product",
@@ -8213,7 +8431,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Account Executive, AI Native",
@@ -8243,7 +8462,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Growth Account Executive, AI Native",
@@ -8273,7 +8493,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Science Intern (2027 Start)",
@@ -8307,7 +8528,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Full-stack Engineer 4, Agentic Orchestration",
@@ -8345,7 +8567,8 @@
    "notes": [
     "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist Product, Corporate Strategy",
@@ -8379,7 +8602,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Full Stack AI Developer Intern",
@@ -8409,7 +8633,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Builder New Grad - Emerging Talent",
@@ -8439,7 +8664,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Software Engineer Intern",
@@ -8470,7 +8696,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Corporate Growth AI & Data Intelligence Intern",
@@ -8500,7 +8727,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Deployment Analyst",
@@ -8528,7 +8756,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer Intern - CoreAI",
@@ -8560,7 +8789,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer Intern - AI",
@@ -8590,7 +8820,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Intern on Generative and Protective AI for Content Creation",
@@ -8627,7 +8858,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Engineer Intern - AI Enablement",
@@ -8657,7 +8889,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Internship - Human AI Systems",
@@ -8688,7 +8921,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Development Intern",
@@ -8718,7 +8952,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Automation Intern",
@@ -8751,7 +8986,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI & Computer Vision Intern",
@@ -8781,7 +9017,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Artificial Intelligence and Complex Systems Intern",
@@ -8811,7 +9048,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Full-Stack Software Engineer, (Forward Deployed), GPS",
@@ -8843,7 +9081,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE), Life Sciences - NYC",
@@ -8878,7 +9117,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE) - NYC",
@@ -8912,7 +9152,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE), Cyber - NYC",
@@ -8946,7 +9187,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Deployment Lead, Forward Deployed Engineering (FDE) - Platform",
@@ -8979,7 +9221,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer, Forward Deployed, Enterprise Product",
@@ -9011,7 +9254,8 @@
    "notes": [
     "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Applied Data Scientist, Personalization & Machine Learning",
@@ -9046,7 +9290,8 @@
     "dbt"
    ],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE) - Seattle",
@@ -9080,7 +9325,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE) - SF",
@@ -9114,7 +9360,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Architect",
@@ -9149,7 +9396,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Engineer, API Multicloud",
@@ -9190,7 +9438,8 @@
    "notes": [
     "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer",
@@ -9224,7 +9473,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer",
@@ -9255,7 +9505,8 @@
    "notes": [
     "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer, Privy",
@@ -9287,7 +9538,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer, GTM, AMER",
@@ -9327,7 +9579,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Software Engineer Intern - Information Security",
@@ -9357,7 +9610,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Networking and Machine Learning Research Intern",
@@ -9387,7 +9641,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "AI and Machine Learning Resident - Siri Speech",
@@ -9415,7 +9670,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer Intern - Agentic Robotics",
@@ -9445,7 +9701,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Agentic Software Engineer",
@@ -9473,7 +9730,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Research Intern",
@@ -9503,7 +9761,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Agentic AI Graduate Intern - Data Science & Analytics",
@@ -9533,7 +9792,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer, Agentic Platform",
@@ -9561,7 +9821,8 @@
    "met": [],
    "gaps": [],
    "notes": [],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Scientist Intern - AI for Drug Discovery - AIDD",
@@ -9591,7 +9852,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "2027 Summer Intern - Agentic AI for Drug Discovery",
@@ -9621,7 +9883,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer - AWS SDE Early Career",
@@ -9652,7 +9915,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer – Software Engineer Early Career",
@@ -9681,7 +9945,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "LLM Inference Acceleration Architecture Intern - Moe & Attention-FFN Disaggregation",
@@ -9711,7 +9976,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Product Management MBA Intern - GenAI Data Strategy",
@@ -9743,7 +10009,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Specialist Solutions Architect - AWS Infrastructure & AI Platform",
@@ -9780,7 +10047,8 @@
     "aws"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Specialist Solutions Architect - Azure Infrastructure & AI Platform",
@@ -9817,7 +10085,8 @@
     "azure"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Summer 2027 Intern - AI Research",
@@ -9852,7 +10121,8 @@
     "reinforcement learning"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Infrastructure Software Engineer, Enterprise GenAI",
@@ -9890,7 +10160,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "2027 - AI and People Transformation Intern, NYC",
@@ -9923,37 +10194,8 @@
     "azure"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Library Systems and AI Infrastructure Administrator",
-   "company": "Northeastern University",
-   "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Library-Systems-and-AI-Infrastructure-Administrator_R143300",
-   "locations": [
-    "Boston, MA (Main Campus)"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-01",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$87,785.00 - $123,998.75",
-   "score": 65,
-   "group": "other",
-   "flag": "CAP-EXEMPT",
-   "flag_detail": "University or college employer",
-   "flag_rank": 0,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Mid-level: check requirements",
-   "met": [
-    "bachelor's"
-   ],
-   "gaps": [],
-   "notes": [
-    "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Data Contributor",
@@ -9982,7 +10224,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI and Automation Intern",
@@ -10012,7 +10255,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Product Engineer",
@@ -10041,7 +10285,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Safety Residency — Scale Labs Preparedness & Policy (SLPreP)",
@@ -10076,7 +10321,8 @@
     "fine-tuning"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Engineer, AI for Chip Design",
@@ -10108,7 +10354,8 @@
     "reinforcement learning"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Engineer, Machine Learning (Reinforcement Learning) ",
@@ -10151,7 +10398,8 @@
     "kubernetes"
    ],
    "notes": [],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Data & AI Governance Analyst Intern",
@@ -10181,7 +10429,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AIML Resident - Proactive AI",
@@ -10211,7 +10460,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Scientist - Recursive Self-Improvement",
@@ -10244,7 +10494,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Research Engineer Intern",
@@ -10274,7 +10525,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Product Innovation Intern",
@@ -10304,7 +10556,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "2027 Summer Intern - AI Biology & Translation",
@@ -10334,7 +10587,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Intern - Efficient AI",
@@ -10364,7 +10618,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Research & Engineering Intern",
@@ -10394,7 +10649,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Developer Intern",
@@ -10424,7 +10680,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Casino Marketing Analytics & AI Automation Intern",
@@ -10457,7 +10714,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI & Analytics Intern",
@@ -10487,7 +10745,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Automation Intern",
@@ -10518,7 +10777,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Master's Level Intern - Data Science & AI",
@@ -10548,7 +10808,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Research Intern - AI GPU Optimization for Inference",
@@ -10578,7 +10839,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
@@ -10608,7 +10870,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Product Quality & Innovation Intern",
@@ -10638,7 +10901,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Junior Data Scientist",
@@ -10666,7 +10930,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "AI Deep Learning and Image Processing Engineer",
@@ -10694,7 +10959,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Construction Technology Specialist - AI Researcher",
@@ -10722,7 +10988,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Innovator",
@@ -10750,7 +11017,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI & Business Systems Development Intern",
@@ -10780,7 +11048,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Development and Testing Intern 2-3",
@@ -10810,7 +11079,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Physical-AI Research Intern",
@@ -10840,7 +11110,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data & AI Analyst Intern",
@@ -10870,7 +11141,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Engineer Intern - Cloud Data Platform - ML & AI",
@@ -10900,7 +11172,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "GIS AI Data Engineer Co-op",
@@ -10930,7 +11203,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist",
@@ -10959,7 +11233,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer Intern - Enterprise AI",
@@ -10989,7 +11264,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Applications Engineer Intern - AI",
@@ -11019,7 +11295,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer Intern - AI Experience Team",
@@ -11049,7 +11326,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Research Intern",
@@ -11080,7 +11358,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Researcher New Grad",
@@ -11109,7 +11388,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Edge AI / Smart Sensors Intern",
@@ -11139,7 +11419,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Process Development AI & Data Science Engineer Intern",
@@ -11169,7 +11450,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "AI Integration Intern",
@@ -11199,7 +11481,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "2027 Summer Intern - Multimodal AI - Lab Automation",
@@ -11229,7 +11512,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Intern - AI Agent Evaluation and Generation",
@@ -11261,7 +11545,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Associate AI Software Engineer",
@@ -11289,7 +11574,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Context Engineer",
@@ -11317,7 +11603,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Research Engineer Intern - AI Agent Security",
@@ -11347,7 +11634,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
@@ -11377,7 +11665,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Audio Machine Learning Research Intern - Summer 2027",
@@ -11407,7 +11696,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist, Experimentation Partnerships",
@@ -11440,7 +11730,8 @@
     "spark"
    ],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning for Molecule Design Intern",
@@ -11470,7 +11761,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern",
@@ -11500,7 +11792,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning and Genomics Intern",
@@ -11530,7 +11823,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Research Engineer Intern - Kilby Labs",
@@ -11560,7 +11854,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer, Production Technology",
@@ -11593,7 +11888,8 @@
    "notes": [
     "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Research Intern - Machine Learning for Biology and Healthcare",
@@ -11623,7 +11919,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation",
@@ -11653,45 +11950,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "ML Performance Engineer, Agentic Systems and Physical AI",
-   "company": "Northeastern University",
-   "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/ML-Performance-Engineer--Agentic-Systems-and-Physical-AI_R143498",
-   "locations": [
-    "Boston, MA (Main Campus)"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-11-25",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$76,335.00 - $107,823.75",
-   "score": 64,
-   "group": "ai",
-   "flag": "CAP-EXEMPT",
-   "flag_detail": "University or college employer",
-   "flag_rank": 0,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Level not stated",
-   "met": [
-    "machine learning",
-    "deep learning",
-    "llm",
-    "ai agents",
-    "data analysis",
-    "master's"
-   ],
-   "gaps": [
-    "computer vision",
-    "rag"
-   ],
-   "notes": [
-    "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Junior Forward Deployed Engineer",
@@ -11719,7 +11979,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer",
@@ -11747,7 +12008,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer",
@@ -11775,7 +12037,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration",
@@ -11805,7 +12068,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI/ML Software Engineer Graduate Intern - AI/CAD Integration",
@@ -11835,7 +12099,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Analog IC Design Engineer Intern - AI/ML",
@@ -11865,7 +12130,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Specialist Solutions Architect - AI/ML (Healthcare & Life Sciences)",
@@ -11908,7 +12174,8 @@
    "notes": [
     "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Applied Scientist",
@@ -11950,7 +12217,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Science Consultant",
@@ -11991,7 +12259,8 @@
     "gcp"
    ],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer New Grad",
@@ -12019,7 +12288,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Software Engineer – Early Career",
@@ -12047,7 +12317,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist, Marketing",
@@ -12079,7 +12350,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist, Preparedness",
@@ -12109,7 +12381,8 @@
    ],
    "gaps": [],
    "notes": [],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer, Cooperative AI",
@@ -12140,7 +12413,8 @@
    "notes": [
     "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Network Operations Engineer, AI Networking",
@@ -12171,7 +12445,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineer, AI for Chip Design",
@@ -12205,7 +12480,8 @@
     "docker"
    ],
    "notes": [],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Transformation Leader",
@@ -12236,7 +12512,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Recruiter, AI Research",
@@ -12269,7 +12546,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
@@ -12300,7 +12578,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "AI & Business Process Improvement Intern",
@@ -12330,7 +12609,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Park Intern - ML AI Motor Controls Algorithm",
@@ -12360,7 +12640,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Legal AI Enablement Intern",
@@ -12390,7 +12671,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Wireless Connectivity & AI Incubation Research Intern",
@@ -12420,7 +12702,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Science Intern",
@@ -12450,7 +12733,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
@@ -12480,7 +12764,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering",
@@ -12509,7 +12794,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Development Intern - Data Services",
@@ -12539,7 +12825,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI and Business Analytics Intern",
@@ -12569,7 +12856,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Programmer Analyst - Marketing Analytics - Entry-level data scientist",
@@ -12597,7 +12885,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "AI & Digital Tools Intern - Fluids Product Development",
@@ -12627,7 +12916,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Product Management Intern - AI Experiences Team",
@@ -12657,7 +12947,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Science Intern",
@@ -12687,7 +12978,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Spatial Omics Data Platform & AI Agents Intern",
@@ -12718,7 +13010,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Software Engineering - CoreAI",
@@ -12746,7 +13039,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research and Development Graduate Programme - R&D - Data Sciences & AI",
@@ -12774,7 +13068,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Researcher - AI for Science",
@@ -12802,7 +13097,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Intern - AI System Architecture Modeling and Performance",
@@ -12833,7 +13129,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Acceleration Engineering Intern",
@@ -12863,7 +13160,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Developer Intern - Finance",
@@ -12893,7 +13191,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "IT Intern - AI Center of Excellence",
@@ -12923,7 +13222,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
@@ -12953,7 +13253,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Software Engineer Intern",
@@ -12983,7 +13284,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Associate Commercial Data Scientist Intern",
@@ -13013,7 +13315,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Engineer Data Science",
@@ -13041,7 +13344,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "AI Research Intern",
@@ -13071,7 +13375,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Wireless Research Intern",
@@ -13101,7 +13406,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Automation Developer",
@@ -13129,7 +13435,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Model & AI Risk Management Intern",
@@ -13159,7 +13466,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist",
@@ -13189,7 +13497,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Data Scientist Junior",
@@ -13218,7 +13527,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science resume"
+   "resume": "Data Science resume",
+   "opt_ok": false
   },
   {
    "title": "Systems Engineer Intern - Edge AI",
@@ -13248,7 +13558,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Engineering AI Analytics for Robotics Intern",
@@ -13278,7 +13589,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI & Computational Science Intern",
@@ -13308,7 +13620,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "AI Software Engineer Intern",
@@ -13338,7 +13651,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Engineer Intern - Human-AI Systems",
@@ -13368,7 +13682,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "UAS Automation & AI Specialist - Drone Program",
@@ -13396,7 +13711,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
@@ -13426,7 +13742,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Machine Learning Researcher - Seismic Foundation Models",
@@ -13454,7 +13771,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume"
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
   },
   {
    "title": "Artificial Intelligence Intern",
@@ -13484,7 +13802,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
@@ -13515,7 +13834,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Architecture Research Engineer Intern - Agentic AI Workload Characterization",
@@ -13545,7 +13865,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Robotics Intern - Agentic Robotics",
@@ -13575,7 +13896,8 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume"
+   "resume": "AI Engineer resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE), Life Sciences - SF",
@@ -13609,7 +13931,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   },
   {
    "title": "Forward Deployed Engineer (FDE), Cyber - SF",
@@ -13641,7 +13964,8 @@
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "Forward-deployed / FDSE resume",
+   "opt_ok": false
   }
  ]
 }
