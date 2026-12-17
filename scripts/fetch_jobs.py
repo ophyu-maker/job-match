@@ -61,6 +61,7 @@ class Job:
     gaps: list[str] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)
     resume: str = ""
+    opt_ok: bool = False
 
 
 # ================================================================ fetching
