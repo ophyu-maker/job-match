@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:49+00:00",
+ "updated": "2026-12-17T20:50+00:00",
  "scanned": 17216,
  "failed_sources": [],
  "jobs": [
@@ -150,29 +150,6 @@
    "title": "Applied AI Engineer, Mid-Market Enterprise",
    "company": "Openai",
    "url": "https://jobs.ashbyhq.com/openai/1af2996f-046c-466f-bf35-4b13da116af4",
-   "locations": [
-    "San Francisco",
-    "New York City",
-    "US - Remote",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-24",
-   "terms": [],
-   "sponsorship": "",
-   "score": 86,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer, Mid-Market Enterprise",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/f568de05-d557-4e70-aa12-256c637c7ef5",
    "locations": [
     "San Francisco",
     "New York City",
@@ -3643,6 +3620,26 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=7917880",
+   "locations": [
+    "Remote - US"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-11-18",
+   "terms": [],
+   "sponsorship": "",
+   "score": 66,
+   "reasons": [
+    "role: solutions engineer",
+    "skills: python, llm, erp",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Applied AI Intern",
    "company": "DwyerOmega",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662",
@@ -3654,27 +3651,6 @@
    "posted": "2026-11-10",
    "terms": [
     "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 66,
-   "reasons": [
-    "role: applied ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Intern",
-   "company": "DwyerOmega",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-10",
-   "terms": [
-    "Spring 2027"
    ],
    "sponsorship": "Other",
    "score": 66,
@@ -4211,25 +4187,6 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
-   "title": "Forward Deployed Software Engineer New Grad",
-   "company": "Palantir",
-   "url": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7/apply",
-   "locations": [
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-22",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 65,
-   "reasons": [
-    "role: forward deployed",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
    "title": "Forward Deployed Engineer New Grad - Federal",
    "company": "C3.ai",
    "url": "https://c3.ai/job-description/8900477002?gh_jid=8900477002",
@@ -4518,25 +4475,6 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
-   "title": "Forward Deployed Software Engineer, New Grad - Commercial",
-   "company": "Palantir",
-   "url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "source": "Lever",
-   "type": "Full-time",
-   "posted": "2026-06-29",
-   "terms": [],
-   "sponsorship": "",
-   "score": 65,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
    "title": "Forward Deployed Software Engineer New Grad",
    "company": "Palantir",
    "url": "https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca/apply",
@@ -4559,25 +4497,6 @@
    "title": "Forward Deployed Software Engineer New Grad",
    "company": "Palantir",
    "url": "https://jobs.lever.co/palantir/cbe90327-3e6e-451c-a54c-1d3cbcef5aeb/apply",
-   "locations": [
-    "Washington, DC"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-06-16",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 65,
-   "reasons": [
-    "role: forward deployed",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Software Engineer New Grad",
-   "company": "Palantir",
-   "url": "https://jobs.lever.co/palantir/fbca0358-083a-4222-bdbb-3bd729b48382/apply",
    "locations": [
     "Washington, DC"
    ],
@@ -5877,6 +5796,26 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=7377101",
+   "locations": [
+    "Seattle, WA, Remote-US"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2025-11-24",
+   "terms": [],
+   "sponsorship": "",
+   "score": 62,
+   "reasons": [
+    "role: solutions engineer",
+    "skills: python, llm, erp",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Deployment Strategist - Warp Speed",
    "company": "Palantir",
    "url": "https://jobs.lever.co/palantir/8c95f750-9d42-456e-91fd-464ad87e4b83",
@@ -6300,48 +6239,6 @@
    "resume": "Data Science resume"
   },
   {
-   "title": "Data Scientist",
-   "company": "ITC Federal",
-   "url": "https://careers-itcfederal.icims.com/jobs/1771/job?mobile=true&needsRedirect=false",
-   "locations": [
-    "Springfield, VA",
-    "Redmond, WA",
-    "Reston, VA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-12-01",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 61,
-   "reasons": [
-    "role: data scientist",
-    "preferred location"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Data Scientist",
-   "company": "ITC Federal",
-   "url": "https://careers-itcfederal.icims.com/jobs/1772/job?mobile=true&needsRedirect=false",
-   "locations": [
-    "Springfield, VA",
-    "Redmond, WA",
-    "Reston, VA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-12-01",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 61,
-   "reasons": [
-    "role: data scientist",
-    "preferred location"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
    "title": "Data Scientist Junior",
    "company": "Booz Allen",
    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560",
@@ -6418,24 +6315,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-   "company": "Dell Technologies",
-   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300003",
-   "locations": [
-    "Hopkinton, MA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-11-26",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 61,
-   "reasons": [
-    "role: forward deployed"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
    "title": "Safeguards Enforcement Analyst, Targeting, Tracking & Surveillance",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494145008",
@@ -6459,25 +6338,6 @@
    "title": "Structured Finance Analytics Analyst - Methodology & AI Solutions",
    "company": "Morningstar",
    "url": "https://morningstar.wd5.myworkdayjobs.com/MorningstarDBRS/job/New-York/Structured-Finance-Analytics--Methodology---AI-Solutions--Analyst---New-York_REQ-058936-1",
-   "locations": [
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 61,
-   "reasons": [
-    "role: ai solutions",
-    "preferred location"
-   ],
-   "resume": "Analyst resume"
-  },
-  {
-   "title": "Structured Finance Analytics Analyst - Methodology & AI Solutions",
-   "company": "Morningstar",
-   "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/New-York/Structured-Finance-Analytics--Methodology---AI-Solutions--Analyst---New-York_REQ-058936",
    "locations": [
     "NYC"
    ],
@@ -6681,27 +6541,6 @@
    "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
    "company": "KLA",
    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
-   "locations": [
-    "Milpitas, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-07",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 60,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI and Machine Learning Engineering Intern - Multiple Teams",
-   "company": "KLA",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1",
    "locations": [
     "Milpitas, CA"
    ],
@@ -7002,27 +6841,6 @@
    "title": "AI Engineer Intern - Enterprise Technology Services",
    "company": "American Express",
    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011999",
-   "locations": [
-    "Sunrise, FL"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-08-17",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 60,
-   "reasons": [
-    "role: ai engineer",
-    "skills: erp"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Engineer Intern - Enterprise Technology Services",
-   "company": "American Express",
-   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011745",
    "locations": [
     "Sunrise, FL"
    ],
@@ -7350,27 +7168,6 @@
    "title": "AI Builder Intern",
    "company": "Salesforce",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
-   "locations": [
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-14",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 59,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Builder Intern",
-   "company": "Salesforce",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300",
    "locations": [
     "NYC"
    ],
@@ -8113,27 +7910,6 @@
    "resume": "Data Science resume"
   },
   {
-   "title": "Audio Machine Learning Research Intern - Summer 2027",
-   "company": "Bose",
-   "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455",
-   "locations": [
-    "Framingham, MA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-11",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 58,
-   "reasons": [
-    "role: machine learning",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Safeguards Enforcement Analyst, Geo Operations",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506867008",
@@ -8407,26 +8183,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Engineer Intern - Mission Innovation Lab",
-   "company": "Carnegie Mellon University",
-   "url": "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364",
-   "locations": [
-    "Pittsburgh, PA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-16",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 58,
-   "reasons": [
-    "role: ai engineer"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Data Science Associate",
    "company": "AMS",
    "url": "https://ats.rippling.com/ams/jobs/26e20c0b-d1ba-4a4e-8a04-707855517f49",
@@ -8583,26 +8339,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Engineering Design Intern for Facility Design",
-   "company": "Haskell",
-   "url": "https://careers.haskell.com/jobs/7415?icims=1&lang=en-us",
-   "locations": [
-    "Jacksonville, FL"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-09",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 58,
-   "reasons": [
-    "role: ai engineer"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Applied AI Engineer Intern",
    "company": "Parspec",
    "url": "https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504/application?embed=true",
@@ -8658,24 +8394,6 @@
     "preferred location"
    ],
    "resume": "Data Science resume"
-  },
-  {
-   "title": "Forward Deployed Engineer",
-   "company": "endeavorai.com",
-   "url": "https://jobs.ashbyhq.com/endeavorai/00a6bb4f-fccb-4948-a2e9-71b736c2b0b4/application?embed=true",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-11-04",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 58,
-   "reasons": [
-    "role: forward deployed"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Data Science and Innovation Intern",
@@ -9378,27 +9096,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7698822572474583301",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-13",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 57,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Student Machine Learning Engineer Intern",
    "company": "Auburn University",
    "url": "https://jobs.auburn.edu/jobs/11612?icims=1&lang=en-us",
@@ -9421,27 +9118,6 @@
   },
   {
    "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7706693387932633397",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-11",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 57,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
    "company": "Tinder",
    "url": "https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72/apply",
    "locations": [
@@ -9450,27 +9126,6 @@
    "source": "Simplify list",
    "type": "Internship",
    "posted": "2026-11-06",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 57,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7703899923206867205",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-03",
    "terms": [
     "Summer 2027"
    ],
@@ -9520,6 +9175,26 @@
     "skills: python, sql, streamlit, git, sap, oracle, erp, workflow"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Data Analyst, Intern",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+   "locations": [
+    "New York, Seattle, South San Francisco HQ"
+   ],
+   "source": "Greenhouse",
+   "type": "Internship",
+   "posted": "2026-10-01",
+   "terms": [],
+   "sponsorship": "",
+   "score": 57,
+   "reasons": [
+    "role: data analyst",
+    "skills: sql, statistics, erp, stakeholder",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
   },
   {
    "title": "AI/ML Research Engineer",
@@ -9730,26 +9405,6 @@
    "title": "Applied AI/ML Research Scientist Intern",
    "company": "Marvell",
    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-25",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 56,
-   "reasons": [
-    "role: applied ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI/ML Research Scientist Intern",
-   "company": "Marvell",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1",
    "locations": [
     "Santa Clara, CA"
    ],
@@ -10218,25 +9873,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Infrastructure Engineer Graduate - Recommendation & LLM",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7672656091025066293",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-12",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 56,
-   "reasons": [
-    "role: llm",
-    "skills: llm"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Research Scientist - LLM",
    "company": "ByteDance",
    "url": "https://jobs.bytedance.com/en/position/7671033602288912645/detail",
@@ -10415,25 +10051,6 @@
   {
    "title": "Generative AI Associate",
    "company": "Innodata",
-   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307420009",
-   "locations": [
-    "Oklahoma"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-07-08",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 56,
-   "reasons": [
-    "role: generative ai",
-    "skills: generative ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Generative AI Associate",
-   "company": "Innodata",
    "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307428009",
    "locations": [
     "Rhode Island"
@@ -10494,44 +10111,6 @@
    "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307427009",
    "locations": [
     "Massachusetts"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-07-08",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 56,
-   "reasons": [
-    "role: generative ai",
-    "skills: generative ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Generative AI Associate",
-   "company": "Innodata",
-   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307424009",
-   "locations": [
-    "Wisconsin"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-07-08",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 56,
-   "reasons": [
-    "role: generative ai",
-    "skills: generative ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Generative AI Associate",
-   "company": "Innodata",
-   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307425009",
-   "locations": [
-    "Minnesota"
    ],
    "source": "Simplify list",
    "type": "New grad",
@@ -10818,63 +10397,6 @@
   {
    "title": "Generative AI Associate",
    "company": "Innodata",
-   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248729009",
-   "locations": [
-    "Iowa"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-06-11",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 56,
-   "reasons": [
-    "role: generative ai",
-    "skills: generative ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Generative AI Associate",
-   "company": "Innodata",
-   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248703009",
-   "locations": [
-    "Louisiana"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-06-11",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 56,
-   "reasons": [
-    "role: generative ai",
-    "skills: generative ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Generative AI Associate",
-   "company": "Innodata",
-   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4266667009",
-   "locations": [
-    "Texas"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-06-11",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 56,
-   "reasons": [
-    "role: generative ai",
-    "skills: generative ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Generative AI Associate",
-   "company": "Innodata",
    "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4266653009",
    "locations": [
     "North Carolina"
@@ -10888,27 +10410,6 @@
    "reasons": [
     "role: generative ai",
     "skills: generative ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Student Researcher - Seed Model - LLM",
-   "company": "ByteDance",
-   "url": "https://jobs.bytedance.com/en/position/7623539152655632693/detail",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-06-04",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 56,
-   "reasons": [
-    "role: llm",
-    "skills: llm"
    ],
    "resume": "AI Engineer resume"
   },
@@ -11455,27 +10956,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Builder New Grad - Emerging Talent",
-   "company": "Salesforce",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1",
-   "locations": [
-    "SF",
-    "Chicago, IL",
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-12-09",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 55,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "AI Software Engineer Intern",
    "company": "Innovative Defense Technologies",
    "url": "https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960?ats=pinpointhq",
@@ -11799,35 +11279,6 @@
    "resume": "Data Science resume"
   },
   {
-   "title": "Data Scientist",
-   "company": "Booz Allen",
-   "url": "https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University---Data-Scientist_R0252604",
-   "locations": [
-    "Honolulu, HI",
-    "Annapolis Junction, MD",
-    "Colorado Springs, CO",
-    "McLean, VA",
-    "Rome, NY",
-    "Panama City, FL",
-    "Charleston, SC",
-    "Atlanta, GA",
-    "Huntsville, AL",
-    "San Diego, CA",
-    "El Segundo, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 55,
-   "reasons": [
-    "role: data scientist",
-    "preferred location"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
    "title": "Forward Deployed Engineer",
    "company": "Isembard",
    "url": "https://jobs.ashbyhq.com/isembard/c676e261-3792-4564-96f7-934a696fc104/application?embed=true",
@@ -12078,28 +11529,6 @@
   },
   {
    "title": "Data Scientist Intern",
-   "company": "Duolingo",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8893030002",
-   "locations": [
-    "Pittsburgh, PA",
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-15",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 55,
-   "reasons": [
-    "role: data scientist",
-    "preferred location"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Data Scientist Intern",
    "company": "Point72",
    "url": "https://boards.greenhouse.io/point72/jobs/8885299002",
    "locations": [
@@ -12180,26 +11609,6 @@
    "title": "AI Engineer Intern",
    "company": "KLA",
    "url": "https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821",
-   "locations": [
-    "Ann Arbor, MI"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-13",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 55,
-   "reasons": [
-    "role: ai engineer"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Engineer Intern",
-   "company": "KLA",
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern_2641821-2",
    "locations": [
     "Ann Arbor, MI"
    ],
@@ -12703,27 +12112,6 @@
    "resume": "Data Science resume"
   },
   {
-   "title": "Data Scientist Intern",
-   "company": "Navy Federal",
-   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32337",
-   "locations": [
-    "Vienna, VA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-09-09",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 55,
-   "reasons": [
-    "role: data scientist",
-    "preferred location"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
    "title": "AI Engineer Intern",
    "company": "DV Trading",
    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732429005",
@@ -13083,27 +12471,6 @@
    "posted": "2026-08-07",
    "terms": [
     "Spring 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 55,
-   "reasons": [
-    "role: data science",
-    "preferred location"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Data Science Intern",
-   "company": "The Nuclear Company",
-   "url": "https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383244008",
-   "locations": [
-    "Washington, DC"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-08-07",
-   "terms": [
-    "Summer 2027"
    ],
    "sponsorship": "Other",
    "score": 55,
@@ -13483,48 +12850,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-   "company": "KLA",
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804",
-   "locations": [
-    "Ann Arbor, MI"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-03",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-   "company": "KLA",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2",
-   "locations": [
-    "Ann Arbor, MI"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-03",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Machine Learning for Molecule Design Intern",
    "company": "Calico Labs",
    "url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
@@ -13862,114 +13187,9 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694360101507762485",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-14",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694362230074673461",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-14",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Live",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7694360097210861829",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-14",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7679220954338494773",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-14",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694362229701069109",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-14",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern - E-Commerce Governance",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694366551807265029",
    "locations": [
     "Seattle, WA"
    ],
@@ -13997,27 +13217,6 @@
    "source": "Simplify list",
    "type": "Internship",
    "posted": "2026-10-10",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694356134081972533",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-09",
    "terms": [
     "N/A"
    ],
@@ -14089,116 +13288,11 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694045969844209973",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-08",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7694040502082521397",
    "locations": [
     "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-08",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694044547207268661",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-08",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694045967754889477",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-08",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694045969156426037",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-08",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694048048843147573",
-   "locations": [
-    "San Jose, CA"
    ],
    "source": "Simplify list",
    "type": "Internship",
@@ -14296,25 +13390,6 @@
    "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7694346612567214389",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-08",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Graduate - E-Commerce User Growth",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7694353236283935029",
    "locations": [
     "Seattle, WA"
    ],
@@ -14811,49 +13886,11 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Machine Learning Engineer Graduate - E-Commerce Risk Control",
-   "company": "ByteDance",
-   "url": "https://jobs.bytedance.com/en/position/7675477254315428149/detail",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-19",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7674025781001062709",
    "locations": [
     "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-17",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Graduate - E-Commerce Governance",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7674023327725373701",
-   "locations": [
-    "San Jose, CA"
    ],
    "source": "Simplify list",
    "type": "New grad",
@@ -15122,66 +14159,9 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7669909088788138245",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-06",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Live",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7670285495593273605",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-06",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation Live",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7670283981954746677",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-06",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7669913085331409205",
    "locations": [
     "San Jose, CA"
    ],
@@ -15248,27 +14228,6 @@
    "type": "New grad",
    "posted": "2026-08-05",
    "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7668379675467761925",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-08-04",
-   "terms": [
-    "Summer 2027"
-   ],
    "sponsorship": "Other",
    "score": 54,
    "reasons": [
@@ -15404,27 +14363,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Machine Learning Engineer Intern - Performance Monetization",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7669693205558561077",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-08-04",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Machine Learning Engineer Intern - App Ads and Gaming",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7669709472078170373",
@@ -15472,25 +14410,6 @@
    "url": "https://lifeattiktok.com/search/7668384123840514309",
    "locations": [
     "Seattle, WA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-04",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Graduate - Brand Ads",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7668663594419374341",
-   "locations": [
-    "San Jose, CA"
    ],
    "source": "Simplify list",
    "type": "New grad",
@@ -15584,25 +14503,6 @@
    "title": "Machine Learning Engineer Graduate - Performance Monetization",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7669691057987520773",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-04",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Graduate - Monetization Technology-Ads Core Global",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7668809845088504117",
    "locations": [
     "San Jose, CA"
    ],
@@ -15781,51 +14681,9 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7667350291952765237",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-08-03",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Machine Learning Engineer Intern - Data Search - Visual Search",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7667349591727278341",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-08-03",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7667346576033777925",
    "locations": [
     "San Jose, CA"
    ],
@@ -15882,66 +14740,9 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Machine Learning Engineer Graduate",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7667344113001384197",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-03",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Machine Learning Engineer New Grad - Data Search Visual Search",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7667349591747758341",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-03",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Graduate",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7667346543553710389",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-03",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer New Grad - Data Search - Visual Search",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7667346535273007413",
    "locations": [
     "San Jose, CA"
    ],
@@ -15999,25 +14800,6 @@
    "title": "Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global",
    "company": "TikTok",
    "url": "https://lifeattiktok.com/search/7668592348941273349",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-03",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 54,
-   "reasons": [
-    "role: machine learning engineer",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7668675484492597557",
    "locations": [
     "San Jose, CA"
    ],
@@ -16911,27 +15693,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Labs Rotational Fellow",
-   "company": "Salesforce",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643",
-   "locations": [
-    "Seattle, WA",
-    "SF",
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-11-10",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 52,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Junior AI/ML Engineer",
    "company": "Netholabs",
    "url": "https://jobs.ashbyhq.com/netholabs/a16457f4-63a5-4a75-82d4-04ea2fc4e393/application?embed=true",
@@ -16992,28 +15753,6 @@
    "title": "AI Research Intern",
    "company": "Duolingo",
    "url": "https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002",
-   "locations": [
-    "Pittsburgh, PA",
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-06",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 52,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Research Intern",
-   "company": "Duolingo",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002",
    "locations": [
     "Pittsburgh, PA",
     "NYC"
@@ -17192,6 +15931,25 @@
     "skills: python, sql, erp"
    ],
    "resume": "Data Science resume"
+  },
+  {
+   "title": "Technical Solutions Engineer",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=7919030",
+   "locations": [
+    "Chicago, IL, Seattle, WA"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-05-14",
+   "terms": [],
+   "sponsorship": "",
+   "score": 52,
+   "reasons": [
+    "role: solutions engineer",
+    "skills: python, llm, erp"
+   ],
+   "resume": "AI Engineer resume"
   },
   {
    "title": "Research Scientist, AI Safety and Alignment",
@@ -17512,24 +16270,6 @@
    "resume": "Data Science resume"
   },
   {
-   "title": "Early Career Analyst - Real Estate - Data Science",
-   "company": "Invesco",
-   "url": "https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-1",
-   "locations": [
-    "Dallas, TX"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-12-04",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 51,
-   "reasons": [
-    "role: data science"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
    "title": "Data Scientist Intern",
    "company": "Motorola Solutions",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
@@ -17586,27 +16326,6 @@
    "score": 51,
    "reasons": [
     "role: data science"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Data Scientist Intern",
-   "company": "Zoox",
-   "url": "https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d/apply",
-   "locations": [
-    "Boston, MA",
-    "Foster City, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-01",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 51,
-   "reasons": [
-    "role: data scientist"
    ],
    "resume": "Data Science resume"
   },
@@ -17829,28 +16548,6 @@
   {
    "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
    "company": "Microsoft",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
-   "locations": [
-    "Redmond, WA",
-    "Mountain View, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-20",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 51,
-   "reasons": [
-    "role: machine learning",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Research Intern - AI /Machine Learning Numerics & Efficiency",
-   "company": "Microsoft",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
    "locations": [
     "Redmond, WA",
@@ -17914,27 +16611,6 @@
    "resume": "Analyst resume"
   },
   {
-   "title": "Automated Driving Advanced Development Intern - Machine Learning Research",
-   "company": "Toyota Research Institute",
-   "url": "https://jobs.lever.co/tri/da4b4832-36e7-4703-9841-c319efd6d495/apply",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-11",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 51,
-   "reasons": [
-    "role: machine learning",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Research Scientist Intern - AI Core Machine Learning",
    "company": "Meta",
    "url": "https://www.metacareers.com/jobs/2432079507324778",
@@ -17962,27 +16638,6 @@
    "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371",
    "locations": [
     "Boston, MA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-09",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 51,
-   "reasons": [
-    "role: machine learning",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Automated Driving Advanced Development Intern - Machine Learning Research",
-   "company": "Toyota Research Institute",
-   "url": "https://jobs.lever.co/tri/9c48b236-e6ad-4b97-9380-c675e5432415/apply",
-   "locations": [
-    "Los Altos, CA"
    ],
    "source": "Simplify list",
    "type": "Internship",
@@ -18606,27 +17261,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Software Engineer Intern - AI/ML",
-   "company": "KLA Corporation",
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125",
-   "locations": [
-    "Milpitas, CA",
-    "Austin, TX"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-02",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 50,
-   "reasons": [
-    "role: ai/ml"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Postdoctoral Fellow in Machine Learning and Data Science",
    "company": "Emory University",
    "url": "https://emory.jibeapply.com/jobs/164710?icims=1",
@@ -18651,27 +17285,6 @@
    "title": "Agentic AI Data Science Intern",
    "company": "Intercontinental Exchange",
    "url": "https://ice.jibeapply.com/jobs/14070?icims=1",
-   "locations": [
-    "Jacksonville, FL"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-23",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 50,
-   "reasons": [
-    "role: data science",
-    "skills: agent"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Agentic AI Data Science Intern",
-   "company": "Intercontinental Exchange",
-   "url": "https://careers-ice.icims.com/jobs/14070/job?mobile=true&needsRedirect=false",
    "locations": [
     "Jacksonville, FL"
    ],
@@ -19086,24 +17699,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Construction Technology Specialist - AI Researcher",
-   "company": "Haskell",
-   "url": "https://careers.haskell.com/jobs/8832?icims=1&lang=en-us",
-   "locations": [
-    "Jacksonville, FL"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-12-15",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "AI Innovator",
    "company": "General Dynamics Mission Systems",
    "url": "https://careers-gdms.icims.com/jobs/91570/job?mobile=true&needsRedirect=false",
@@ -19323,27 +17918,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Research Intern",
-   "company": "Atoms",
-   "url": "https://job-boards.greenhouse.io/atoms/jobs/8980507002",
-   "locations": [
-    "SF",
-    "Mountain View, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-11",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "AI Researcher New Grad",
    "company": "Atoms",
    "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980501002",
@@ -19363,67 +17937,9 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Researcher New Grad",
-   "company": "Atoms",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980549002",
-   "locations": [
-    "SF",
-    "Mountain View, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-12-11",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Researcher New Grad",
-   "company": "Atoms",
-   "url": "https://job-boards.greenhouse.io/atoms/jobs/8980548002",
-   "locations": [
-    "SF",
-    "Mountain View, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-12-11",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Edge AI / Smart Sensors Intern",
    "company": "KLA",
    "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530",
-   "locations": [
-    "Ann Arbor, MI"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-10",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Edge AI / Smart Sensors Intern",
-   "company": "KLA",
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1",
    "locations": [
     "Ann Arbor, MI"
    ],
@@ -19583,158 +18099,6 @@
    "title": "Data Annotator - AI Training",
    "company": "NoGigiddy",
    "url": "https://apply.workable.com/nogigiddy/j/EEFA76F1E9/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Data Annotator - AI Training",
-   "company": "NoGigiddy",
-   "url": "https://apply.workable.com/nogigiddy/j/D3C6325FC4/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Data Annotator - AI Training",
-   "company": "NoGigiddy",
-   "url": "https://apply.workable.com/nogigiddy/j/005FFFFCC2/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Data Annotator - AI Training",
-   "company": "NoGigiddy",
-   "url": "https://apply.workable.com/nogigiddy/j/A9CF117076/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Data Annotator - AI Training",
-   "company": "NoGigiddy",
-   "url": "https://apply.workable.com/nogigiddy/j/463F911FF6/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Data Annotator - AI Training",
-   "company": "NoGigiddy",
-   "url": "https://apply.workable.com/nogigiddy/j/51307E2975/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Data Annotator - AI Training",
-   "company": "NoGigiddy",
-   "url": "https://apply.workable.com/nogigiddy/j/E20DB81C72/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Data Annotator - AI Training",
-   "company": "NoGigiddy",
-   "url": "https://apply.workable.com/nogigiddy/j/D09BA189E3/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-29",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Data Annotator - AI Training",
-   "company": "NoGigiddy",
-   "url": "https://apply.workable.com/nogigiddy/j/A54334F9EC/apply",
    "locations": [
     "Remote in USA"
    ],
@@ -19971,26 +18335,6 @@
    "title": "AI Research Engineer New Grad",
    "company": "Duolingo",
    "url": "https://careers.duolingo.com/jobs/8881612002?gh_jid=8881612002",
-   "locations": [
-    "Pittsburgh, PA",
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-12",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Research Engineer New Grad",
-   "company": "Duolingo",
-   "url": "https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8883870002",
    "locations": [
     "Pittsburgh, PA",
     "NYC"
@@ -20415,44 +18759,6 @@
    "title": "AI Training Generalist - AI Trainer",
    "company": "Invisible Technologies",
    "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4864006101",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-05-12",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Training Generalist - AI Trainer",
-   "company": "Invisible Technologies",
-   "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4864014101",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-05-12",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Training Generalist - AI Trainer",
-   "company": "Invisible Technologies",
-   "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4864010101",
    "locations": [
     "Remote in USA"
    ],
@@ -21326,27 +19632,6 @@
    "title": "Machine Learning Research Intern",
    "company": "Nissan Global",
    "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Mapping-Intern---Spring-2027---Santa-Clara--CA_R00214261",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-14",
-   "terms": [
-    "Spring 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 48,
-   "reasons": [
-    "role: machine learning",
-    "skills: machine learning"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Machine Learning Research Perception Intern",
-   "company": "Nissan Global",
-   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00214260",
    "locations": [
     "Santa Clara, CA"
    ],
@@ -22812,26 +21097,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI/ML Software Engineer Intern",
-   "company": "KLA",
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701",
-   "locations": [
-    "Ann Arbor, MI"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-12",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 47,
-   "reasons": [
-    "role: ai/ml"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Spring Data Analyst and Education Policy Intern",
    "company": "American Enterprise Institute",
    "url": "https://internships-aei.icims.com/jobs/2699/job?mobile=true&needsRedirect=false",
@@ -23148,6 +21413,25 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Data Analyst",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=5601881",
+   "locations": [
+    "US"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2024-01-09",
+   "terms": [],
+   "sponsorship": "",
+   "score": 47,
+   "reasons": [
+    "role: data analyst",
+    "skills: python, sql, erp, stakeholder"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "Legal Operations Analyst",
    "company": "Datadog",
    "url": "https://careers.datadoghq.com/detail/8494463/?gh_jid=8494463",
@@ -23447,26 +21731,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Legal AI Enablement Intern",
-   "company": "Marvell",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-09",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 45,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
    "company": "AstraZeneca",
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
@@ -23537,48 +21801,6 @@
    "posted": "2026-12-08",
    "terms": [
     "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 45,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Product Management MBA Intern - Gaming - Content Creation And PC AI",
-   "company": "NVIDIA",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334",
-   "locations": [
-    "Canada",
-    "Santa Clara, CA",
-    "United States"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-08",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 45,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Development Intern - Data Services",
-   "company": "Marmon Holdings",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-08",
-   "terms": [
-    "Summer 2027"
    ],
    "sponsorship": "Other",
    "score": 45,
@@ -23864,28 +22086,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Data Engineering Intern - AI & Analytics",
-   "company": "Rivian and Volkswagen Group Technologies",
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true",
-   "locations": [
-    "Palo Alto, CA",
-    "Irvine, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-02",
-   "terms": [
-    "Summer 2027",
-    "Fall 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 45,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
    "title": "Spatial AI Intern",
    "company": "Wayve",
    "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
@@ -24146,46 +22346,6 @@
    "title": "Data Science & AI Intern",
    "company": "University of Miami",
    "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102549",
-   "locations": [
-    "Miami, FL"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-30",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 45,
-   "reasons": [
-    "role: data science"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Data Science & AI Intern",
-   "company": "University of Miami",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102144",
-   "locations": [
-    "Miami, FL"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-30",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 45,
-   "reasons": [
-    "role: data science"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Data Science & AI Intern",
-   "company": "University of Miami",
-   "url": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Science---AI-Intern_R100102550",
    "locations": [
     "Miami, FL"
    ],
@@ -25297,24 +23457,6 @@
    "source": "Simplify list",
    "type": "New grad",
    "posted": "2026-08-17",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 45,
-   "reasons": [
-    "role: data scientist"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Data Scientist Graduate - Multimedia",
-   "company": "TikTok",
-   "url": "https://lifeattiktok.com/search/7673672141010815237",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-08-15",
    "terms": [],
    "sponsorship": "Other",
    "score": 45,
@@ -26565,24 +24707,6 @@
    "resume": "Analyst resume"
   },
   {
-   "title": "Data Analyst - Heartcare",
-   "company": "Cone Health",
-   "url": "https://careers.conehealth.com/us/en/job/JR157595",
-   "locations": [
-    "Greensboro, NC"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-12-02",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 43,
-   "reasons": [
-    "role: data analyst"
-   ],
-   "resume": "Analyst resume"
-  },
-  {
    "title": "Data Analyst",
    "company": "iSoftStone",
    "url": "https://jobs.jobvite.com/isoftstone/job/oUDaBfw2?nl=1&nl=1&fr=false",
@@ -27119,26 +25243,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Software Engineer Intern",
-   "company": "Honeywell Aerospace",
-   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119899",
-   "locations": [
-    "United States"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-20",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 42,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Software Engineering Intern - AI Building",
    "company": "Ralliant",
    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324",
@@ -27279,28 +25383,6 @@
    "title": "AI Intern",
    "company": "Vertiv",
    "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620",
-   "locations": [
-    "Westerville, OH",
-    "Fort Lauderdale, FL",
-    "Huntsville, AL"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-19",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 42,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Intern",
-   "company": "Vertiv",
-   "url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621",
    "locations": [
     "Westerville, OH",
     "Fort Lauderdale, FL",
@@ -27637,26 +25719,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Human-Centered AI Research Intern - Causal Reasoning Models",
-   "company": "Toyota Research Institute",
-   "url": "https://jobs.lever.co/tri/be41a03c-460e-4ff7-b817-f012aa1c4b37/apply",
-   "locations": [
-    "Los Altos, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-10",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 42,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Perception Engineer - Multimodal & Embodied AI",
    "company": "Shield AI",
    "url": "https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b/application?embed=true",
@@ -27961,24 +26023,6 @@
    "url": "https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply",
    "locations": [
     "Plantation, FL"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-12-17",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 41,
-   "reasons": [
-    "role: data engineer"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Data Engineer",
-   "company": "Triumph Labs",
-   "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
-   "locations": [
-    "SF"
    ],
    "source": "Simplify list",
    "type": "New grad",
@@ -28884,26 +26928,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Data Analytics Intern",
-   "company": "Signet Jewelers",
-   "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84318-1",
-   "locations": [
-    "Akron, OH"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-02",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 40,
-   "reasons": [
-    "role: data analytics"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Data Analyst 1",
    "company": "Sperry Rail",
    "url": "https://ats.rippling.com/sperry-rail-inc/jobs/7fc77434-4211-480b-82f8-41c6ebc82fd8",
@@ -29104,27 +27128,6 @@
    "title": "Software Engineer Intern - Tooling Analytics & Automation",
    "company": "KLA",
    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1",
-   "locations": [
-    "Ann Arbor, MI",
-    "Phoenix, AZ"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-14",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 39,
-   "reasons": [
-    "role: automation"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Software Engineer Intern - Tooling Analytics & Automation",
-   "company": "KLA",
-   "url": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517",
    "locations": [
     "Ann Arbor, MI",
     "Phoenix, AZ"
@@ -29574,24 +27577,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Associate AI Research & Operations Analyst",
-   "company": "Internet Brands",
-   "url": "https://jobs.jobvite.com/internetbrands/job/oChZAfwc?nl=1&nl=1&fr=false",
-   "locations": [
-    "El Segundo, CA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-10-26",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 39,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "Analyst resume"
-  },
-  {
    "title": "AI Newsroom Developer Fellow",
    "company": "Hearst",
    "url": "https://job-boards.greenhouse.io/hearst/jobs/4466321009",
@@ -29850,26 +27835,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Research Intern",
-   "company": "Salesforce",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-20",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 39,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Product Analyst Intern - AI & Incubation",
    "company": "Aptiv",
    "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/USA-San-Diego-CA---WR/Product-Analyst-Intern_J000704400",
@@ -30115,26 +28080,6 @@
    "title": "Onboard Autonomy Intern - Embodied AI",
    "company": "General Motors",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--Onboard-Autonomy--Embodied-AI--Masters-_JR-202622543",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-10-15",
-   "terms": [
-    "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 39,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Seam Intern - Embodied AI",
-   "company": "General Motors",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern--SEAM--Embodied-AI--Masters-_JR-202622537",
    "locations": [
     "Sunnyvale, CA"
    ],
@@ -30988,26 +28933,6 @@
    "title": "Student Researcher - AI Foundation Model Infrastructure - Seed",
    "company": "ByteDance",
    "url": "https://jobs.bytedance.com/en/position/7673274430383032629/detail",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-08-13",
-   "terms": [
-    "N/A"
-   ],
-   "sponsorship": "Other",
-   "score": 39,
-   "reasons": [
-    "role: ai"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Student Researcher - AI Foundation Model Infrastructure - Seed",
-   "company": "ByteDance",
-   "url": "https://jobs.bytedance.com/en/position/7673274910202988805/detail",
    "locations": [
     "San Jose, CA"
    ],
