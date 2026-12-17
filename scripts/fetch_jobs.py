@@ -313,7 +313,7 @@ def main() -> int:
 
     kept, seen = [], set()
     for job in jobs:
-        key = (job.company.lower().strip(), re.sub(r"\W+", " ", job.title.lower()).strip(), job.url.split("?")[0])
+        key = (job.company.lower().strip(), re.sub(r"\W+", " ", job.title.lower()).strip(), "|".join(sorted(job.locations)).lower())
         if not job.url or key in seen:
             continue
         seen.add(key)
