@@ -78,12 +78,16 @@ function visible(j, ignoreSearch = false) {
   return !q || `${j.title} ${j.company} ${where}`.toLowerCase().includes(q);
 }
 
+const SORTS = {
+  new: [(a, b) => (b.posted || "").localeCompare(a.posted || "") || b.score - a.score, "newest posting first"],
+  score: [(a, b) => b.score - a.score || (b.posted || "").localeCompare(a.posted || ""), "highest score first"],
+  flag: [(a, b) => a.flag_rank - b.flag_rank || b.score - a.score,
+    "CAP-EXEMPT → SPONSORS + E-VERIFY → SPONSORS → E-VERIFY → UNKNOWN → NO-H1B, then score"],
+};
+
 function listFor(tabId) {
   const test = TABS.find((t) => t[0] === tabId)[2];
-  const list = jobs.filter((j) => test(j) && visible(j));
-  if (tabId === "opt") return list.sort((a, b) => b.opt_ok - a.opt_ok || a.flag_rank - b.flag_rank || b.score - a.score);
-  if (tabId === "top") return list.sort((a, b) => b.score - a.score || a.flag_rank - b.flag_rank);
-  return list.sort((a, b) => a.flag_rank - b.flag_rank || b.score - a.score);
+  return jobs.filter((j) => test(j) && visible(j)).sort(SORTS[$("sort").value][0]);
 }
 
 function card(j) {
@@ -142,8 +146,7 @@ function card(j) {
 
 function renderJobs() {
   const list = listFor(tab);
-  $("count").textContent = `${list.length} role${list.length === 1 ? "" : "s"}` +
-    (tab === "top" ? ", highest score first" : ", ordered CAP-EXEMPT → SPONSORS + E-VERIFY → SPONSORS → E-VERIFY → UNKNOWN → NO-H1B, then score");
+  $("count").textContent = `${list.length} role${list.length === 1 ? "" : "s"}, ${SORTS[$("sort").value][1]}`;
   $("jobs").replaceChildren(...list.slice(0, shown).map(card));
   $("more").hidden = list.length <= shown;
 }
@@ -301,7 +304,7 @@ function render() {
   if (appsTab) renderApps(); else renderJobs();
 }
 
-["q", "type", "flag", "min", "local", "hideDone"].forEach((id) =>
+["q", "type", "flag", "sort", "min", "local", "hideDone"].forEach((id) =>
   $(id).addEventListener("input", () => { $("minOut").textContent = $("min").value; shown = PAGE; render(); }));
 $("more").onclick = () => { shown += PAGE; renderJobs(); };
 $("addApp").onclick = () => { $("appForm").hidden = false; $("appForm").applied.value = todayISO(); $("appForm").company.focus(); };
