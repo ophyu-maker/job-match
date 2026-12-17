@@ -60,7 +60,6 @@ workday:
   - { tenant: tmobile, wd: wd1, site: External, name: T-Mobile }
   - { tenant: verizon, wd: wd12, site: verizon-careers, name: Verizon }
   - { tenant: comcast, wd: wd5, site: Comcast_Careers, name: Comcast }
-  - { tenant: walmart, wd: wd5, site: WalmartExternal, name: Walmart }
   - { tenant: humana, wd: wd5, site: humana_external_career_site, name: Humana }
   - { tenant: morganstanley, wd: wd5, site: External, name: Morgan Stanley }
   # Universities and research institutions
@@ -77,7 +76,7 @@ workday:
   - { tenant: utaustin, wd: wd1, site: UTstaff, name: University of Texas at Austin }
   - { tenant: rochester, wd: wd5, site: UR_Staff, name: University of Rochester }
 
-workday_search: ["artificial intelligence", "AI engineer", "machine learning", "LLM", "data scientist"]
+workday_search: ["machine learning", "AI engineer", "artificial intelligence"]
 
 # PeopleAdmin university job sites (Atom feeds).
 peopleadmin:

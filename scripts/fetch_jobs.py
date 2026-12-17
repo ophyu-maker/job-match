@@ -25,7 +25,8 @@ from sponsors import SponsorIndex  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "jobs.json"
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; job-match/1.0; personal job board)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36",
+           "Accept": "application/json", "Accept-Language": "en-US"}
 TIMEOUT = 30
 TODAY = datetime.now(timezone.utc).date()
 MAX_AGE_UNCONFIRMED = 30  # days, for postings from non-official lists
@@ -170,15 +171,25 @@ def fetch_ashby(src: dict) -> list[Job]:
     return jobs
 
 
+def polite(method: str, url: str, **kw) -> requests.Response:
+    """Workday rate-limits bursts (HTTP 429): pause between calls and back off on 429."""
+    for wait in (0, 10, 30, 60):
+        time.sleep(wait or 0.7)
+        r = requests.request(method, url, headers=HEADERS, timeout=TIMEOUT, **kw)
+        if r.status_code != 429:
+            r.raise_for_status()
+            return r
+    r.raise_for_status()
+    return r
+
+
 def fetch_workday(src: dict, terms: list[str], wanted) -> list[Job]:
     base = f"https://{src['tenant']}.{src['wd']}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{src['tenant']}/{src['site']}"
     seen, postings = set(), []
     for term in terms:
         for offset in (0, 20):
-            r = requests.post(f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
-                              headers=HEADERS, timeout=TIMEOUT)
-            r.raise_for_status()
+            r = polite("POST", f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
             page = r.json().get("jobPostings", [])
             for p in page:
                 path = p.get("externalPath")
@@ -188,9 +199,9 @@ def fetch_workday(src: dict, terms: list[str], wanted) -> list[Job]:
             if len(page) < 20:
                 break
     jobs = []
-    for p in postings[:60]:
+    for p in postings[:30]:
         try:
-            info = requests.get(api + p["externalPath"], headers=HEADERS, timeout=TIMEOUT).json().get("jobPostingInfo", {})
+            info = polite("GET", api + p["externalPath"]).json().get("jobPostingInfo", {})
         except (requests.RequestException, ValueError):
             info = {}
         locs = [info.get("location") or p.get("locationsText", "")] + (info.get("additionalLocations") or [])
@@ -263,8 +274,12 @@ def fetch_all(sources: dict, wanted) -> tuple[list[Job], list[str]]:
             return [], f"{name}: {exc.__class__.__name__}"
 
     jobs, failures = [], []
-    with ThreadPoolExecutor(max_workers=10) as pool:
-        for found, err in pool.map(run, tasks):
+    slow = [t for t in tasks if t[1] is fetch_workday]
+    fast = [t for t in tasks if t[1] is not fetch_workday]
+    with ThreadPoolExecutor(max_workers=10) as pool, ThreadPoolExecutor(max_workers=3) as wd_pool:
+        futures = [pool.submit(run, t) for t in fast] + [wd_pool.submit(run, t) for t in slow]
+        for f in futures:
+            found, err = f.result()
             jobs.extend(found)
             if err:
                 failures.append(err)

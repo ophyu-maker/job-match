@@ -15,7 +15,6 @@ import json
 import re
 import sys
 from collections import Counter
-from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,33 +74,30 @@ class SponsorIndex:
 
 # ---------------------------------------------------------------- building
 
-def candidate_urls(fy: int, q: int) -> list[str]:
-    base = "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs"
-    f = f"LCA_Disclosure_Data_FY{fy}_Q{q}.xlsx"
-    return [f"{base}/FY{fy % 100}Q{q}/{f}", f"{base}/{f}"]
+PERFORMANCE_PAGE = "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+LINK = re.compile(r'href="([^"]*LCA_Disclosure_Data_FY(\d{4})_Q(\d)[^"]*\.xlsx)"', re.I)
 
 
 def download_latest(max_files: int = 4) -> list[tuple[str, bytes]]:
+    """Find the newest LCA disclosure files linked from DOL's OFLC performance page and download them."""
     import requests
 
-    headers = {"User-Agent": "Mozilla/5.0 (compatible; job-match/1.0)"}
-    today = date.today()
-    fy = today.year + (1 if today.month >= 10 else 0)
+    headers = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36"}
+    page = requests.get(PERFORMANCE_PAGE, headers=headers, timeout=60)
+    print(f"  page  {PERFORMANCE_PAGE}: HTTP {page.status_code}")
+    page.raise_for_status()
+    links = {}
+    for href, fy, q in LINK.findall(page.text):
+        url = href if href.startswith("http") else "https://www.dol.gov" + href
+        links.setdefault((int(fy), int(q)), url)
+    print(f"  found {len(links)} LCA disclosure files: {sorted(links)[-6:]}")
     found = []
-    for year in (fy, fy - 1, fy - 2):
-        for q in (4, 3, 2, 1):
-            for url in candidate_urls(year, q):
-                try:
-                    r = requests.get(url, headers=headers, timeout=300)
-                except requests.RequestException as exc:
-                    print(f"  skip  {url}: {exc}")
-                    continue
-                if r.ok and r.content[:2] == b"PK":
-                    print(f"  ok    {url} ({len(r.content) / 1e6:.0f} MB)")
-                    found.append((f"FY{year} Q{q}", r.content))
-                    break
-            if len(found) >= max_files:
-                return found
+    for (fy, q) in sorted(links, reverse=True)[:max_files]:
+        url = links[(fy, q)]
+        r = requests.get(url, headers=headers, timeout=600)
+        print(f"  get   {url}: HTTP {r.status_code}, {len(r.content) / 1e6:.0f} MB")
+        if r.ok and r.content[:2] == b"PK":
+            found.append((f"FY{fy} Q{q}", r.content))
     return found
 
 
