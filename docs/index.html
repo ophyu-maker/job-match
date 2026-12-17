@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Match: AI, data and forward-deployed roles</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Job Match</h1>
+    <p class="sub">AI engineering, applied AI consulting, forward-deployed and data roles, scored daily against my skills and experience.</p>
+    <p class="meta" id="meta">Loading…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Filters">
+    <input id="q" type="search" placeholder="Search title, company, location…" aria-label="Search">
+    <label>Type
+      <select id="type">
+        <option value="">All</option>
+        <option>Internship</option>
+        <option>New grad</option>
+        <option>Full-time</option>
+      </select>
+    </label>
+    <label>Min fit <output id="minOut">50</output>
+      <input id="min" type="range" min="35" max="90" step="5" value="50">
+    </label>
+    <label class="check"><input id="local" type="checkbox"> DC area / remote only</label>
+    <label class="check"><input id="hideDone" type="checkbox" checked> Hide applied &amp; dismissed</label>
+    <label class="check"><input id="savedOnly" type="checkbox"> Saved only</label>
+  </section>
+
+  <p class="count" id="count"></p>
+  <ol class="jobs" id="jobs"></ol>
+  <button id="more" class="more" hidden>Show more</button>
+</main>
+
+<footer class="wrap">
+  <p>Postings come from public job feeds (Simplify internship and new-grad lists, Greenhouse, Lever, Ashby and Remotive) and are refreshed every morning by a GitHub Action. Saved, applied and dismissed marks stay in this browser only.</p>
+</footer>
+
+<template id="tpl">
+  <li class="job">
+    <div class="score"><span></span><small>fit</small></div>
+    <div class="body">
+      <a class="title" target="_blank" rel="noopener"></a>
+      <div class="line"><strong class="company"></strong> <span class="loc"></span></div>
+      <div class="tags"></div>
+      <div class="why"></div>
+    </div>
+    <div class="actions">
+      <button data-mark="saved" title="Save">☆ Save</button>
+      <button data-mark="applied" title="Mark as applied">✓ Applied</button>
+      <button data-mark="dismissed" title="Not interested">✕</button>
+    </div>
+  </li>
+</template>
+<script src="app.js"></script>
+</body>
+</html>

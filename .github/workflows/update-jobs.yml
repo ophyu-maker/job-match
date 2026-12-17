@@ -1,0 +1,37 @@
+name: Update jobs
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # every day, 6 AM Eastern (7 AM during daylight time)
+  workflow_dispatch:        # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths: [profile.yml, sources.yml, scripts/**]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-jobs
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/fetch_jobs.py
+      - name: Commit updated jobs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jobs.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Update jobs $(date -u +%Y-%m-%d)"
+          git push

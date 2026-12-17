@@ -1,0 +1,144 @@
+# Who the jobs are matched against. Edit this file to change what "a good fit" means;
+# the daily run re-scores everything with whatever is here.
+#
+# Public file: keep contact details, GPA and anything private out of it.
+
+summary: >
+  MSc Data Analytics (George Washington University, coursework done Dec 2026, graduating May 2027).
+  ~7 years in enterprise applications (SAP consulting at SCSK, Oracle ERP / OTRS process automation
+  at Tokyo Electron). Python projects in LLM agent evaluation, FastAPI REST APIs, PyTorch graph
+  neural networks and NLP.
+
+# Title phrases for the roles I want, with how much each is worth (0-50).
+# The best-matching phrase counts; matching is case-insensitive.
+target_roles:
+  - { phrase: "forward deployed", weight: 50 }
+  - { phrase: "ai engineer", weight: 50 }
+  - { phrase: "ai engineering", weight: 50 }
+  - { phrase: "applied ai", weight: 48 }
+  - { phrase: "ai consult", weight: 48 }
+  - { phrase: "ai solutions", weight: 46 }
+  - { phrase: "ai automation", weight: 46 }
+  - { phrase: "generative ai", weight: 46 }
+  - { phrase: "genai", weight: 46 }
+  - { phrase: "llm", weight: 46 }
+  - { phrase: "machine learning engineer", weight: 44 }
+  - { phrase: "ml engineer", weight: 44 }
+  - { phrase: "ai/ml", weight: 42 }
+  - { phrase: "solutions engineer", weight: 40 }
+  - { phrase: "deployment strategist", weight: 40 }
+  - { phrase: "data scientist", weight: 40 }
+  - { phrase: "data science", weight: 40 }
+  - { phrase: "machine learning", weight: 38 }
+  - { phrase: "artificial intelligence", weight: 38 }
+  - { phrase: "ai ", weight: 34 }
+  - { phrase: "technology consult", weight: 34 }
+  - { phrase: "data analyst", weight: 32 }
+  - { phrase: "data analytics", weight: 32 }
+  - { phrase: "business analyst", weight: 28 }
+  - { phrase: "systems analyst", weight: 26 }
+  - { phrase: "data engineer", weight: 26 }
+  - { phrase: "automation", weight: 24 }
+  - { phrase: "analyst", weight: 18 }
+
+# Skills I have. Each one found in the title or description adds points (capped).
+skills:
+  - python
+  - sql
+  - pytorch
+  - scikit-learn
+  - pandas
+  - fastapi
+  - rest api
+  - llm
+  - large language model
+  - generative ai
+  - agent
+  - evaluation
+  - nlp
+  - natural language
+  - machine learning
+  - streamlit
+  - statistics
+  - " r "
+  - git
+  - sap
+  - oracle
+  - erp
+  - workflow
+  - process automation
+  - requirements gathering
+  - stakeholder
+  - responsible ai
+  - trustworthy ai
+  - prompt
+
+# Places I'd like to work. Matching any of these adds location points.
+preferred_locations:
+  - washington
+  - "dc"
+  - "d.c."
+  - arlington
+  - alexandria
+  - reston
+  - mclean
+  - tysons
+  - herndon
+  - virginia
+  - ", va"
+  - maryland
+  - ", md"
+  - bethesda
+  - remote
+  - new york
+  - nyc
+
+# Only keep jobs in the United States (or remote).
+us_only: true
+
+# Internship terms I can take. Listings tagged only with other terms are dropped.
+internship_terms: ["Summer 2027", "Spring 2027", "N/A"]
+
+# Titles containing any of these are dropped.
+exclude_title:
+  - senior
+  - "sr."
+  - "sr "
+  - staff
+  - principal
+  - director
+  - "vp"
+  - "head of"
+  - manager
+  - "lead "
+  - phd
+  - ph.d
+  - hardware
+  - mechanical
+  - electrical
+  - firmware
+  - embedded
+  - asic
+  - fpga
+  - quant
+
+# Descriptions or sponsorship notes containing any of these are dropped.
+exclude_text:
+  - "u.s. citizenship is required"
+  - "us citizenship is required"
+  - security clearance
+  - ts/sci
+  - "active clearance"
+
+# Which of my resumes to send, picked by the first matching title phrase.
+resume_for:
+  - { phrase: "forward deployed", resume: "Forward-deployed / FDSE resume" }
+  - { phrase: "deployment strategist", resume: "Forward-deployed / FDSE resume" }
+  - { phrase: "consult", resume: "AI consulting resume" }
+  - { phrase: "data scien", resume: "Data Science resume" }
+  - { phrase: "analyst", resume: "Analyst resume" }
+  - { phrase: "data engineer", resume: "Data Science resume" }
+  - { phrase: "", resume: "AI Engineer resume" }
+
+# Jobs scoring below this are not published at all.
+min_score: 35
