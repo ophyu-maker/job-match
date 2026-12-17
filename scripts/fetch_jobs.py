@@ -33,7 +33,14 @@ NON_US_WORDS = (
     "japan", "australia", "mexico", "brazil", "netherlands", "spain", "poland", "israel", "china",
     "toronto", "vancouver", "montreal", "bangalore", "bengaluru", "dublin", "berlin", "paris", "tokyo",
     "sydney", "zurich", "switzerland", "korea", "taiwan", "philippines", "argentina", "colombia", "emea",
-    "europe", "apac", "latam",
+    "europe", "apac", "latam", "mumbai", "hyderabad", "pune", "delhi", "stockholm", "sweden", "amsterdam",
+    "dubai", "middle east", "seoul", "munich", "warsaw", "tel aviv", "sao paulo", "são paulo", "madrid",
+    "milan", "italy", "denmark", "copenhagen", "norway", "finland", "belgium", "austria", "uae", "saudi",
+    "riyadh", "qatar", "hong kong", "malaysia", "indonesia", "vietnam", "thailand", "new zealand",
+    "south africa", "nigeria", "kenya", "egypt", "turkey", "portugal", "lisbon", "prague", "czech",
+    "romania", "hungary", "greece", "chile", "peru", "costa rica", "ontario", "quebec", "british columbia",
+    "alberta", "edinburgh", "manchester", "cambridge, uk", "oxford", "abu dhabi", "doha", "shanghai",
+    "beijing", "shenzhen", "taipei", "osaka", "melbourne", "auckland", "krakow", "kraków", "bucharest",
 )
 
 
@@ -207,20 +214,29 @@ def contains(text: str, phrase: str) -> bool:
     return phrase.lower() in text
 
 
+US_CITIES = ("washington", "new york", "san francisco", "seattle", "boston", "austin", "chicago", "virginia",
+             "maryland", "california", "texas", "los angeles", "denver", "atlanta", "palo alto", "mountain view")
+
+
+def is_us(loc: str) -> bool:
+    low = f" {loc.lower()} "
+    state = re.search(r",\s*([A-Z]{2})\b", loc)
+    return bool((state and state.group(1) in US_STATES)
+                or any(w in low for w in US_WORDS) or any(c in low for c in US_CITIES))
+
+
+def is_non_us(text: str) -> bool:
+    low = f" {text.lower()} "
+    return any(w in low for w in NON_US_WORDS) or bool(re.match(r"\s*[A-Z]{2}-", text) and not text.startswith("US-"))
+
+
 def location_ok(job: Job) -> bool:
-    if not job.locations:
+    """US (or US-remote) jobs only. A bare "Remote" counts only if nothing else points abroad."""
+    if is_non_us(job.title):
+        return False
+    if any(is_us(l) for l in job.locations if not is_non_us(l)):
         return True
-    for loc in job.locations:
-        low = f" {loc.lower()} "
-        if any(w in low for w in NON_US_WORDS):
-            continue
-        if re.search(r",\s*([A-Z]{2})\b", loc) and re.search(r",\s*([A-Z]{2})\b", loc).group(1) in US_STATES:
-            return True
-        if any(w in low for w in US_WORDS) or "remote" in low:
-            return True
-        if any(s.lower() in low for s in ("washington", "new york", "san francisco", "seattle", "boston", "austin", "chicago", "virginia", "maryland", "california", "texas")):
-            return True
-    return False
+    return not any(is_non_us(l) for l in job.locations)
 
 
 def score_job(job: Job, profile: dict) -> bool:
