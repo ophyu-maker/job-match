@@ -1,0 +1,38 @@
+name: Update H-1B sponsor list
+
+# Rebuilds data/h1b_sponsors.json from the Department of Labor's quarterly LCA disclosure data.
+on:
+  schedule:
+    - cron: "0 9 5 * *"   # 5th of each month
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/sponsors.py]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-sponsors
+
+jobs:
+  sponsors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/sponsors.py
+      - name: Commit sponsor list
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/h1b_sponsors.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Update H-1B sponsor list $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push

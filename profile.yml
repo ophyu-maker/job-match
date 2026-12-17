@@ -1,79 +1,103 @@
 # Who the jobs are matched against. Edit this file to change what "a good fit" means;
-# the daily run re-scores everything with whatever is here.
+# every run re-scores everything with whatever is here.
 #
-# Public file: keep contact details, GPA and anything private out of it.
+# Public file: keep your name, contact details, visa dates and anything private out of it.
 
 summary: >
-  MSc Data Analytics (George Washington University, coursework done Dec 2026, graduating May 2027).
-  ~7 years in enterprise applications (SAP consulting at SCSK, Oracle ERP / OTRS process automation
-  at Tokyo Electron). Python projects in LLM agent evaluation, FastAPI REST APIs, PyTorch graph
-  neural networks and NLP.
+  M.S. Data Analytics (STEM), George Washington University: coursework ends December 2026,
+  capstone in Spring 2027, degree expected May 2027. B.S. Information Technology and Business (ERP),
+  Singapore University of Social Sciences, 2017. Enterprise IT experience (SAP consulting, Oracle ERP,
+  OTRS process automation) plus graduate AI/ML projects: LLM agent evaluation, FastAPI REST API,
+  PyTorch graph neural network, NLP sentiment analysis.
 
-# Title phrases for the roles I want, with how much each is worth (0-50).
-# The best-matching phrase counts; matching is case-insensitive.
+# ---------------------------------------------------------------- roles
+# Title phrases for the roles I want. weight = how much a title match is worth (0-50);
+# the best-matching phrase counts. group decides the dashboard section:
+#   ai = AI Engineer section, ml = ML Engineer section, other = the rest.
+# Only titles that match one of these are shown.
 target_roles:
-  - { phrase: "forward deployed", weight: 50 }
-  - { phrase: "ai engineer", weight: 50 }
-  - { phrase: "ai engineering", weight: 50 }
-  - { phrase: "applied ai", weight: 48 }
-  - { phrase: "ai consult", weight: 48 }
-  - { phrase: "ai solutions", weight: 46 }
-  - { phrase: "ai automation", weight: 46 }
-  - { phrase: "generative ai", weight: 46 }
-  - { phrase: "genai", weight: 46 }
-  - { phrase: "llm", weight: 46 }
-  - { phrase: "machine learning engineer", weight: 44 }
-  - { phrase: "ml engineer", weight: 44 }
-  - { phrase: "ai/ml", weight: 42 }
-  - { phrase: "solutions engineer", weight: 40 }
-  - { phrase: "deployment strategist", weight: 40 }
-  - { phrase: "data scientist", weight: 40 }
-  - { phrase: "data science", weight: 40 }
-  - { phrase: "machine learning", weight: 38 }
-  - { phrase: "artificial intelligence", weight: 38 }
-  - { phrase: "ai ", weight: 34 }
-  - { phrase: "technology consult", weight: 34 }
-  - { phrase: "data analyst", weight: 32 }
-  - { phrase: "data analytics", weight: 32 }
-  - { phrase: "business analyst", weight: 28 }
-  - { phrase: "systems analyst", weight: 26 }
-  - { phrase: "data engineer", weight: 26 }
-  - { phrase: "automation", weight: 24 }
-  - { phrase: "analyst", weight: 18 }
+  # First priority: AI Engineer (internship or entry level)
+  - { phrase: "ai engineer", weight: 50, group: ai }
+  - { phrase: "ai engineering", weight: 50, group: ai }
+  - { phrase: "ai/ml engineer", weight: 50, group: ai }
+  - { phrase: "ai & ml engineer", weight: 50, group: ai }
+  - { phrase: "artificial intelligence engineer", weight: 50, group: ai }
+  - { phrase: "ai intern", weight: 48, group: ai }
+  - { phrase: "ai/ml intern", weight: 48, group: ai }
+  - { phrase: "ai engineering intern", weight: 50, group: ai }
+  # Second priority: Machine Learning Engineer
+  - { phrase: "machine learning engineer", weight: 45, group: ml }
+  - { phrase: "ml engineer", weight: 45, group: ml }
+  - { phrase: "machine learning intern", weight: 44, group: ml }
+  - { phrase: "ml intern", weight: 44, group: ml }
+  - { phrase: "machine learning engineering", weight: 45, group: ml }
+  # Also fits my projects and experience
+  - { phrase: "applied ai", weight: 44, group: ai }
+  - { phrase: "generative ai", weight: 42, group: ai }
+  - { phrase: "genai", weight: 42, group: ai }
+  - { phrase: "gen ai", weight: 42, group: ai }
+  - { phrase: "llm", weight: 42, group: ai }
+  - { phrase: "ai evaluation", weight: 42, group: ai }
+  - { phrase: "llm evaluation", weight: 42, group: ai }
+  - { phrase: "model evaluation", weight: 40, group: ai }
+  - { phrase: "evals", weight: 40, group: ai }
+  - { phrase: "ai solutions", weight: 40, group: ai }
+  - { phrase: "agentic", weight: 38, group: ai }
+  - { phrase: "ai/ml", weight: 40, group: other }
+  - { phrase: "artificial intelligence", weight: 38, group: other }
+  - { phrase: "machine learning", weight: 38, group: ml }
+  - { phrase: "ai ", weight: 36, group: other }
+  - { phrase: "forward deployed", weight: 34, group: other }
+  - { phrase: "data scientist", weight: 30, group: other }
+  - { phrase: "data science", weight: 30, group: other }
 
-# Skills I have. Each one found in the title or description adds points (capped).
+# Skills I have. Used to work out which required qualifications I meet and which are gaps.
 skills:
   - python
   - sql
+  - r
+  - pandas
+  - numpy
   - pytorch
   - scikit-learn
-  - pandas
+  - machine learning
+  - deep learning
+  - neural networks
+  - graph neural networks
+  - nlp
+  - llm
+  - generative ai
+  - ai agents
+  - prompt engineering
+  - evaluation
+  - statistics
+  - data analysis
+  - data visualization
+  - streamlit
   - fastapi
   - rest api
-  - llm
-  - large language model
-  - generative ai
-  - agent
-  - evaluation
-  - nlp
-  - natural language
-  - machine learning
-  - streamlit
-  - statistics
-  - " r "
+  - pydantic
+  - pytest
+  - testing
   - git
+  - openai api
+  - anthropic api
+  - hugging face
+  - transformers
   - sap
   - oracle
   - erp
-  - workflow
-  - process automation
+  - sqlite
+  - excel
+  - workflow automation
   - requirements gathering
-  - stakeholder
-  - responsible ai
-  - trustworthy ai
-  - prompt
+  - stakeholder management
+  - project management
+  - technical support
+  - bachelor's
+  - master's
 
-# Places I'd like to work. Matching any of these adds location points.
+# Places I'd like to work. A match adds location points.
 preferred_locations:
   - washington
   - "dc"
@@ -93,11 +117,28 @@ preferred_locations:
   - new york
   - nyc
 
-# Only keep jobs in the United States (or remote).
+# Employers to boost (+5) or never show. Names are matched case-insensitively.
+dream_employers: []
+never_show: []
+
+# ---------------------------------------------------------------- eligibility
 us_only: true
 
+# Employment types: full-time and internships. Postings marked any of these are dropped.
+exclude_types: ["part-time", "part time", "contract", "contractor", "temporary", "temp", "freelance", "seasonal"]
+
+# Level: internships and entry level (0-2 years of AI/ML). Graduate AI/ML projects count as
+# hands-on experience, and enterprise IT years count toward software, systems, data, testing
+# and stakeholder requirements. Postings asking for more than max_years_required are dropped;
+# ones asking for mid_level_years or more stay but are tagged "Mid-level: check requirements".
+max_years_required: 5
+mid_level_years: 3
+
+# Program dates, used for internship timing and enrollment checks.
+coursework_end: "2026-12"
+graduation: "2027-05"
 # Internship terms I can take. Listings tagged only with other terms are dropped.
-internship_terms: ["Summer 2027", "Spring 2027", "N/A"]
+internship_terms: ["Spring 2027", "Summer 2027", "N/A"]
 
 # Titles containing any of these are dropped.
 exclude_title:
@@ -113,6 +154,8 @@ exclude_title:
   - "lead "
   - phd
   - ph.d
+  - postdoc
+  - research scientist
   - hardware
   - mechanical
   - electrical
@@ -121,24 +164,22 @@ exclude_title:
   - asic
   - fpga
   - quant
+  - " ii"
+  - " iii"
+  - " iv"
+  - part-time
+  - part time
 
-# Descriptions or sponsorship notes containing any of these are dropped.
-exclude_text:
-  - "u.s. citizenship is required"
-  - "us citizenship is required"
-  - security clearance
-  - ts/sci
-  - "active clearance"
-
-# Which of my resumes to send, picked by the first matching title phrase.
+# Which of my resumes fits, picked by the first matching title phrase (a pointer only).
 resume_for:
   - { phrase: "forward deployed", resume: "Forward-deployed / FDSE resume" }
-  - { phrase: "deployment strategist", resume: "Forward-deployed / FDSE resume" }
-  - { phrase: "consult", resume: "AI consulting resume" }
   - { phrase: "data scien", resume: "Data Science resume" }
-  - { phrase: "analyst", resume: "Analyst resume" }
-  - { phrase: "data engineer", resume: "Data Science resume" }
+  - { phrase: " ai", resume: "AI Engineer resume" }
+  - { phrase: "ai/", resume: "AI Engineer resume" }
+  - { phrase: "llm", resume: "AI Engineer resume" }
+  - { phrase: "machine learning", resume: "Data Science / ML resume" }
+  - { phrase: "ml ", resume: "Data Science / ML resume" }
   - { phrase: "", resume: "AI Engineer resume" }
 
-# Jobs scoring below this are not published at all.
-min_score: 35
+# Only roles scoring above this are shown.
+min_score: 60

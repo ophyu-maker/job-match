@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Job Match dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <div>
+      <h1>Job Match</h1>
+      <p class="sub">AI Engineer, ML Engineer and related internship and entry-level roles, filtered for visa eligibility and scored against [FULL NAME]'s profile.</p>
+    </div>
+    <div class="refreshed">
+      <span class="label">Last refreshed</span>
+      <strong id="refreshed">…</strong>
+      <span id="meta" class="small"></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <details class="panel" id="datesPanel">
+    <summary>Key dates <span class="small" id="datesSummary"></span></summary>
+    <p class="small muted">Saved in this browser only. Nothing you type here is uploaded or published.</p>
+    <div class="dates" id="dates"></div>
+  </details>
+
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+
+  <section id="jobsView">
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search title, employer, location…" aria-label="Search">
+      <label>Type
+        <select id="type"><option value="">All</option><option>Internship</option><option>Full-time</option></select>
+      </label>
+      <label>Flag
+        <select id="flag"><option value="">All</option><option>CAP-EXEMPT</option><option>SPONSORS + E-VERIFY</option><option>SPONSORS</option><option>E-VERIFY</option><option>UNKNOWN</option><option>NO-H1B</option></select>
+      </label>
+      <label>Min score <output id="minOut">60</output>
+        <input id="min" type="range" min="60" max="95" step="5" value="60">
+      </label>
+      <label class="check"><input id="local" type="checkbox"> DC area / remote</label>
+      <label class="check"><input id="hideDone" type="checkbox" checked> Hide applied &amp; dismissed</label>
+    </div>
+    <p class="count" id="count"></p>
+    <ol class="jobs" id="jobs"></ol>
+    <button id="more" class="btn more" hidden>Show more</button>
+  </section>
+
+  <section id="appsView" hidden>
+    <div class="controls">
+      <button class="btn primary" id="addApp">+ Add application</button>
+      <button class="btn" id="exportXlsx">Download applications.xlsx</button>
+      <label class="btn">Import .xlsx <input type="file" id="importXlsx" accept=".xlsx,.xls,.csv" hidden></label>
+      <span class="small muted">Saved in this browser only. Download the .xlsx to keep your permanent record.</span>
+    </div>
+    <form id="appForm" class="appform" hidden>
+      <input name="company" placeholder="Employer" required>
+      <input name="title" placeholder="Position" required>
+      <input name="location" placeholder="Location">
+      <input name="url" placeholder="Posting link">
+      <input name="applied" type="date" required>
+      <button class="btn primary">Save</button>
+      <button class="btn" type="button" id="cancelApp">Cancel</button>
+    </form>
+    <h2>Active <span class="small muted" id="activeCount"></span></h2>
+    <div class="tablewrap"><table class="apps" id="activeTable"></table></div>
+    <h2>Inactive <span class="small muted" id="inactiveCount"></span></h2>
+    <div class="tablewrap"><table class="apps" id="inactiveTable"></table></div>
+  </section>
+</main>
+
+<footer class="wrap small muted">
+  <p>Postings come from employers' own job boards (Greenhouse, Lever, Ashby, Workday, university sites), the Simplify internship and new-grad lists, and Remotive. SPONSORS uses the U.S. Department of Labor's H-1B LCA disclosure data; E-VERIFY and CAP-EXEMPT come only from the employer's own posting or from the employer being a university. Anything that can't be verified is UNKNOWN. Scores and flags are a starting point: always check the posting.</p>
+</footer>
+
+<template id="tpl">
+  <li class="job">
+    <div class="score"><span></span><small>score</small></div>
+    <div class="body">
+      <a class="title" target="_blank" rel="noopener"></a>
+      <div class="line"><strong class="company"></strong> <span class="loc"></span></div>
+      <div class="tags"></div>
+      <div class="quals"></div>
+      <div class="notes"></div>
+    </div>
+    <div class="actions">
+      <a class="btn primary apply" target="_blank" rel="noopener">Apply</a>
+      <button class="btn" data-mark="saved">☆ Save</button>
+      <button class="btn" data-mark="applied">✓ Applied</button>
+      <button class="btn" data-mark="dismissed" title="Not interested">✕</button>
+    </div>
+  </li>
+</template>
+<script src="app.js"></script>
+</body>
+</html>

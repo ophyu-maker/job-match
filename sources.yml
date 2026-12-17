@@ -1,42 +1,90 @@
-# Where jobs come from. All of these are free public feeds that need no API key.
-# To follow another company, add its job-board name under the system it uses
-# (look at the company's careers page URL: boards.greenhouse.io/<name>,
-# jobs.lever.co/<name>, jobs.ashbyhq.com/<name>). A name that stops working is
-# skipped and reported in the run log.
+# Where jobs come from. All are public feeds that need no login or API key.
+# Not used: LinkedIn and USAJOBS (by choice); Indeed, Handshake and Wellfound (login or no
+# automated access). A board that stops working is skipped and listed in the run log.
+#
+# To follow another company, find its careers-page address:
+#   boards.greenhouse.io/<board>        -> greenhouse
+#   jobs.lever.co/<board>               -> lever
+#   jobs.ashbyhq.com/<board>            -> ashby
+#   <tenant>.<wdN>.myworkdayjobs.com/<site>  -> workday
 
-# Community-maintained lists of internships and new-grad roles (thousands of postings).
+# Community-maintained lists of internships and new-grad roles. Not an official source, so
+# postings from here older than 30 days are dropped.
 simplify:
   - { url: "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json", type: "Internship" }
   - { url: "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json", type: "New grad" }
 
+# AI labs, AI-focused and enterprise software companies.
 greenhouse:
-  - anthropic
-  - scaleai
-  - databricks
-  - andurilindustries
-  - datadog
-  - mongodb
-  - figma
-  - stripe
-  - robinhood
-  - airbnb
+  - { board: anthropic, name: Anthropic }
+  - { board: scaleai, name: Scale AI }
+  - { board: databricks, name: Databricks }
+  - { board: andurilindustries, name: Anduril }
+  - { board: datadog, name: Datadog }
+  - { board: mongodb, name: MongoDB }
+  - { board: figma, name: Figma }
+  - { board: stripe, name: Stripe }
+  - { board: robinhood, name: Robinhood }
+  - { board: airbnb, name: Airbnb }
 
 lever:
-  - palantir
-  - shieldai
+  - { board: palantir, name: Palantir }
 
 ashby:
-  - openai
-  - cohere
-  - perplexity
-  - notion
-  - ramp
-  - snowflake
-  - sierra
+  - { board: openai, name: OpenAI }
+  - { board: cohere, name: Cohere }
+  - { board: perplexity, name: Perplexity }
+  - { board: notion, name: Notion }
+  - { board: ramp, name: Ramp }
+  - { board: snowflake, name: Snowflake }
+  - { board: sierra, name: Sierra }
+
+# Workday career sites: big tech, enterprise software (SAP/Oracle ecosystem), consulting,
+# and universities (cap-exempt). Searched with workday_search terms below.
+workday:
+  - { tenant: nvidia, wd: wd5, site: NVIDIAExternalCareerSite, name: NVIDIA }
+  - { tenant: salesforce, wd: wd12, site: External_Career_Site, name: Salesforce }
+  - { tenant: workday, wd: wd5, site: Workday, name: Workday }
+  - { tenant: adobe, wd: wd5, site: external_experienced, name: Adobe }
+  - { tenant: intel, wd: wd1, site: External, name: Intel }
+  - { tenant: cisco, wd: wd5, site: cisco_careers, name: Cisco }
+  - { tenant: capitalone, wd: wd12, site: Capital_One, name: Capital One }
+  - { tenant: bah, wd: wd1, site: bah_jobs, name: Booz Allen Hamilton }
+  - { tenant: accenture, wd: wd103, site: AccentureCareers, name: Accenture }
+  - { tenant: guidehouse, wd: wd1, site: external, name: Guidehouse }
+  - { tenant: pwc, wd: wd3, site: US_Entry_Level_Careers, name: PwC }
+  - { tenant: mastercard, wd: wd1, site: CorporateCareers, name: Mastercard }
+  - { tenant: visa, wd: wd5, site: Visa, name: Visa }
+  - { tenant: freddiemac, wd: wd5, site: External, name: Freddie Mac }
+  - { tenant: thomsonreuters, wd: wd5, site: External_Career_Site, name: Thomson Reuters }
+  - { tenant: tmobile, wd: wd1, site: External, name: T-Mobile }
+  - { tenant: verizon, wd: wd12, site: verizon-careers, name: Verizon }
+  - { tenant: comcast, wd: wd5, site: Comcast_Careers, name: Comcast }
+  - { tenant: walmart, wd: wd5, site: WalmartExternal, name: Walmart }
+  - { tenant: humana, wd: wd5, site: humana_external_career_site, name: Humana }
+  - { tenant: morganstanley, wd: wd5, site: External, name: Morgan Stanley }
+  # Universities and research institutions
+  - { tenant: umd, wd: wd1, site: UMCP, name: University of Maryland }
+  - { tenant: uva, wd: wd1, site: UVAJobs, name: University of Virginia }
+  - { tenant: american, wd: wd1, site: au, name: American University }
+  - { tenant: howard, wd: wd1, site: HU, name: Howard University }
+  - { tenant: cmu, wd: wd5, site: cmu, name: Carnegie Mellon University }
+  - { tenant: usc, wd: wd5, site: ExternalUSCCareers, name: University of Southern California }
+  - { tenant: uchicago, wd: wd5, site: External, name: University of Chicago }
+  - { tenant: northeastern, wd: wd1, site: careers, name: Northeastern University }
+  - { tenant: osu, wd: wd1, site: OSUCareers, name: Ohio State University }
+  - { tenant: psu, wd: wd1, site: PSU_Staff, name: Pennsylvania State University }
+  - { tenant: utaustin, wd: wd1, site: UTstaff, name: University of Texas at Austin }
+  - { tenant: rochester, wd: wd5, site: UR_Staff, name: University of Rochester }
+
+workday_search: ["artificial intelligence", "AI engineer", "machine learning", "LLM", "data scientist"]
+
+# PeopleAdmin university job sites (Atom feeds).
+peopleadmin:
+  - { url: "https://www.gwu.jobs", name: George Washington University }
 
 # Remote jobs from remotive.com, searched with these terms.
 remotive_search:
   - "ai engineer"
   - "machine learning"
-  - "data scientist"
   - "llm"

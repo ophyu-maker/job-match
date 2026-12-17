@@ -2,11 +2,11 @@ name: Update jobs
 
 on:
   schedule:
-    - cron: "0 11 * * *"   # every day, 6 AM Eastern (7 AM during daylight time)
+    - cron: "0 11,17 * * *"   # 6 AM and 12 PM Eastern (EST; one hour later during daylight time)
   workflow_dispatch:        # "Run workflow" button on the Actions tab
   push:
     branches: [main]
-    paths: [profile.yml, sources.yml, scripts/**]
+    paths: [profile.yml, sources.yml, scripts/fetch_jobs.py, data/**]
 
 permissions:
   contents: write
@@ -34,4 +34,5 @@ jobs:
           git add docs/jobs.json
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Update jobs $(date -u +%Y-%m-%d)"
+          git pull --rebase
           git push
