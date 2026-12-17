@@ -46,7 +46,7 @@ target_roles:
   - { phrase: "ai/ml", weight: 40, group: other }
   - { phrase: "artificial intelligence", weight: 38, group: other }
   - { phrase: "machine learning", weight: 38, group: ml }
-  - { phrase: "ai ", weight: 36, group: other }
+  - { phrase: "ai ", weight: 30, group: other }
   - { phrase: "forward deployed", weight: 34, group: other }
   - { phrase: "data scientist", weight: 30, group: other }
   - { phrase: "data science", weight: 30, group: other }
@@ -169,6 +169,27 @@ exclude_title:
   - " iv"
   - part-time
   - part time
+  - distinguished
+  - architect
+  - professor
+  - faculty
+  - lecturer
+  - instructor
+  - recruiter
+  - recruiting
+  - account executive
+  - sales
+  - legal
+  - counsel
+  - policy
+  - marketing
+  - designer
+  - enforcement
+  - engineer 3
+  - engineer 4
+  - engineer 5
+  - scientist 3
+  - scientist 4
 
 # Which of my resumes fits, picked by the first matching title phrase (a pointer only).
 resume_for:
