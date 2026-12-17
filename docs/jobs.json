@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T21:06+00:00",
- "scanned": 17317,
+ "updated": "2026-12-17T21:41+00:00",
+ "scanned": 17295,
  "sponsor_data": "",
  "failed_sources": [
   "workday:nvidia: HTTPError",
@@ -18,17 +18,13 @@
   "workday:thomsonreuters: HTTPError",
   "workday:tmobile: HTTPError",
   "workday:comcast: HTTPError",
-  "workday:walmart: HTTPError",
-  "workday:humana: HTTPError",
   "workday:morganstanley: HTTPError",
   "workday:umd: HTTPError",
   "workday:uva: HTTPError",
   "workday:american: HTTPError",
-  "workday:howard: HTTPError",
   "workday:cmu: HTTPError",
   "workday:usc: HTTPError",
   "workday:uchicago: HTTPError",
-  "workday:northeastern: HTTPError",
   "workday:osu: HTTPError",
   "workday:psu: HTTPError",
   "workday:utaustin: HTTPError",
@@ -487,193 +483,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "AI Engineer 5 (AI Foundations, Agentic Systems and Personalization)",
-   "company": "Capital One",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-5--AI-Foundations--Agentic-Systems-and-Personalization-_R1007158-1",
-   "locations": [
-    "New York, NY",
-    "McLean, VA",
-    "Cambridge, MA",
-    "San Jose, CA"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-07",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$229,900 - $262,400",
-   "score": 83,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Mid-level: check requirements",
-   "met": [
-    "python",
-    "machine learning",
-    "technical support",
-    "bachelor's",
-    "master's"
-   ],
-   "gaps": [],
-   "notes": [
-    "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Engineer 5 (AI Foundations)",
-   "company": "Capital One",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-5--AI-Foundations-_R1007059",
-   "locations": [
-    "New York, NY",
-    "McLean, VA",
-    "San Jose, CA"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-07",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$229,900 - $262,400",
-   "score": 83,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Mid-level: check requirements",
-   "met": [
-    "python",
-    "machine learning",
-    "technical support",
-    "bachelor's",
-    "master's"
-   ],
-   "gaps": [],
-   "notes": [
-    "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Engineer 5 (Gen AI Platform Services: Agentic AI, Guardrails, Evaluation)",
-   "company": "Capital One",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Francisco--CA/AI-Engineer-5--Gen-AI-Platform-Services--Agentic-AI--Guardrails--Evaluation-_R1003168-1",
-   "locations": [
-    "San Francisco,  CA",
-    "McLean, VA",
-    "Cambridge, MA",
-    "San Jose, CA",
-    "New York, NY"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-01",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$229,900 - $262,400",
-   "score": 83,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Mid-level: check requirements",
-   "met": [
-    "python",
-    "machine learning",
-    "technical support",
-    "bachelor's",
-    "master's"
-   ],
-   "gaps": [],
-   "notes": [
-    "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Engineer 5 (Gen AI Platform Services: Agentic Systems)",
-   "company": "Capital One",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/AI-Engineer-5--Gen-AI-Platform-Services--Agentic-Systems-_R1003178-1",
-   "locations": [
-    "New York, NY",
-    "San Francisco,  CA",
-    "McLean, VA",
-    "Cambridge, MA",
-    "San Jose, CA"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-01",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$229,900 - $262,400",
-   "score": 83,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Mid-level: check requirements",
-   "met": [
-    "python",
-    "machine learning",
-    "technical support",
-    "bachelor's",
-    "master's"
-   ],
-   "gaps": [],
-   "notes": [
-    "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Engineer 5 (Gen AI Platform Services: Agentic AI)",
-   "company": "Capital One",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/AI-Engineer-5--Gen-AI-Platform-Services--Agentic-AI-_R1003179-1",
-   "locations": [
-    "San Jose, CA",
-    "San Francisco,  CA",
-    "McLean, VA",
-    "Cambridge, MA",
-    "New York, NY"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-01",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$229,900 - $262,400",
-   "score": 83,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Mid-level: check requirements",
-   "met": [
-    "python",
-    "machine learning",
-    "technical support",
-    "bachelor's",
-    "master's"
-   ],
-   "gaps": [],
-   "notes": [
-    "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "AI/ML Engineer",
    "company": "Booz Allen",
    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1",
@@ -877,37 +686,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Summer 2027 Intern - AI Builder",
-   "company": "Salesforce",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
-   "locations": [
-    "New York - New York"
-   ],
-   "source": "Workday",
-   "type": "Internship",
-   "posted": "2026-12-14",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$47 - $57 per hour",
-   "score": 82,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "Posting says: “…related engineering discipline, with an expected graduation between Winter 2027 and Spring 2028.  • Exposure to Python, JavaScript/Type…”",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [
-    "python",
-    "llm",
-    "ai agents",
-    "prompt engineering"
-   ],
-   "gaps": [],
-   "notes": [],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Applied AI Engineer",
    "company": "Visionist",
    "url": "https://jobs.jobvite.com/visionist/job/oGHbBfwT?nl=1&nl=1&fr=false",
@@ -1005,76 +783,6 @@
    "resume": "Data Science / ML resume"
   },
   {
-   "title": "Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)",
-   "company": "Capital One",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871",
-   "locations": [
-    "San Jose, CA",
-    "San Francisco,  CA",
-    "McLean, VA",
-    "Cambridge, MA",
-    "New York, NY"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-02",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$218,700 - $249,600",
-   "score": 81,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Level not stated",
-   "met": [
-    "technical support",
-    "master's"
-   ],
-   "gaps": [],
-   "notes": [
-    "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)",
-   "company": "Capital One",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1",
-   "locations": [
-    "San Jose, CA",
-    "San Francisco,  CA",
-    "McLean, VA",
-    "Cambridge, MA",
-    "New York, NY"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-02",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$262,500 - $299,600",
-   "score": 81,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Level not stated",
-   "met": [
-    "technical support",
-    "master's"
-   ],
-   "gaps": [],
-   "notes": [
-    "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Cyber Partner Applied AI Architect",
    "company": "OpenAI",
    "url": "https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747",
@@ -1104,6 +812,50 @@
     "rest api"
    ],
    "gaps": [],
+   "notes": [],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Associate AI Engineer",
+   "company": "Northeastern University",
+   "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Associate-AI-Engineer_R141445",
+   "locations": [
+    "Boston, MA (Main Campus)"
+   ],
+   "source": "Workday",
+   "type": "Full-time",
+   "posted": "2026-11-23",
+   "terms": [],
+   "work_mode": "",
+   "salary": "$87,785.00 - $123,998.75",
+   "score": 81,
+   "group": "ai",
+   "flag": "CAP-EXEMPT",
+   "flag_detail": "University or college employer",
+   "flag_rank": 0,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [
+    "python",
+    "sql",
+    "pytorch",
+    "machine learning",
+    "nlp",
+    "llm",
+    "prompt engineering",
+    "evaluation",
+    "statistics",
+    "data visualization",
+    "rest api",
+    "testing",
+    "bachelor's"
+   ],
+   "gaps": [
+    "fine-tuning",
+    "airflow",
+    "mlops"
+   ],
    "notes": [],
    "resume": "AI Engineer resume"
   },
@@ -2348,6 +2100,38 @@
     "Feed has no description: open the posting to check requirements"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Associate, Data Scientist - US Card",
+   "company": "Capital One",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1",
+   "locations": [
+    "McLean, VA"
+   ],
+   "source": "Workday",
+   "type": "Full-time",
+   "posted": "2026-12-17",
+   "terms": [],
+   "work_mode": "",
+   "salary": "$116,600 - $133,100",
+   "score": 77,
+   "group": "other",
+   "flag": "NO-H1B",
+   "flag_detail": "Posting says it won't sponsor H-1B; OPT / STEM OPT work is still possible",
+   "flag_rank": 5,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [
+    "statistics",
+    "technical support",
+    "bachelor's"
+   ],
+   "gaps": [],
+   "notes": [
+    "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
+   ],
+   "resume": "Data Science resume"
   },
   {
    "title": "AI Engineering Intern",
@@ -4012,35 +3796,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Counsel - AI Infrastructure and Strategic Transactions",
-   "company": "Verizon",
-   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Counsel---AI-Infrastructure-and-Strategic-Transactions_R-1102913-1",
-   "locations": [
-    "Basking Ridge, New Jersey",
-    "Washington, District of Columbia"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-08",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$161,000.00 - $280,000.00",
-   "score": 75,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Level not stated",
-   "met": [
-    "stakeholder management"
-   ],
-   "gaps": [],
-   "notes": [],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Agentic AI Engineer Intern - Summer 2027",
    "company": "NVIDIA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
@@ -4130,47 +3885,6 @@
     "stakeholder management"
    ],
    "gaps": [],
-   "notes": [],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Engineer — AI Platform Engineering",
-   "company": "Verizon",
-   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Irving-Texas/AI-Engineer---AI-Platform-Engineering_R-1104556-1",
-   "locations": [
-    "Irving, Texas",
-    "Basking Ridge, New Jersey"
-   ],
-   "source": "Workday",
-   "type": "Full-time",
-   "posted": "2026-12-02",
-   "terms": [],
-   "work_mode": "",
-   "salary": "$101,000.00 - $194,000.00",
-   "score": 75,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Level not stated",
-   "met": [
-    "python",
-    "machine learning",
-    "llm",
-    "ai agents",
-    "rest api",
-    "git",
-    "testing",
-    "bachelor's"
-   ],
-   "gaps": [
-    "react",
-    "aws",
-    "gcp",
-    "kubernetes"
-   ],
    "notes": [],
    "resume": "AI Engineer resume"
   },
@@ -6644,6 +6358,45 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Full Stack Engineer 4- People Tech- GenAI & Agentic Systems (LangChain, LangGraph)",
+   "company": "Capital One",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--People-Tech--GenAI---Agentic-Systems--LangChain--LangGraph-_R1006035",
+   "locations": [
+    "McLean, VA",
+    "Richmond, VA",
+    "New York, NY",
+    "Plano, TX"
+   ],
+   "source": "Workday",
+   "type": "Full-time",
+   "posted": "2026-12-16",
+   "terms": [],
+   "work_mode": "",
+   "salary": "$197,300 - $225,100",
+   "score": 70,
+   "group": "ai",
+   "flag": "NO-H1B",
+   "flag_detail": "Posting says it won't sponsor H-1B; OPT / STEM OPT work is still possible",
+   "flag_rank": 5,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Level not stated",
+   "met": [
+    "statistics",
+    "technical support",
+    "bachelor's"
+   ],
+   "gaps": [
+    "aws",
+    "gcp",
+    "azure"
+   ],
+   "notes": [
+    "Asks for 2+ years: your graduate AI/ML projects and enterprise IT years may count"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
    "company": "Genentech",
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185",
@@ -8557,6 +8310,44 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Full-stack Engineer 4, Agentic Orchestration",
+   "company": "Capital One",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Agentic-Orchestration_R1002667",
+   "locations": [
+    "New York, NY",
+    "Richmond, VA",
+    "McLean, VA"
+   ],
+   "source": "Workday",
+   "type": "Full-time",
+   "posted": "2026-12-17",
+   "terms": [],
+   "work_mode": "",
+   "salary": "$179,400 - $204,700",
+   "score": 67,
+   "group": "ai",
+   "flag": "NO-H1B",
+   "flag_detail": "Posting says it won't sponsor H-1B; OPT / STEM OPT work is still possible",
+   "flag_rank": 5,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Level not stated",
+   "met": [
+    "statistics",
+    "technical support",
+    "bachelor's"
+   ],
+   "gaps": [
+    "aws",
+    "gcp",
+    "azure"
+   ],
+   "notes": [
+    "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Data Scientist Product, Corporate Strategy",
    "company": "Robinhood",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149",
@@ -10132,6 +9923,36 @@
     "azure"
    ],
    "notes": [],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Library Systems and AI Infrastructure Administrator",
+   "company": "Northeastern University",
+   "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/Library-Systems-and-AI-Infrastructure-Administrator_R143300",
+   "locations": [
+    "Boston, MA (Main Campus)"
+   ],
+   "source": "Workday",
+   "type": "Full-time",
+   "posted": "2026-12-01",
+   "terms": [],
+   "work_mode": "",
+   "salary": "$87,785.00 - $123,998.75",
+   "score": 65,
+   "group": "other",
+   "flag": "CAP-EXEMPT",
+   "flag_detail": "University or college employer",
+   "flag_rank": 0,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Mid-level: check requirements",
+   "met": [
+    "bachelor's"
+   ],
+   "gaps": [],
+   "notes": [
+    "Asks for 4+ years: your graduate AI/ML projects and enterprise IT years may count"
+   ],
    "resume": "AI Engineer resume"
   },
   {
@@ -11831,6 +11652,44 @@
    "gaps": [],
    "notes": [
     "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "ML Performance Engineer, Agentic Systems and Physical AI",
+   "company": "Northeastern University",
+   "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Boston-MA-Main-Campus/ML-Performance-Engineer--Agentic-Systems-and-Physical-AI_R143498",
+   "locations": [
+    "Boston, MA (Main Campus)"
+   ],
+   "source": "Workday",
+   "type": "Full-time",
+   "posted": "2026-11-25",
+   "terms": [],
+   "work_mode": "",
+   "salary": "$76,335.00 - $107,823.75",
+   "score": 64,
+   "group": "ai",
+   "flag": "CAP-EXEMPT",
+   "flag_detail": "University or college employer",
+   "flag_rank": 0,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Level not stated",
+   "met": [
+    "machine learning",
+    "deep learning",
+    "llm",
+    "ai agents",
+    "data analysis",
+    "master's"
+   ],
+   "gaps": [
+    "computer vision",
+    "rag"
+   ],
+   "notes": [
+    "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
    "resume": "AI Engineer resume"
   },
