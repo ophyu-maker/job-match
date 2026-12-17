@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:47+00:00",
+ "updated": "2026-12-17T20:49+00:00",
  "scanned": 17216,
  "failed_sources": [],
  "jobs": [
@@ -26,91 +26,6 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
-   "title": "Applied AI Architect, Large Enterprise",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/b31c12f3-ec29-4fbe-a22e-6c683303764c",
-   "locations": [
-    "Stockholm, Sweden",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-14",
-   "terms": [],
-   "sponsorship": "",
-   "score": 96,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Architect, Large Enterprise",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/36fdedc4-7ffc-44b4-bac7-71cc194e4c35",
-   "locations": [
-    "Amsterdam, Netherlands",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-14",
-   "terms": [],
-   "sponsorship": "",
-   "score": 96,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Forward Deployed Engineer, Frontier Engineering",
-   "company": "Snowflake",
-   "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
-   "locations": [
-    "IN-Bangalore-MSO",
-    "IN-Mumbai-MSO",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-03",
-   "terms": [],
-   "sponsorship": "",
-   "score": 96,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, sql, pandas, llm, generative ai, agent, evaluation, erp",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer",
-   "company": "Snowflake",
-   "url": "https://jobs.ashbyhq.com/snowflake/d5717e58-41aa-4e77-9385-721de688df9e",
-   "locations": [
-    "AU-Sydney",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-30",
-   "terms": [],
-   "sponsorship": "",
-   "score": 96,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, sql, pandas, llm, generative ai, agent, evaluation, erp",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
    "title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
    "company": "Databricks",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
@@ -131,49 +46,6 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
-   "title": "Forward Deployed Engineer, Agentic Platform (Korea)",
-   "company": "Cohere",
-   "url": "https://jobs.ashbyhq.com/cohere/031c2335-db85-4265-8a88-a54b911be36a",
-   "locations": [
-    "Korea",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-13",
-   "terms": [],
-   "sponsorship": "",
-   "score": 90,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, large language model, agent, evaluation, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer, Agentic Platform (UK Public Sector)",
-   "company": "Cohere",
-   "url": "https://jobs.ashbyhq.com/cohere/691982e3-9357-42e4-b4c3-a65cae906935",
-   "locations": [
-    "United Kingdom",
-    "London",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-08-24",
-   "terms": [],
-   "sponsorship": "",
-   "score": 90,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, large language model, agent, evaluation, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
    "title": "Forward Deployed Engineer",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5302966008",
@@ -189,57 +61,6 @@
    "reasons": [
     "role: forward deployed",
     "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer, Agentic Platform (Europe)",
-   "company": "Cohere",
-   "url": "https://jobs.ashbyhq.com/cohere/2d256112-b336-4539-8133-a0bf7f6698f0",
-   "locations": [
-    "Europe",
-    "London",
-    "Paris",
-    "Berlin",
-    "United Kingdom",
-    "Prague",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-05-12",
-   "terms": [],
-   "sponsorship": "",
-   "score": 90,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, large language model, agent, evaluation, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer, Agentic Platform",
-   "company": "Cohere",
-   "url": "https://jobs.ashbyhq.com/cohere/75c0032c-7200-48bf-9d6d-355880dd93d9",
-   "locations": [
-    "Middle East",
-    "Dubai",
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Riyadh",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-03-04",
-   "terms": [],
-   "sponsorship": "",
-   "score": 90,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, large language model, agent, evaluation, git, erp, workflow",
     "preferred location"
    ],
    "resume": "Forward-deployed / FDSE resume"
@@ -284,48 +105,6 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
-   "title": "Applied AI Architect, Cyber | Korea",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2",
-   "locations": [
-    "Seoul, South Korea",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-14",
-   "terms": [],
-   "sponsorship": "",
-   "score": 88,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, agent, evaluation, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Architect, Large Enterprise",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/f9818cd7-66b3-4d68-a354-868ea1ce976e",
-   "locations": [
-    "Paris, France",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-25",
-   "terms": [],
-   "sponsorship": "",
-   "score": 88,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Applied AI Architect, Technology Partnerships",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491480008",
@@ -341,48 +120,6 @@
    "reasons": [
     "role: applied ai",
     "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer, Large Enterprise",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/0cbc002e-bd6e-4aa3-9dbc-ed7fe59511ea",
-   "locations": [
-    "Munich, Germany",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-09",
-   "terms": [],
-   "sponsorship": "",
-   "score": 88,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer, Digital Natives",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/7be58f3a-6005-42ed-86fa-77773ebfb294",
-   "locations": [
-    "London, UK",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-03",
-   "terms": [],
-   "sponsorship": "",
-   "score": 88,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, git, erp, workflow, stakeholder",
     "preferred location"
    ],
    "resume": "AI Engineer resume"
@@ -408,29 +145,6 @@
     "preferred location"
    ],
    "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Applied AI Engineer",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
-   "locations": [
-    "Delhi, India",
-    "Mumbai, India",
-    "Bangalore - Remote",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-03",
-   "terms": [],
-   "sponsorship": "",
-   "score": 86,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
   },
   {
    "title": "Applied AI Engineer, Mid-Market Enterprise",
@@ -602,27 +316,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Applied AI Architect, Large Enterprise",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/c00094f9-e071-4870-afec-104beb3ce499",
-   "locations": [
-    "Munich, Germany",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-01-23",
-   "terms": [],
-   "sponsorship": "",
-   "score": 86,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Forward Deployed Engineer",
    "company": "Databricks",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002",
@@ -659,50 +352,6 @@
    "reasons": [
     "role: forward deployed",
     "skills: python, sql, statistics, erp",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Product Infra - Performance",
-   "company": "Cohere",
-   "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
-   "locations": [
-    "Canada",
-    "Toronto",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-15",
-   "terms": [],
-   "sponsorship": "",
-   "score": 85,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, agent, git, erp",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Product Infra - Reliability",
-   "company": "Cohere",
-   "url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
-   "locations": [
-    "Toronto",
-    "Canada",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-15",
-   "terms": [],
-   "sponsorship": "",
-   "score": 85,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, agent, git, erp",
     "preferred location"
    ],
    "resume": "Forward-deployed / FDSE resume"
@@ -770,69 +419,6 @@
     "preferred location"
    ],
    "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Applied AI Engineer, Digital Natives",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/0ed5f6c7-3977-4da9-9961-202fe76de456",
-   "locations": [
-    "S\u00e3o Paulo",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-23",
-   "terms": [],
-   "sponsorship": "",
-   "score": 85,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, generative ai, agent, evaluation, git, erp, prompt",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer, Digital Natives",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/112e34f2-45da-4a08-adf4-cc29398938df",
-   "locations": [
-    "Paris, France",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-20",
-   "terms": [],
-   "sponsorship": "",
-   "score": 85,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer, Digital Natives",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/d039c0ef-ab36-4d40-bc5e-5c70295b2eb7",
-   "locations": [
-    "Munich, Germany",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-13",
-   "terms": [],
-   "sponsorship": "",
-   "score": 85,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
   },
   {
    "title": "Applied AI Engineer, API Platform, Digital Natives",
@@ -921,31 +507,6 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
-   "title": "Applied AI Architect, Cyber",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/7ad26793-3f0d-4336-91e8-1aaf800cfdae",
-   "locations": [
-    "Dublin, Ireland",
-    "Munich, Germany",
-    "Stockholm, Sweden",
-    "Paris, France",
-    "London, UK",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-01",
-   "terms": [],
-   "sponsorship": "",
-   "score": 84,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, agent, evaluation, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Applied AI Architect, Beneficial Deployments (Non-Profits)",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5484035008",
@@ -1004,48 +565,6 @@
     "preferred location"
    ],
    "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Forward Deployed Engineer (FDE), Cyber - Tokyo",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/77a73c98-cdc9-4cc2-9cf8-ec49ef952856",
-   "locations": [
-    "Tokyo, Japan",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-20",
-   "terms": [],
-   "sponsorship": "",
-   "score": 83,
-   "reasons": [
-    "role: forward deployed",
-    "skills: agent, evaluation, erp, workflow, stakeholder, prompt",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer (FDE), Cyber - London",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4",
-   "locations": [
-    "London, UK",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-20",
-   "terms": [],
-   "sponsorship": "",
-   "score": 83,
-   "reasons": [
-    "role: forward deployed",
-    "skills: agent, evaluation, erp, workflow, stakeholder, prompt",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Forward Deployed Engineer (FDE), Financial Services- NYC",
@@ -1151,48 +670,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Applied AI Architect (Brazil)",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/5db54c88-2ff4-4a2e-98e2-68439d59e3df",
-   "locations": [
-    "S\u00e3o Paulo",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-13",
-   "terms": [],
-   "sponsorship": "",
-   "score": 83,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Architect",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/b47aae11-78e1-4321-947a-94a2fa3e83b4",
-   "locations": [
-    "Sydney, Australia",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-01",
-   "terms": [],
-   "sponsorship": "",
-   "score": 83,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Applied AI, Research Engineer ",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390811008",
@@ -1208,69 +685,6 @@
    "reasons": [
     "role: applied ai",
     "skills: llm, large language model, agent, git, erp, workflow, stakeholder, trustworthy ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Architect, Education",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/98bffd0e-05cf-4748-93f1-b115c84e37b4",
-   "locations": [
-    "London, UK",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-02",
-   "terms": [],
-   "sponsorship": "",
-   "score": 83,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Architect",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/b8fbe6d1-6363-4366-8484-de32cf4d1410",
-   "locations": [
-    "Singapore",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-08-31",
-   "terms": [],
-   "sponsorship": "",
-   "score": 83,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Architect",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/ad06299f-d4e2-4de6-a925-b2e94b3c1d0b",
-   "locations": [
-    "Seoul, South Korea",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-06-19",
-   "terms": [],
-   "sponsorship": "",
-   "score": 83,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
     "preferred location"
    ],
    "resume": "AI Engineer resume"
@@ -1317,29 +731,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Applied AI Architect",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/28cd6fe2-4096-426b-8b08-52a66458e2c6",
-   "locations": [
-    "Delhi, India",
-    "Mumbai, India",
-    "Bangalore - Remote",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2025-11-17",
-   "terms": [],
-   "sponsorship": "",
-   "score": 83,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Applied AI Architect, Industries",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/4461444008",
@@ -1358,30 +749,6 @@
     "preferred location"
    ],
    "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Product Infra",
-   "company": "Cohere",
-   "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
-   "locations": [
-    "Canada",
-    "Ottawa",
-    "Toronto",
-    "Montreal",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-16",
-   "terms": [],
-   "sponsorship": "",
-   "score": 82,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, git, erp",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Master's Machine Learning Engineer, Intern",
@@ -1490,69 +857,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Applied AI Engineer, Startups",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/a49dc6f5-752e-4c4b-9e48-1e73d6981220",
-   "locations": [
-    "Singapore",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-03",
-   "terms": [],
-   "sponsorship": "",
-   "score": 81,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, llm, generative ai, erp",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer, Startups (Korean-speaking)",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e",
-   "locations": [
-    "Seoul, South Korea",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-02",
-   "terms": [],
-   "sponsorship": "",
-   "score": 81,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, llm, generative ai, erp",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Architect, Cyber",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/97e3df39-8a0b-493d-8cc4-c35e01491516",
-   "locations": [
-    "Vancouver",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-10",
-   "terms": [],
-   "sponsorship": "",
-   "score": 81,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, agent, evaluation, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Applied AI Architect, Beneficial Deployments (Global & Public Health)",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471361008",
@@ -1568,27 +872,6 @@
    "reasons": [
     "role: applied ai",
     "skills: llm, git, erp, stakeholder, trustworthy ai, prompt",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Technical Sales Enablement Lead, Applied AI Architecture EMEA",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/a4453a40-6853-4361-a7c0-99accafae797",
-   "locations": [
-    "London, UK",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-15",
-   "terms": [],
-   "sponsorship": "",
-   "score": 80,
-   "reasons": [
-    "role: applied ai",
-    "skills: evaluation, erp, workflow",
     "preferred location"
    ],
    "resume": "AI Engineer resume"
@@ -1632,27 +915,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Applied AI Engineer",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/83730f3e-3a96-476e-afb0-15f1f045ab03",
-   "locations": [
-    "Sydney, Australia",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-22",
-   "terms": [],
-   "sponsorship": "",
-   "score": 80,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Machine Learning Data Scientist - Consumer Forecasting",
    "company": "Openai",
    "url": "https://jobs.ashbyhq.com/openai/0ca02747-5c97-432b-95c5-4b9099bce992",
@@ -1672,27 +934,6 @@
     "preferred location"
    ],
    "resume": "Data Science resume"
-  },
-  {
-   "title": "Forward Deployed Architect",
-   "company": "Notion",
-   "url": "https://jobs.ashbyhq.com/notion/8cb74a17-1685-4f92-8314-6ef6264b5085",
-   "locations": [
-    "Seoul, South Korea",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-01",
-   "terms": [],
-   "sponsorship": "",
-   "score": 80,
-   "reasons": [
-    "role: forward deployed",
-    "skills: sql, agent, evaluation, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Applied AI Engineer, Beneficial Deployments, Life Sciences (Molecular Design)",
@@ -1731,111 +972,6 @@
    "reasons": [
     "role: applied ai",
     "skills: python, llm, agent, evaluation, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Architect, Partner",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/0916f210-e851-493c-b8ec-51cf00152be1",
-   "locations": [
-    "Tokyo, Japan",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-16",
-   "terms": [],
-   "sponsorship": "",
-   "score": 80,
-   "reasons": [
-    "role: applied ai",
-    "skills: python, llm, agent, evaluation, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/8acfba11-707e-4d8e-a860-88643fae24ba",
-   "locations": [
-    "Singapore",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-15",
-   "terms": [],
-   "sponsorship": "",
-   "score": 80,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer, Cyber",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/29f15e50-1611-4256-afad-03b7df0b7aa7",
-   "locations": [
-    "Singapore",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-07-08",
-   "terms": [],
-   "sponsorship": "",
-   "score": 80,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer - Tokyo",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/4762783e-61e1-4d36-af1d-8dee3c5f70e2",
-   "locations": [
-    "Tokyo, Japan",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-03-25",
-   "terms": [],
-   "sponsorship": "",
-   "score": 80,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, erp, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Applied AI Engineer",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/04435c05-7a05-4802-894d-c173327fbac8",
-   "locations": [
-    "Seoul, South Korea",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-01-06",
-   "terms": [],
-   "sponsorship": "",
-   "score": 80,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, agent, evaluation, erp, workflow, stakeholder",
     "preferred location"
    ],
    "resume": "AI Engineer resume"
@@ -1882,27 +1018,6 @@
     "preferred location"
    ],
    "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Dublin",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/b40efa93-da3c-4593-bc98-03d203cd0488",
-   "locations": [
-    "Dublin, Ireland",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-23",
-   "terms": [],
-   "sponsorship": "",
-   "score": 78,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Cyber Partner Applied AI Architect",
@@ -2229,6 +1344,25 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Applied AI Architect, Industries",
+   "company": "Anthropic",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
+   "locations": [
+    "Z\u00fcrich, CH"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-11-24",
+   "terms": [],
+   "sponsorship": "",
+   "score": 76,
+   "reasons": [
+    "role: applied ai",
+    "skills: python, llm, evaluation, machine learning, git, erp, stakeholder, trustworthy ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI Solutions Engineer",
    "company": "Ramp",
    "url": "https://jobs.ashbyhq.com/ramp/8efd3a0a-fc66-46e2-9415-bffba10e2919",
@@ -2335,6 +1469,27 @@
   },
   {
    "title": "Applied AI Engineer Intern",
+   "company": "Silna Health",
+   "url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-15",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 75,
+   "reasons": [
+    "role: ai engineer",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Applied AI Engineer Intern",
    "company": "Toll Brothers",
    "url": "https://jobs-tollbrothers.icims.com/jobs/26869/job?mobile=true&needsRedirect=false",
    "locations": [
@@ -2346,6 +1501,25 @@
    "terms": [
     "N/A"
    ],
+   "sponsorship": "Other",
+   "score": 75,
+   "reasons": [
+    "role: ai engineer",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Engineer",
+   "company": "eClerx",
+   "url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-14",
+   "terms": [],
    "sponsorship": "Other",
    "score": 75,
    "reasons": [
@@ -2396,52 +1570,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Forward Deployed Engineer, Infrastructure Specialist (Canada)",
-   "company": "Cohere",
-   "url": "https://jobs.ashbyhq.com/cohere/be48aafc-9610-4ebd-8414-a0722a3cd59a",
-   "locations": [
-    "Toronto",
-    "Canada",
-    "Vancouver",
-    "Ottawa",
-    "Montreal",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-30",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: agent, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Applied AI Engineer, Startups (Mandarin-speaking)",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/502fcf97-75b2-4e54-9957-a29cee8eb1ca",
-   "locations": [
-    "Singapore",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-19",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, llm, generative ai, erp",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Applied AI Engineer, Startups (Physical AI)",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
@@ -2459,111 +1587,6 @@
     "skills: llm, agent, evaluation, git, erp, workflow, trustworthy ai, prompt"
    ],
    "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Partner Applied AI Engineer - LATAM",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/e808f3eb-f1bc-42ed-bf0c-12e339cabc92",
-   "locations": [
-    "S\u00e3o Paulo",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-14",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, generative ai, erp, stakeholder",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Paris",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/9ddb1bd1-3ee0-4350-88f7-3710057b8c93",
-   "locations": [
-    "Paris, France",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-05",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Munich",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/05223b5a-5ff1-4fe7-9f97-4ef7fc68b8ef",
-   "locations": [
-    "Munich, Germany",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-05",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Zurich",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/067788c8-505b-4296-bc05-d5699cb87a1f",
-   "locations": [
-    "Zurich, Switzerland",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-05",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - London",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/cf83e70e-6949-480f-ad97-df0f22cd0283",
-   "locations": [
-    "London, UK",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-25",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Forward Deployed Engineer (FDE) - Seattle",
@@ -2630,52 +1653,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Forward Deployed Engineer, Infrastructure Specialist (Middle East)",
-   "company": "Cohere",
-   "url": "https://jobs.ashbyhq.com/cohere/291e5dee-dcda-49e6-a1b6-dae0d48f80af",
-   "locations": [
-    "Middle East",
-    "Dubai",
-    "United Arab Emirates",
-    "Saudi Arabia",
-    "Riyadh",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-10",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: agent, git, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Madrid (Spanish-speaking)",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/14c5d693-7e85-4c26-8ca7-0b6f68fe6ace",
-   "locations": [
-    "Madrid, Spain",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-08",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
    "title": "Forward Deployed Architect",
    "company": "Notion",
    "url": "https://jobs.ashbyhq.com/notion/3e988191-692b-48b7-969f-61c000c1636e",
@@ -2698,48 +1675,6 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
-   "title": "Forward Deployed Engineer - Sydney",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/9e39d642-6c78-4c21-bc86-49b1773c933c",
-   "locations": [
-    "Sydney, Australia",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-08-13",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Applied AI Engineer, Startups ",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/eacbd123-83fb-42c6-a5d5-e914b8e135b8",
-   "locations": [
-    "Tokyo, Japan",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-08-04",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: ai engineer",
-    "skills: python, llm, generative ai, erp",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Applied AI Engineer, Plugins",
    "company": "Openai",
    "url": "https://jobs.ashbyhq.com/openai/ca9e0aeb-6df1-4b73-8ec0-2e9e124712f1",
@@ -2759,27 +1694,6 @@
     "preferred location"
    ],
    "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Seoul",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/b43339a1-e830-4761-a193-3438f34f9ebb",
-   "locations": [
-    "Seoul, South Korea",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-06-23",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Applied AI Engineer, Startups",
@@ -2818,27 +1732,6 @@
    "reasons": [
     "role: forward deployed",
     "skills: python, llm, agent, evaluation, erp, workflow, prompt"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Singapore",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/4c078f82-93b9-427c-8fd8-95de198884b4",
-   "locations": [
-    "Singapore",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-04-21",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
    ],
    "resume": "Forward-deployed / FDSE resume"
   },
@@ -2903,27 +1796,6 @@
     "preferred location"
    ],
    "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - Tokyo",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/51b17595-3a70-43be-a333-3a3952303284",
-   "locations": [
-    "Tokyo, Japan",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2025-09-16",
-   "terms": [],
-   "sponsorship": "",
-   "score": 75,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, workflow, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
@@ -3008,27 +1880,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Forward Deployed Engineer (FDE), Life Sciences - London",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/d2ab1c9b-5c0c-4b43-a7c3-c9301854c023",
-   "locations": [
-    "London, UK",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-24",
-   "terms": [],
-   "sponsorship": "",
-   "score": 73,
-   "reasons": [
-    "role: forward deployed",
-    "skills: evaluation, workflow",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
    "title": "Data Scientist, Integrity",
    "company": "Openai",
    "url": "https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789",
@@ -3067,6 +1918,25 @@
     "role: ai engineer",
     "skills: generative ai, erp",
     "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Applied AI Engineer",
+   "company": "Scale AI",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751059005",
+   "locations": [
+    "Kuwait City, Kuwait"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-11-06",
+   "terms": [],
+   "sponsorship": "",
+   "score": 73,
+   "reasons": [
+    "role: ai engineer",
+    "skills: python, llm, agent, evaluation, erp, workflow"
    ],
    "resume": "AI Engineer resume"
   },
@@ -3171,27 +2041,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Data Scientist, Capacity Analysis & Tooling",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca",
-   "locations": [
-    "San Francisco",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-16",
-   "terms": [],
-   "sponsorship": "",
-   "score": 72,
-   "reasons": [
-    "role: data scientist",
-    "skills: python, sql, statistics",
-    "preferred location"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
    "title": "Agentic AI Solutions Intern",
    "company": "Rescale",
    "url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true",
@@ -3275,26 +2124,6 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
-   "title": "Deployment Strategist - Germany Forward Deployed",
-   "company": "Palantir",
-   "url": "https://jobs.lever.co/palantir/6940fc9a-b79c-4935-a90f-1c6a02e54fb1",
-   "locations": [
-    "Washington, D.C."
-   ],
-   "source": "Lever",
-   "type": "Full-time",
-   "posted": "2026-10-23",
-   "terms": [],
-   "sponsorship": "",
-   "score": 72,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, sql, workflow",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
    "title": "Software Engineer, Forward Deployed, Enterprise Product",
    "company": "Ramp",
    "url": "https://jobs.ashbyhq.com/ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce",
@@ -3355,27 +2184,6 @@
     "skills: python, llm, agent, erp, workflow, stakeholder, prompt"
    ],
    "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Forward Deployed Engineer - UAE",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/e9d435e1-1b9e-4715-84ce-75f372e5559c",
-   "locations": [
-    "Abu Dhabi, UAE",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-21",
-   "terms": [],
-   "sponsorship": "",
-   "score": 72,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, llm, stakeholder",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Specialist Solutions Architect - AI/ML (Healthcare & Life Sciences)",
@@ -3459,6 +2267,25 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Internship - Search Machine Learning Engineer",
+   "company": "Perplexity",
+   "url": "https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2",
+   "locations": [
+    "Belgrade"
+   ],
+   "source": "Ashby",
+   "type": "Internship",
+   "posted": "2026-01-13",
+   "terms": [],
+   "sponsorship": "",
+   "score": 72,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: python, pytorch, llm, evaluation, nlp, machine learning, statistics, erp"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI Applied Scientist",
    "company": "Figma",
    "url": "https://boards.greenhouse.io/figma/jobs/5707966004?gh_jid=5707966004",
@@ -3479,44 +2306,25 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Deployment Strategist - Japan Forward Deployed",
-   "company": "Palantir",
-   "url": "https://jobs.lever.co/palantir/fa93a1f8-dc95-40d0-b5ca-f2aebaab0806",
+   "title": "GenAI & Automation Intern",
+   "company": "Foot Locker",
+   "url": "https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us",
    "locations": [
-    "Washington, D.C."
+    "NYC"
    ],
-   "source": "Lever",
-   "type": "Full-time",
-   "posted": "2024-10-03",
-   "terms": [],
-   "sponsorship": "",
-   "score": 72,
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-14",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 71,
    "reasons": [
-    "role: forward deployed",
-    "skills: python, sql, workflow",
+    "role: genai",
     "preferred location"
    ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Deployment Strategist - Korea Forward Deployed",
-   "company": "Palantir",
-   "url": "https://jobs.lever.co/palantir/1a53939d-8ffa-4570-b31a-6d0bc53fdb59",
-   "locations": [
-    "Washington, D.C."
-   ],
-   "source": "Lever",
-   "type": "Full-time",
-   "posted": "2024-10-03",
-   "terms": [],
-   "sponsorship": "",
-   "score": 72,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python, sql, workflow",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
+   "resume": "AI Engineer resume"
   },
   {
    "title": "Forward Deployed Engineer - AWS SDE Early Career",
@@ -3570,6 +2378,25 @@
    "source": "Simplify list",
    "type": "New grad",
    "posted": "2026-12-04",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 71,
+   "reasons": [
+    "role: ai engineer",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Junior Data & AI Engineer",
+   "company": "Capgemini",
+   "url": "https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-02",
    "terms": [],
    "sponsorship": "Other",
    "score": 71,
@@ -3678,6 +2505,28 @@
   },
   {
    "title": "Machine Learning Engineer Intern",
+   "company": "Seven Research",
+   "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-05",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 70,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning Engineer Intern",
    "company": "Netflix",
    "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
    "locations": [
@@ -3720,6 +2569,25 @@
     "preferred location"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Full-Stack Software Engineer, (Forward Deployed), GPS",
+   "company": "Scale AI",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751645005",
+   "locations": [
+    "Kuwait City, Kuwait"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-11-06",
+   "terms": [],
+   "sponsorship": "",
+   "score": 70,
+   "reasons": [
+    "role: forward deployed",
+    "skills: python, sql, llm, evaluation, erp"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
@@ -3781,6 +2649,48 @@
     "preferred location"
    ],
    "resume": "Data Science resume"
+  },
+  {
+   "title": "Forward Deployed Agent Engineer - Early Career",
+   "company": "Cogent Security",
+   "url": "https://jobs.ashbyhq.com/cogent-security/0ee6520e-8da8-4498-9580-57e9ff255d21/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-08-29",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 70,
+   "reasons": [
+    "role: forward deployed",
+    "skills: agent",
+    "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "AI Engineer Intern - Enterprise Technology Services",
+   "company": "American Express",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011991",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-08-17",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 70,
+   "reasons": [
+    "role: ai engineer",
+    "skills: erp",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
   },
   {
    "title": "Forward Deployed Engineer, Privy",
@@ -3967,6 +2877,46 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Machine Learning Scientist - Frontier Research, AI for Drug Discovery",
+   "company": "Genentech",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-17",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 68,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Applied Scientist - Machine Learning",
+   "company": "January",
+   "url": "https://jobs.ashbyhq.com/january/26901465-0cd7-4d2d-a201-318b46037c90/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-14",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 68,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Workday Business Systems Analyst, PATT",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509366008",
@@ -4129,6 +3079,67 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
+   "title": "AI Engineer Intern",
+   "company": "ICONIQ Capital",
+   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-13",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 68,
+   "reasons": [
+    "role: ai engineer",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Applied AI Engineer 1",
+   "company": "Empire State Realty Trust",
+   "url": "https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-13",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 68,
+   "reasons": [
+    "role: ai engineer",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Engineer Intern",
+   "company": "Addepar",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927543002",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-10",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 68,
+   "reasons": [
+    "role: ai engineer",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Data Scientist, Analytics Enablement",
    "company": "Openai",
    "url": "https://jobs.ashbyhq.com/openai/5ceff3dd-3503-4ea0-9ade-eeb36b29f14e",
@@ -4250,26 +3261,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Forward Deployed Software Engineer, Internship - France",
-   "company": "Palantir",
-   "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f",
-   "locations": [
-    "New York, NY"
-   ],
-   "source": "Lever",
-   "type": "Internship",
-   "posted": "2026-03-10",
-   "terms": [],
-   "sponsorship": "",
-   "score": 68,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
    "title": "Forward Deployed Software Engineer - Seattle",
    "company": "Openai",
    "url": "https://jobs.ashbyhq.com/openai/7b90b83c-ec28-4e65-a235-6675e37b91c3",
@@ -4328,46 +3319,6 @@
    "reasons": [
     "role: forward deployed",
     "skills: sql",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Software Engineer - Japan Forward Deployed",
-   "company": "Palantir",
-   "url": "https://jobs.lever.co/palantir/8aba5995-653d-4805-96e8-24488e6abf37",
-   "locations": [
-    "Washington, D.C."
-   ],
-   "source": "Lever",
-   "type": "Full-time",
-   "posted": "2024-10-03",
-   "terms": [],
-   "sponsorship": "",
-   "score": 68,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python",
-    "preferred location"
-   ],
-   "resume": "Forward-deployed / FDSE resume"
-  },
-  {
-   "title": "Forward Deployed Software Engineer - Korea Forward Deployed",
-   "company": "Palantir",
-   "url": "https://jobs.lever.co/palantir/a39bf84c-6648-4871-bd07-9b882d401c4c",
-   "locations": [
-    "Washington, D.C."
-   ],
-   "source": "Lever",
-   "type": "Full-time",
-   "posted": "2024-10-03",
-   "terms": [],
-   "sponsorship": "",
-   "score": 68,
-   "reasons": [
-    "role: forward deployed",
-    "skills: python",
     "preferred location"
    ],
    "resume": "Forward-deployed / FDSE resume"
@@ -4545,27 +3496,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Technical Enablement Lead, AI Deployment, EMEA",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/4dc968e0-933f-4081-a84f-c7597e92ad48",
-   "locations": [
-    "London, UK",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-15",
-   "terms": [],
-   "sponsorship": "",
-   "score": 66,
-   "reasons": [
-    "role: ai",
-    "skills: python, evaluation, machine learning",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "Full Stack Software Engineer - Sovereign AI Platform",
    "company": "Palantir",
    "url": "https://jobs.lever.co/palantir/8ed92b23-7e85-4659-84fb-87229d35632c",
@@ -4582,6 +3512,27 @@
     "role: ai",
     "skills: agent, erp, workflow",
     "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
+   "company": "Genentech",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185",
+   "locations": [
+    "South SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-11",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 66,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
    ],
    "resume": "AI Engineer resume"
   },
@@ -4647,6 +3598,27 @@
    "reasons": [
     "role: ai engineer",
     "skills: agent"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Applied AI Intern - HR CDAO",
+   "company": "JP Morgan Chase",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806549",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-23",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 66,
+   "reasons": [
+    "role: applied ai",
+    "preferred location"
    ],
    "resume": "AI Engineer resume"
   },
@@ -4775,6 +3747,26 @@
     "preferred location"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Associate Consultant - Generative AI",
+   "company": "Sia Partners",
+   "url": "https://jobs.smartrecruiters.com/Sia/744000148302879",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-09-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 66,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai",
+    "preferred location"
+   ],
+   "resume": "AI consulting resume"
   },
   {
    "title": "Machine Learning Engineer Graduate - E-Commerce Supply Chain & Logistics - LLM/Agent",
@@ -5073,6 +4065,24 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Forward Deployed Engineer New Grad",
+   "company": "Cybernetic Labs",
+   "url": "https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
    "title": "College Intern - AI Engineering",
    "company": "CDPHP",
    "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463",
@@ -5123,6 +4133,24 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Forward Deployed Software Engineer \u2013 Early Career",
+   "company": "AgentDynamics",
+   "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-10",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
    "title": "Security Technology Consultant",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501601008",
@@ -5143,6 +4171,65 @@
    "resume": "AI consulting resume"
   },
   {
+   "title": "Forward Deployed Engineer",
+   "company": "Sola",
+   "url": "https://jobs.ashbyhq.com/sola/cf2b27be-7dc8-4e14-aff0-512639bac918/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-23",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "Forward Deployed Software Engineer Intern - Warp Speed",
+   "company": "Palantir",
+   "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-22",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "Forward Deployed Software Engineer New Grad",
+   "company": "Palantir",
+   "url": "https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-22",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
    "title": "Forward Deployed Engineer New Grad - Federal",
    "company": "C3.ai",
    "url": "https://c3.ai/job-description/8900477002?gh_jid=8900477002",
@@ -5153,6 +4240,48 @@
    "type": "New grad",
    "posted": "2026-10-19",
    "terms": [],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "Forward Deployed Software Engineer Intern",
+   "company": "Healthpeak Properties",
+   "url": "https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-16",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "Forward Deployed Engineer Intern - HR Technology",
+   "company": "Coinbase",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=8175510",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-09",
+   "terms": [
+    "Summer 2027"
+   ],
    "sponsorship": "Other",
    "score": 65,
    "reasons": [
@@ -5203,6 +4332,46 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Forward Deployed Engineer",
+   "company": "Trunk Tools",
+   "url": "https://jobs.ashbyhq.com/trunk%20tools/414cdb32-9e5e-4679-8736-93cc28f7cf44/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-09-24",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "AI Engineer Intern",
+   "company": "Lazard",
+   "url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-21",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: ai engineer",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Junior Forward Deployed Engineer",
    "company": "Accenture",
    "url": "https://boards.greenhouse.io/accenturefederalservices/jobs/4715182006",
@@ -5218,6 +4387,25 @@
    "reasons": [
     "role: forward deployed",
     "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "Forward Deployed Architect, Industry Solutions",
+   "company": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8153131",
+   "locations": [
+    "Gurugram"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-09-15",
+   "terms": [],
+   "sponsorship": "",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "skills: sql, oracle, erp, stakeholder"
    ],
    "resume": "Forward-deployed / FDSE resume"
   },
@@ -5242,6 +4430,27 @@
     "preferred location"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Forward Deployed Engineer Intern - Campus Recruiting 2027",
+   "company": "Domino Data Lab",
+   "url": "https://app.careerpuck.com/job-board/domino-data-lab/job/7992534?gh_jid=7992534",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-09",
+   "terms": [
+    "Spring 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "AI Engineering Intern",
@@ -5290,6 +4499,25 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Forward Deployed Software Engineer New Grad - Commercial",
+   "company": "Palantir",
+   "url": "https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-29",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "preferred location"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
    "title": "Forward Deployed Software Engineer, New Grad - Commercial",
    "company": "Palantir",
    "url": "https://jobs.lever.co/palantir/e500bcf3-19d8-4d3c-b340-4d76e4a55b40",
@@ -5305,6 +4533,25 @@
    "reasons": [
     "role: forward deployed",
     "skills: python, llm, workflow, stakeholder"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "Forward Deployed Software Engineer New Grad",
+   "company": "Palantir",
+   "url": "https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-16",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: forward deployed",
+    "preferred location"
    ],
    "resume": "Forward-deployed / FDSE resume"
   },
@@ -5379,6 +4626,25 @@
    "source": "Simplify list",
    "type": "New grad",
    "posted": "2026-05-15",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 65,
+   "reasons": [
+    "role: ai engineer",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Engineer",
+   "company": "Schonfeld",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/7843962",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-04-30",
    "terms": [],
    "sponsorship": "Other",
    "score": 65,
@@ -5536,6 +4802,28 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Agentic AI Intern - AI for Drug Discovery",
+   "company": "Genentech",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-10",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 64,
+   "reasons": [
+    "role: ai",
+    "skills: agent",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Safeguards Enforcement Analyst, Conventional Weapons",
    "company": "Anthropic",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503554008",
@@ -5621,6 +4909,49 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Research Scientist Intern - AI Core Machine Learning",
+   "company": "Meta",
+   "url": "https://www.metacareers.com/jobs/2725531314532977",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-30",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 64,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Solutions Intern",
+   "company": "Judi Health",
+   "url": "https://job-boards.greenhouse.io/judihealth/jobs/5477146008",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-10",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 64,
+   "reasons": [
+    "role: ai solutions",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI",
    "company": "NVIDIA",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548",
@@ -5655,6 +4986,28 @@
    "source": "Simplify list",
    "type": "Internship",
    "posted": "2026-10-30",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 64,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning Engineer Intern",
+   "company": "IMC Trading",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4962456101",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-08",
    "terms": [
     "Summer 2027"
    ],
@@ -5729,6 +5082,28 @@
    "type": "New grad",
    "posted": "2026-09-22",
    "terms": [],
+   "sponsorship": "Other",
+   "score": 64,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI/Machine Learning Engineer Intern",
+   "company": "Gecko Robotics",
+   "url": "https://jobs.ashbyhq.com/gecko-robotics/c097505b-0a28-4a33-a917-268f463641e8/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-16",
+   "terms": [
+    "Summer 2027"
+   ],
    "sponsorship": "Other",
    "score": 64,
    "reasons": [
@@ -5886,6 +5261,28 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Machine Learning Engineer",
+   "company": "Jane Street",
+   "url": "https://job-boards.greenhouse.io/janestreet/jobs/8611307002",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-07-06",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 64,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Software Engineer - AI Product",
    "company": "Figma",
    "url": "https://boards.greenhouse.io/figma/jobs/5551730004?gh_jid=5551730004",
@@ -5991,6 +5388,27 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Agentic AI Engineer Intern",
+   "company": "Docusign",
+   "url": "https://careers.docusign.com/jobs/30587?icims=1&lang=en-us",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-06",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 63,
+   "reasons": [
+    "role: ai engineer",
+    "skills: agent"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Forward Deployed Engineer (FDE), Life Sciences - SF",
    "company": "Openai",
    "url": "https://jobs.ashbyhq.com/openai/218c0b55-53bd-4df6-805d-321a8c2e7db7",
@@ -6074,6 +5492,25 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "AI/ML Resident - Machine Learning Research",
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/details/200700410",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-17",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 62,
+   "reasons": [
+    "role: ai/ml",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco",
    "company": "Openai",
    "url": "https://jobs.ashbyhq.com/openai/bc226545-baad-4178-9896-8a5c2f4c30aa",
@@ -6089,6 +5526,28 @@
    "reasons": [
     "role: solutions engineer",
     "skills: sql, git, stakeholder"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Summer Intern - Data Analytics & Digital Products",
+   "company": "Port Authority NY NJ",
+   "url": "https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-16",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 62,
+   "reasons": [
+    "role: data analytics",
+    "skills: git",
+    "preferred location"
    ],
    "resume": "AI Engineer resume"
   },
@@ -6761,6 +6220,27 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Associate Commercial Data Scientist Intern",
+   "company": "Alexander Group",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-03",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 61,
+   "reasons": [
+    "role: data scientist",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
    "title": "Engineer Data Science",
    "company": "Oshkosh",
    "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362",
@@ -6882,6 +6362,24 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Advanced AI Engineer",
+   "company": "Relativity",
+   "url": "https://kcura.wd1.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois/Advanced-AI-Engineer_26-0536",
+   "locations": [
+    "Illinois"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-01",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 61,
+   "reasons": [
+    "role: ai engineer"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI Engineer Intern",
    "company": "Aptima",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689571",
@@ -6953,6 +6451,63 @@
    "reasons": [
     "role: analyst",
     "skills: python, sql, large language model, generative ai, git, erp, workflow, stakeholder",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "Structured Finance Analytics Analyst - Methodology & AI Solutions",
+   "company": "Morningstar",
+   "url": "https://morningstar.wd5.myworkdayjobs.com/MorningstarDBRS/job/New-York/Structured-Finance-Analytics--Methodology---AI-Solutions--Analyst---New-York_REQ-058936-1",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-29",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 61,
+   "reasons": [
+    "role: ai solutions",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "Structured Finance Analytics Analyst - Methodology & AI Solutions",
+   "company": "Morningstar",
+   "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/New-York/Structured-Finance-Analytics--Methodology---AI-Solutions--Analyst---New-York_REQ-058936",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-29",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 61,
+   "reasons": [
+    "role: ai solutions",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "AI Solutions Analyst",
+   "company": "WisdomTree",
+   "url": "https://jobs.lever.co/wisdomtree/621718c3-779f-4e9c-9681-be75dafc427e/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-09-03",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 61,
+   "reasons": [
+    "role: ai solutions",
     "preferred location"
    ],
    "resume": "Analyst resume"
@@ -7224,6 +6779,27 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Machine Learning Engineer Intern",
+   "company": "GoFundMe",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-02",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 60,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Machine Learning Engineer New Grad",
    "company": "Adobe",
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173575",
@@ -7380,6 +6956,25 @@
    "reasons": [
     "role: forward deployed",
     "skills: git"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "Forward Deployed Engineer, Industry Solutions",
+   "company": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8153125",
+   "locations": [
+    "Gurugram"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-09-15",
+   "terms": [],
+   "sponsorship": "",
+   "score": 60,
+   "reasons": [
+    "role: forward deployed",
+    "skills: python, erp"
    ],
    "resume": "Forward-deployed / FDSE resume"
   },
@@ -7544,6 +7139,25 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
+   "title": "Applied AI Engineer",
+   "company": "Databricks",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8091041002",
+   "locations": [
+    "Belgrade, Serbia"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2025-08-15",
+   "terms": [],
+   "sponsorship": "",
+   "score": 60,
+   "reasons": [
+    "role: ai engineer",
+    "skills: agent, machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Data Science Intern (2027 Start)",
    "company": "Databricks",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002",
@@ -7660,6 +7274,46 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Junior AI Product Engineer",
+   "company": "Disco",
+   "url": "https://ats.rippling.com/careers-at-disco/jobs/d4636dcb-0baf-47dc-8715-082616b3a288",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-16",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 59,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Intern",
+   "company": "Empire State Realty Trust",
+   "url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-15",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 59,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI Native Engineer - Technology",
    "company": "Accenture",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691",
@@ -7684,6 +7338,48 @@
    "type": "New grad",
    "posted": "2026-12-15",
    "terms": [],
+   "sponsorship": "Other",
+   "score": 59,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Builder Intern",
+   "company": "Salesforce",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-14",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 59,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Builder Intern",
+   "company": "Salesforce",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-14",
+   "terms": [
+    "Summer 2027"
+   ],
    "sponsorship": "Other",
    "score": 59,
    "reasons": [
@@ -8050,68 +7746,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Software Engineer AI Team",
-   "company": "Snowflake",
-   "url": "https://jobs.ashbyhq.com/snowflake/9003f845-850a-4786-a422-ec9632fe0141",
-   "locations": [
-    "PL-Warsaw-Lixa C",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-01",
-   "terms": [],
-   "sponsorship": "",
-   "score": 59,
-   "reasons": [
-    "role: ai",
-    "skills: python, sql, agent, erp",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Support Engineer - Singapore (Weekend Shift)",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/bfd83255-8491-4c92-be4d-04dd0911cbe6",
-   "locations": [
-    "Singapore",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-29",
-   "terms": [],
-   "sponsorship": "",
-   "score": 59,
-   "reasons": [
-    "role: ai",
-    "skills: python, agent, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Support Engineer - Toronto (Weekend Shift) ",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/186bf7d1-0531-47fc-8e81-4429cbd3b5cb",
-   "locations": [
-    "Ontario - Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-28",
-   "terms": [],
-   "sponsorship": "",
-   "score": 59,
-   "reasons": [
-    "role: ai",
-    "skills: python, agent, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "AI/ML Engineer - Multiple levels - Cleared",
    "company": "Noblis",
    "url": "https://careers.noblis.org/jobs/27849?icims=1",
@@ -8146,69 +7780,6 @@
    "reasons": [
     "role: ai",
     "skills: python, pytorch, llm, agent, machine learning, erp, workflow"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Support Engineer - Singapore (Korean Speaking)",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/c8270289-d73d-4ad6-8cae-2b537f8d9062",
-   "locations": [
-    "Singapore",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-09-01",
-   "terms": [],
-   "sponsorship": "",
-   "score": 59,
-   "reasons": [
-    "role: ai",
-    "skills: python, agent, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Support Engineer - Tokyo",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/f520fee9-859b-41e4-9f0b-ae03da7fca88",
-   "locations": [
-    "Tokyo, Japan",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-08-20",
-   "terms": [],
-   "sponsorship": "",
-   "score": 59,
-   "reasons": [
-    "role: ai",
-    "skills: python, agent, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Support Engineer - Toronto",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/d7a7c653-19d8-43db-800e-ce4dd2abf9ec",
-   "locations": [
-    "Ontario - Remote",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-08-15",
-   "terms": [],
-   "sponsorship": "",
-   "score": 59,
-   "reasons": [
-    "role: ai",
-    "skills: python, agent, erp, workflow",
-    "preferred location"
    ],
    "resume": "AI Engineer resume"
   },
@@ -8330,27 +7901,6 @@
    "reasons": [
     "role: ai",
     "skills: llm, agent, evaluation, workflow",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
-   "title": "AI Support Engineer - Singapore",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/278990f1-59be-41ee-aad2-a9c69c5c7064",
-   "locations": [
-    "Singapore",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-07-22",
-   "terms": [],
-   "sponsorship": "",
-   "score": 59,
-   "reasons": [
-    "role: ai",
-    "skills: python, agent, erp, workflow",
     "preferred location"
    ],
    "resume": "AI Engineer resume"
@@ -8478,25 +8028,67 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Data Engineer, Capacity Analysis & Tooling",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a",
+   "title": "Machine Learning & AI Intern",
+   "company": "Planet Labs",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657",
    "locations": [
-    "San Francisco",
-    "Remote"
+    "SF"
    ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-15",
-   "terms": [],
-   "sponsorship": "",
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-16",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
    "score": 58,
    "reasons": [
-    "role: data engineer",
-    "skills: python, sql, workflow",
-    "preferred location"
+    "role: machine learning",
+    "skills: machine learning"
    ],
-   "resume": "Data Science resume"
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning Research Intern",
+   "company": "Tahoe Therapeutics",
+   "url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply",
+   "locations": [
+    "South SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-15",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 58,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning Scientist Intern - AI for Drug Discovery - AIDD",
+   "company": "Genentech",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852",
+   "locations": [
+    "South SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-14",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 58,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
   },
   {
    "title": "Data Engineer, People Innovation Labs",
@@ -8835,6 +8427,46 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Data Science Associate",
+   "company": "AMS",
+   "url": "https://ats.rippling.com/ams/jobs/26e20c0b-d1ba-4a4e-8a04-707855517f49",
+   "locations": [
+    "Manhattan, NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-16",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 58,
+   "reasons": [
+    "role: data science",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Data Science Intern",
+   "company": "PhysicsX",
+   "url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5034033101",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-12",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 58,
+   "reasons": [
+    "role: data science",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
    "title": "AI Engineer",
    "company": "Senseye",
    "url": "https://apply.workable.com/senseye/j/56F6BB2046/apply",
@@ -8991,6 +8623,24 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Data and AI Engineer",
+   "company": "The Brattle Group",
+   "url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4751955005",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-06",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 58,
+   "reasons": [
+    "role: ai engineer"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Data Science Extern",
    "company": "BetterHelp",
    "url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008",
@@ -9097,6 +8747,29 @@
    "source": "Simplify list",
    "type": "Internship",
    "posted": "2026-10-23",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 58,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning Research Intern",
+   "company": "Scale AI",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
+   "locations": [
+    "SF",
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-19",
    "terms": [
     "Summer 2027"
    ],
@@ -9299,6 +8972,28 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Machine Learning Researcher",
+   "company": "Jane Street",
+   "url": "https://job-boards.greenhouse.io/janestreet/jobs/8384490002",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-07-06",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 58,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Data Scientist, Core Data",
    "company": "Figma",
    "url": "https://job-boards.greenhouse.io/figma/jobs/5976930004?gh_jid=5976930004",
@@ -9398,6 +9093,27 @@
     "preferred location"
    ],
    "resume": "Analyst resume"
+  },
+  {
+   "title": "Summer Intern - Data Analytics & Business Intelligence",
+   "company": "Port Authority NY NJ",
+   "url": "https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-16",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 57,
+   "reasons": [
+    "role: data analytics",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
   },
   {
    "title": "Data Analytics Analyst 1",
@@ -10129,6 +9845,26 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "Applied AI Platform Engineer Co-op",
+   "company": "Lila Sciences",
+   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-09",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: applied ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Artificial Intelligence Intern - Information Fusion",
    "company": "Johns Hopkins Applied Physics Laboratory",
    "url": "https://careers.jhuapl.edu/jobs/60673?icims=1&lang=en-us",
@@ -10641,9 +10377,199 @@
   {
    "title": "Generative AI Associate",
    "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307429009",
+   "locations": [
+    "Michigan"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307426009",
+   "locations": [
+    "Nevada"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307420009",
+   "locations": [
+    "Oklahoma"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307428009",
+   "locations": [
+    "Rhode Island"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307423009",
+   "locations": [
+    "Delaware"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307421009",
+   "locations": [
+    "Tennessee"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307427009",
+   "locations": [
+    "Massachusetts"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307424009",
+   "locations": [
+    "Wisconsin"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307425009",
+   "locations": [
+    "Minnesota"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
    "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307419009",
    "locations": [
     "Concord, NH"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4307418009",
+   "locations": [
+    "Kentucky"
    ],
    "source": "Simplify list",
    "type": "New grad",
@@ -10702,6 +10628,139 @@
   {
    "title": "Generative AI Associate",
    "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4266660009",
+   "locations": [
+    "Louisiana"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248689009",
+   "locations": [
+    "Oklahoma"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248774009",
+   "locations": [
+    "Florida"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248527009",
+   "locations": [
+    "Alabama"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4266665009",
+   "locations": [
+    "Iowa"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248783009",
+   "locations": [
+    "Vermont"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248763009",
+   "locations": [
+    "Minnesota"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
    "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248749009",
    "locations": [
     "Texas"
@@ -10721,9 +10780,104 @@
   {
    "title": "Generative AI Associate",
    "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248754009",
+   "locations": [
+    "Wisconsin"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4266622009",
+   "locations": [
+    "Mississippi"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248729009",
+   "locations": [
+    "Iowa"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4248703009",
+   "locations": [
+    "Louisiana"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
    "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4266667009",
    "locations": [
     "Texas"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 56,
+   "reasons": [
+    "role: generative ai",
+    "skills: generative ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Generative AI Associate",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4266653009",
+   "locations": [
+    "North Carolina"
    ],
    "source": "Simplify list",
    "type": "New grad",
@@ -11259,6 +11413,27 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "AI Intern",
+   "company": "iCapital Network",
+   "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-09",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI Builder New Grad - Emerging Talent",
    "company": "Salesforce",
    "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_NewGradRoles/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378",
@@ -11342,6 +11517,25 @@
     "preferred location"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Deployment Analyst",
+   "company": "Silna Health",
+   "url": "https://jobs.ashbyhq.com/silnahealth.com/c851be4c-3216-4880-abe9-68da78bbed11/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
   },
   {
    "title": "Software Engineer Intern - CoreAI",
@@ -11437,6 +11631,49 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Research Internship - Human AI Systems",
+   "company": "Snorkel AI",
+   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+   "locations": [
+    "SF",
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-01",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Development Intern",
+   "company": "Direct Agents",
+   "url": "https://directagents.applytojob.com/apply/K9hKFnDITa/AI-Development-Intern",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-01",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "HR Operations & AI Intern",
    "company": "SharkNinja",
    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006",
@@ -11477,6 +11714,47 @@
    "reasons": [
     "role: ai",
     "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI & Computer Vision Intern",
+   "company": "Thornton Tomasetti",
+   "url": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-30",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "ML Engineer Intern",
+   "company": "Coco Robotics",
+   "url": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a/application?embed=true",
+   "locations": [
+    "LA"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-30",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: ml engineer"
    ],
    "resume": "AI Engineer resume"
   },
@@ -11607,6 +11885,27 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Data Science Intern",
+   "company": "Bertelsmann",
+   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157546634",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-23",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data science",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
    "title": "AI Engineer Intern - Fury Team",
    "company": "Scout AI",
    "url": "https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99/application?embed=true",
@@ -11625,6 +11924,48 @@
     "role: ai engineer"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Innovation & Technology Internship - Data Science",
+   "company": "CVS Health",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-22",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data science",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Innovation & Technology Data Science Intern",
+   "company": "CVS Health",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Undergraduate-_R1081067",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-22",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data science",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
   },
   {
    "title": "Data Scientist",
@@ -11758,6 +12099,27 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Data Scientist Intern",
+   "company": "Point72",
+   "url": "https://boards.greenhouse.io/point72/jobs/8885299002",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-14",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data scientist",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
    "title": "Manufacturing AI Engineering Intern",
    "company": "onsemi",
    "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506642",
@@ -11795,6 +12157,24 @@
     "preferred location"
    ],
    "resume": "Data Science resume"
+  },
+  {
+   "title": "Forward Deployed Engineer",
+   "company": "Spectral Labs",
+   "url": "https://jobs.ashbyhq.com/spectral%20labs/c7d4c871-2b72-4096-b6c2-df210d6fcb5f/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-14",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: forward deployed"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
   },
   {
    "title": "AI Engineer Intern",
@@ -12111,6 +12491,24 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
+   "title": "Forward Deployed Engineer",
+   "company": "Sim",
+   "url": "https://jobs.ashbyhq.com/sim/b26bbbec-f7cb-446a-8882-3f3d034c24d8/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-09-25",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: forward deployed"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
    "title": "Associate AI Engineer - Physical AI",
    "company": "Avathon",
    "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4736834005",
@@ -12127,6 +12525,28 @@
     "role: ai engineer"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Data Science Intern",
+   "company": "Figma",
+   "url": "https://boards.greenhouse.io/figma/jobs/6200626004",
+   "locations": [
+    "SF",
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-21",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data science",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
   },
   {
    "title": "AI Engineering Intern - Summer 2027",
@@ -12216,6 +12636,27 @@
     "role: forward deployed"
    ],
    "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "Data Science Intern - Algorithms",
+   "company": "Lyft",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-11",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data science",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
   },
   {
    "title": "Data Scientist Intern",
@@ -12400,6 +12841,43 @@
    "resume": "Forward-deployed / FDSE resume"
   },
   {
+   "title": "Associate Data Science - Marketing Science",
+   "company": "Horizon media",
+   "url": "https://horizonmedia.wd1.myworkdayjobs.com/en-US/CareerOpportunities/job/New-York-New-York/Associate--Data-Science_R0017491",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-09-02",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data science",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "AI Engineer - Early Career",
+   "company": "Embedding VC",
+   "url": "https://jobs.ashbyhq.com/embedding-vc/5c8433ea-c7e6-4350-bbd5-2889e7fdb2b1/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-08-26",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: ai engineer"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI Engineer - Computer Vision/Signal Processing",
    "company": "KLA",
    "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-Engineer--Computer-Vision-Signal-Processing_2638582",
@@ -12432,6 +12910,27 @@
    "score": 55,
    "reasons": [
     "role: data scientist",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Data Science Intern - Engineering",
+   "company": "BNY",
+   "url": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81240",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-08-24",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data science",
     "preferred location"
    ],
    "resume": "Data Science resume"
@@ -12475,6 +12974,24 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Forward Deployed Engineer",
+   "company": "Nexus Intelligence",
+   "url": "https://jobs.ashbyhq.com/nexus-intelligence/24d777e5-c584-4c8d-9e4b-f5fe788a9614/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-08-21",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: forward deployed"
+   ],
+   "resume": "Forward-deployed / FDSE resume"
+  },
+  {
    "title": "Data Science Intern - Analytics & Modeling Program",
    "company": "Fannie Mae",
    "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Washington-DC/Campus---Data-Science-Intern--Analytics---Modeling-Program-_JR2815",
@@ -12514,6 +13031,27 @@
     "role: ai engineer"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Sector Data Scientist Intern",
+   "company": "Citadel",
+   "url": "https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-08-10",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data scientist",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
   },
   {
    "title": "Applied AI Engineer Early Career",
@@ -12616,6 +13154,25 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Sector Data Scientist - Central Team",
+   "company": "Citadel",
+   "url": "https://www.citadel.com/careers/details/sector-data-scientist-central-team/",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-27",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: data scientist",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
    "title": "Forward Deployed Engineer",
    "company": "endeavorai.com",
    "url": "https://jobs.ashbyhq.com/endeavorai/e397ddef-2102-40e5-82e8-cd1e126f9da8/application?embed=true",
@@ -12632,6 +13189,24 @@
     "role: forward deployed"
    ],
    "resume": "Forward-deployed / FDSE resume"
+  },
+  {
+   "title": "Founding AI Engineer",
+   "company": "Bild AI",
+   "url": "https://jobs.ashbyhq.com/bild-ai/45434dce-1d56-4433-bade-38568e1fa979/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-21",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 55,
+   "reasons": [
+    "role: ai engineer"
+   ],
+   "resume": "AI Engineer resume"
   },
   {
    "title": "Master's Data Science Internship",
@@ -12782,6 +13357,48 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "2027 Summer Intern - Agentic AI for Drug Discovery",
+   "company": "Genentech",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-14",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: ai",
+    "skills: agent"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Software Engineer Intern - Enterprise AI",
+   "company": "Planet Labs",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-11",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: ai",
+    "skills: erp"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Agentic AI Intern",
    "company": "Synopsys",
    "url": "https://synopsys.avature.net/careers/JobDetail/20082",
@@ -12898,6 +13515,69 @@
    "posted": "2026-12-03",
    "terms": [
     "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning for Molecule Design Intern",
+   "company": "Calico Labs",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
+   "locations": [
+    "South SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-02",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning for Medical Imaging and Genetics in Human Cohorts Intern",
+   "company": "Calico Labs",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
+   "locations": [
+    "South SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-02",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning and Genomics Intern",
+   "company": "Calico Labs",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967953002",
+   "locations": [
+    "South SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-02",
+   "terms": [
+    "Summer 2027"
    ],
    "sponsorship": "Other",
    "score": 54,
@@ -13136,6 +13816,27 @@
    "reasons": [
     "role: ai",
     "skills: llm, agent, evaluation, statistics, erp, prompt"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning Engineer Co-op Intern",
+   "company": "Engramme",
+   "url": "https://jobs.ashbyhq.com/engramme/36691537-e0fd-4aa9-9fcd-2618b433fac1/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-15",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning"
    ],
    "resume": "AI Engineer resume"
   },
@@ -13630,6 +14331,25 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Machine Learning Engineer 1",
+   "company": "Handshake",
+   "url": "https://jobs.ashbyhq.com/handshake/42aca7f5-2f58-40ef-a6ce-19027d32a12f/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Business Systems Analyst",
    "company": "Figma",
    "url": "https://boards.greenhouse.io/figma/jobs/6215865004?gh_jid=6215865004",
@@ -13688,6 +14408,25 @@
     "role: ai",
     "skills: prompt",
     "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning Engineer - Product",
+   "company": "Mach9",
+   "url": "https://jobs.ashbyhq.com/mach9/622a014b-ff77-45bd-9caa-61a6506884ed/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-01",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning"
    ],
    "resume": "AI Engineer resume"
   },
@@ -13820,6 +14559,48 @@
    "type": "New grad",
    "posted": "2026-09-16",
    "terms": [],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Behavior Machine Learning Engineer Intern - World Models",
+   "company": "Bedrock Robotics",
+   "url": "https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-10",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: machine learning engineer",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning Engineer Intern",
+   "company": "Coinbase",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=8175441",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-09",
+   "terms": [
+    "Summer 2027"
+   ],
    "sponsorship": "Other",
    "score": 54,
    "reasons": [
@@ -14260,6 +15041,26 @@
    "reasons": [
     "role: machine learning engineer",
     "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Agent Product Specialist",
+   "company": "Regal",
+   "url": "https://jobs.lever.co/regal.ai/6ede46c2-86ca-42a6-a645-322c3bcdbb4a/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-08-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 54,
+   "reasons": [
+    "role: ai",
+    "skills: agent",
+    "preferred location"
    ],
    "resume": "AI Engineer resume"
   },
@@ -15446,6 +16247,27 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "CUNY Sophomore Intern - Technology - Data Analytics & Modeling",
+   "company": "BlackRock",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Data-Analytics---Modeling---New-York_R267344",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-01",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 53,
+   "reasons": [
+    "role: data analytics",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Machine Learning/Agentic AI Intern",
    "company": "Toyota Research Institute",
    "url": "https://jobs.lever.co/tri/f8c9ed26-4574-4ad2-954b-b7f5ec365495/apply",
@@ -15827,6 +16649,24 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "Early Career Software Engineer - Applied AI",
+   "company": "Wonderschool",
+   "url": "https://job-boards.greenhouse.io/wonderschool/jobs/6359139003",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-04-24",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 53,
+   "reasons": [
+    "role: applied ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Strategic Account Executive, AI Startups - Grower",
    "company": "Stripe",
    "url": "https://stripe.com/jobs/search?gh_jid=8383698",
@@ -16092,6 +16932,43 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Junior AI/ML Engineer",
+   "company": "Netholabs",
+   "url": "https://jobs.ashbyhq.com/netholabs/a16457f4-63a5-4a75-82d4-04ea2fc4e393/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-09",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 52,
+   "reasons": [
+    "role: ml engineer"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Software Engineer \u2013 Early Career - AI",
+   "company": "Ande",
+   "url": "https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-07",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 52,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI/ML Engineering Co-op",
    "company": "CACI",
    "url": "https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineering-Co-op---Spring-2027_334662-1",
@@ -16146,6 +17023,67 @@
    "posted": "2026-11-06",
    "terms": [
     "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 52,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Product Operator Intern",
+   "company": "Niural",
+   "url": "https://jobs.ashbyhq.com/niural/0daacf58-a15d-4c6f-bfa0-0fc069e4956e/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-06",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 52,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Ops Engineer - GTM",
+   "company": "Orbital",
+   "url": "https://jobs.ashbyhq.com/orbital/c611ac8a-86f8-4962-b4dd-0832bc352c4f/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-06",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 52,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Software Engineer Intern - Sovereign AI Systems",
+   "company": "Palantir",
+   "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-05",
+   "terms": [
+    "N/A"
    ],
    "sponsorship": "Other",
    "score": 52,
@@ -16334,19 +17272,37 @@
    "resume": "Data Science resume"
   },
   {
-   "title": "Software/Data Engineer",
-   "company": "CoW DAO",
-   "url": "https://jobs.ashbyhq.com/cow-dao/c4e8320d-9032-4777-84d5-95abc29f8ad8/application?embed=true",
+   "title": "Data Engineer 1",
+   "company": "CLEAR",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8486476",
    "locations": [
-    "Remote in Portugal",
-    "Remote in Germany",
-    "Remote in UK",
-    "Remote in Italy"
+    "NYC"
    ],
    "source": "Simplify list",
    "type": "New grad",
-   "posted": "2026-12-15",
+   "posted": "2026-12-17",
    "terms": [],
+   "sponsorship": "Other",
+   "score": 51,
+   "reasons": [
+    "role: data engineer",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Open Data Engineer Intern",
+   "company": "Metropolitan Transportation Authority",
+   "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-15",
+   "terms": [
+    "Summer 2027"
+   ],
    "sponsorship": "Other",
    "score": 51,
    "reasons": [
@@ -16491,26 +17447,6 @@
    "posted": "2026-12-04",
    "terms": [
     "Summer 2027"
-   ],
-   "sponsorship": "Other",
-   "score": 51,
-   "reasons": [
-    "role: data science"
-   ],
-   "resume": "Data Science resume"
-  },
-  {
-   "title": "Data Science and Business Analytics Intern",
-   "company": "Marmon Holdings",
-   "url": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Manchester-NH/Data-Science-and-Business-Analytics-Intern_JR0000047415",
-   "locations": [
-    "Manchester, NH"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-04",
-   "terms": [
-    "N/A"
    ],
    "sponsorship": "Other",
    "score": 51,
@@ -16808,6 +17744,26 @@
     "role: data scientist"
    ],
    "resume": "Data Science resume"
+  },
+  {
+   "title": "Finance & Strategy Analyst",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8397987",
+   "locations": [
+    "SEA, SF, NYC, CHI"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-11-25",
+   "terms": [],
+   "sponsorship": "",
+   "score": 51,
+   "reasons": [
+    "role: analyst",
+    "skills: python, sql, evaluation, oracle, erp, stakeholder",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
   },
   {
    "title": "Research Scientist Intern - Machine Learning for Robust 3D Perception",
@@ -17126,6 +18082,27 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Machine Learning Researcher Intern - Machine Learning",
+   "company": "onepot",
+   "url": "https://jobs.ashbyhq.com/onepot/5116ee20-adfa-4177-b120-e3f48354e7e8/application?embed=true",
+   "locations": [
+    "South SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-03",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 51,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Machine Learning Intern",
    "company": "Flagship Pioneering",
    "url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002",
@@ -17369,6 +18346,27 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "Finance Data Analyst Intern - Finance",
+   "company": "Eulerity",
+   "url": "https://job-boards.greenhouse.io/eulerity/jobs/4731948006",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-24",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 50,
+   "reasons": [
+    "role: data analyst",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "Category Data Analyst",
    "company": "Kiss Products",
    "url": "https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Category-Data-Analyst_R4425",
@@ -17406,6 +18404,27 @@
     "role: ai/ml"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Undergraduate Summer Scholar Intern - Data Analyst",
+   "company": "Barry's",
+   "url": "https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-19",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 50,
+   "reasons": [
+    "role: data analyst",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
   },
   {
    "title": "Data Analytics Intern",
@@ -17816,6 +18835,26 @@
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135",
    "locations": [
     "Bellevue, WA"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-16",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 49,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "2027 Summer Intern - AI Biology & Translation",
+   "company": "Genentech",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
+   "locations": [
+    "South SF"
    ],
    "source": "Simplify list",
    "type": "Internship",
@@ -18422,6 +19461,46 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
+   "company": "Genentech",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156",
+   "locations": [
+    "South SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-10",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 49,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "2027 Summer Intern - Multimodal AI - Lab Automation",
+   "company": "Genentech",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Multimodal-AI---Lab-Automation_202612-130830",
+   "locations": [
+    "South SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-10",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 49,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Associate AI Software Engineer",
    "company": "Internet Brands",
    "url": "https://jobs.jobvite.com/internetbrands/job/oLz8AfwM?nl=1&nl=1&fr=false",
@@ -18715,6 +19794,25 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "AI Research Resident - Algorithms Codesign",
+   "company": "Normal Computing",
+   "url": "https://jobs.ashbyhq.com/normalcomputing/edfcbcf6-047f-4c12-801b-c78b199e0080/application?embed=true",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-27",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 49,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Research Scientist Intern - Physical Engineering AI",
    "company": "Meta",
    "url": "https://www.metacareers.com/jobs/1081255008061721",
@@ -18829,6 +19927,27 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "AI Research Associate Program Intern",
+   "company": "JP Morgan Chase",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800354",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-14",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 49,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI/ML Engineer Intern - Autonomous Vehicle ML Infrastructure",
    "company": "General Motors",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---AI-ML-Engineer--Autonomous-Vehicle-ML-Infrastructure_JR-202622410",
@@ -18880,6 +19999,29 @@
    "type": "New grad",
    "posted": "2026-10-12",
    "terms": [],
+   "sponsorship": "Other",
+   "score": 49,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Applied Scientist Intern",
+   "company": "Figma",
+   "url": "https://boards.greenhouse.io/figma/jobs/6207801004",
+   "locations": [
+    "SF",
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-05",
+   "terms": [
+    "Winter 2027",
+    "Summer 2027"
+   ],
    "sponsorship": "Other",
    "score": 49,
    "reasons": [
@@ -19048,25 +20190,6 @@
    "resume": "AI Engineer resume"
   },
   {
-   "title": "Korean Fluent Speakers - AI Training",
-   "company": "Prolific",
-   "url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/4854284101",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "New grad",
-   "posted": "2026-09-17",
-   "terms": [],
-   "sponsorship": "Other",
-   "score": 49,
-   "reasons": [
-    "role: ai",
-    "preferred location"
-   ],
-   "resume": "AI Engineer resume"
-  },
-  {
    "title": "AI Scientist Intern",
    "company": "Intuit",
    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536",
@@ -19211,6 +20334,27 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "AI Research Scientist Intern - 2027 Summer",
+   "company": "Two Sigma",
+   "url": "https://twosigma.avature.net/careers/JobDetail/14096",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-08-02",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 49,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI & Technology Analyst - Rotational Program",
    "company": "Hyper",
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4248567",
@@ -19220,6 +20364,25 @@
    "source": "Simplify list",
    "type": "New grad",
    "posted": "2026-07-29",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 49,
+   "reasons": [
+    "role: ai",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "Data & AI Analyst",
+   "company": "Moab",
+   "url": "https://jobs.ashbyhq.com/moab/8ab10f9b-2a49-409d-8b20-7ecf1ed92ee4/application",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-01",
    "terms": [],
    "sponsorship": "Other",
    "score": 49,
@@ -19340,6 +20503,26 @@
    "reasons": [
     "role: analyst",
     "skills: git, erp",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "Finance & Strategy Analyst, Crypto",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8477964",
+   "locations": [
+    "SF, SEA, NYC, CHI "
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-12-14",
+   "terms": [],
+   "sponsorship": "",
+   "score": 48,
+   "reasons": [
+    "role: analyst",
+    "skills: sql, erp",
     "preferred location"
    ],
    "resume": "Analyst resume"
@@ -19716,6 +20899,26 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Accounts Receivable Analyst",
+   "company": "Stripe",
+   "url": "https://stripe.com/jobs/search?gh_jid=8375966",
+   "locations": [
+    "SEA, NYC"
+   ],
+   "source": "Greenhouse",
+   "type": "Full-time",
+   "posted": "2026-11-18",
+   "terms": [],
+   "sponsorship": "",
+   "score": 48,
+   "reasons": [
+    "role: analyst",
+    "skills: python, sql, erp, workflow, stakeholder",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "R&D Research Data Science Intern",
    "company": "Boston Scientific",
    "url": "https://bostonscientific.eightfold.ai/careers/job/563602813968810",
@@ -19785,6 +20988,26 @@
    "posted": "2026-11-16",
    "terms": [
     "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 48,
+   "reasons": [
+    "role: data science"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Data Science Intern - Science",
+   "company": "ICONIQ Capital",
+   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-16",
+   "terms": [
+    "Summer 2027"
    ],
    "sponsorship": "Other",
    "score": 48,
@@ -19923,6 +21146,26 @@
    "source": "Simplify list",
    "type": "Internship",
    "posted": "2026-11-07",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 48,
+   "reasons": [
+    "role: data scientist"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Data Scientist Intern",
+   "company": "Tinder",
+   "url": "https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff/apply",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-06",
    "terms": [
     "Summer 2027"
    ],
@@ -20270,6 +21513,27 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Software Engineer Intern - Machine Learning",
+   "company": "Affirm",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-02",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 48,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Artificial Intelligence/Machine Learning Co-op",
    "company": "Honeywell",
    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158958",
@@ -20321,6 +21585,27 @@
    "source": "Simplify list",
    "type": "Internship",
    "posted": "2026-09-23",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 48,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Machine Learning Software Engineer Intern - Summer 2027",
+   "company": "Rippling",
+   "url": "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-22",
    "terms": [
     "Summer 2027"
    ],
@@ -20724,6 +22009,27 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Machine Learning Intern",
+   "company": "One Robot",
+   "url": "https://jobs.ashbyhq.com/onerobot/12fc1098-421d-4068-9879-e1737fb91571/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-07-24",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 48,
+   "reasons": [
+    "role: machine learning",
+    "skills: machine learning"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Machine Learning Research Intern",
    "company": "IMC Trading",
    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907430101",
@@ -20822,6 +22128,46 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "Data Analytics Intern - Specialty Pharmacy, Undergraduate",
+   "company": "Centene",
+   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852",
+   "locations": [
+    "Missouri"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-17",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 47,
+   "reasons": [
+    "role: data analytics"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Health Equity Data Analyst Intern - Undergraduate",
+   "company": "Centene",
+   "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592",
+   "locations": [
+    "Missouri"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-17",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 47,
+   "reasons": [
+    "role: data analyst"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "Student Data Analyst",
    "company": "University of Texas at Austin",
    "url": "https://utaustin.wd1.myworkdayjobs.com/utstudent/job/AUSTIN-TX/Student-Data-Analyst_R_00049444",
@@ -20845,6 +22191,24 @@
    "url": "https://integritymarketing.wd1.myworkdayjobs.com/en-US/Integrity/job/Orange-CA/Data-Analyst_JR5177",
    "locations": [
     "Orange, CA"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-17",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 47,
+   "reasons": [
+    "role: data analyst"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "Research Data Analyst",
+   "company": "UCSF",
+   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12360",
+   "locations": [
+    "SF"
    ],
    "source": "Simplify list",
    "type": "New grad",
@@ -21140,6 +22504,25 @@
     "role: data analytics"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "OUTFRONT Media",
+   "url": "https://outfrontmedia.wd1.myworkdayjobs.com/outfrontmedia/job/New-York-NY/Data-Engineer_R-005326",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-02",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 47,
+   "reasons": [
+    "role: data engineer",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
   },
   {
    "title": "Operations Management System Intern - Digital & AI Innovation",
@@ -21511,6 +22894,25 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "Data Analyst - Data",
+   "company": "Tower Research Capital",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8167234",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-09-16",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 47,
+   "reasons": [
+    "role: data analyst",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "Data Analytics Intern - Summer 2027",
    "company": "Genworth Financial",
    "url": "https://gnw.wd1.myworkdayjobs.com/GNW/job/Richmond-Virginia/Data-Analytics-Intern---Summer-2027_REQ-260288-1",
@@ -21543,6 +22945,27 @@
    "source": "Simplify list",
    "type": "Internship",
    "posted": "2026-09-09",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 47,
+   "reasons": [
+    "role: data analytics",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Data Analytics Intern - US Consumer Services",
+   "company": "American Express",
+   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011607",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-01",
    "terms": [
     "Summer 2027"
    ],
@@ -21688,6 +23111,25 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Marketing Analytics - Data Analyst - Analytics Development Program",
+   "company": "Veeva Systems",
+   "url": "https://jobs.lever.co/veeva/28c47d34-3ad6-4485-85a9-686b4239b9ea/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-13",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 47,
+   "reasons": [
+    "role: data analyst",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "AI/ML Software Engineer",
    "company": "iTradeNetwork",
    "url": "https://www.itradenetwork.com/jobs/5290252008?gh_jid=5290252008",
@@ -21741,27 +23183,6 @@
    "reasons": [
     "role: analyst",
     "skills: python, sql, erp, process automation, stakeholder"
-   ],
-   "resume": "Analyst resume"
-  },
-  {
-   "title": "Customer Security Assurance Analyst",
-   "company": "Notion",
-   "url": "https://jobs.ashbyhq.com/notion/1ae1eab7-731f-4cf9-9a7c-adb22dc737c5",
-   "locations": [
-    "Dublin, Ireland",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-15",
-   "terms": [],
-   "sponsorship": "",
-   "score": 46,
-   "reasons": [
-    "role: analyst",
-    "skills: agent",
-    "preferred location"
    ],
    "resume": "Analyst resume"
   },
@@ -21826,27 +23247,6 @@
     "role: artificial intelligence"
    ],
    "resume": "AI Engineer resume"
-  },
-  {
-   "title": "Privacy Operations Analyst",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/6b8c6731-9bf0-4a0a-8e2f-46662f5a5073",
-   "locations": [
-    "Dublin, Ireland",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-11-17",
-   "terms": [],
-   "sponsorship": "",
-   "score": 46,
-   "reasons": [
-    "role: analyst",
-    "skills: llm, evaluation, erp, workflow",
-    "preferred location"
-   ],
-   "resume": "Analyst resume"
   },
   {
    "title": "Account Executive, AI Sales",
@@ -23481,6 +24881,26 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Data Science Intern - Algorithms",
+   "company": "Lyft",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-09-11",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 45,
+   "reasons": [
+    "role: data science"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
    "title": "Data Science Intern 3",
    "company": "Walmart",
    "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/Summer-2027-Intern---Data-Science-III_R-2630030",
@@ -24193,27 +25613,6 @@
    "resume": "Analyst resume"
   },
   {
-   "title": "Risk & Fraud Analyst - Toronto",
-   "company": "Openai",
-   "url": "https://jobs.ashbyhq.com/openai/08ee6514-216d-48f6-bbcc-71952ed783b6",
-   "locations": [
-    "Ontario - Remote",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-12-03",
-   "terms": [],
-   "sponsorship": "",
-   "score": 44,
-   "reasons": [
-    "role: analyst",
-    "skills: git, workflow",
-    "preferred location"
-   ],
-   "resume": "Analyst resume"
-  },
-  {
    "title": "Sales & Operations Planning Analyst",
    "company": "Anduril Industries",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312121007?gh_jid=5312121007",
@@ -24292,6 +25691,27 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Data Engineer Intern",
+   "company": "Octaura",
+   "url": "https://job-boards.greenhouse.io/octaura/jobs/4662934007",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-16",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 44,
+   "reasons": [
+    "role: data engineer",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
    "title": "Technical Operations Analyst, User Safety & Risk Operations",
    "company": "Openai",
    "url": "https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5",
@@ -24322,6 +25742,27 @@
    "source": "Simplify list",
    "type": "Internship",
    "posted": "2026-11-11",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 44,
+   "reasons": [
+    "role: data engineer",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Data Engineer Intern",
+   "company": "Addepar",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910327002",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-10",
    "terms": [
     "Summer 2027"
    ],
@@ -24657,6 +26098,25 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Analyst",
+   "company": "Omnicom Group",
+   "url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Analyst--Weber-Analytics_R18780",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-17",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 43,
+   "reasons": [
+    "role: analyst",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "Data Conversion Analyst",
    "company": "ABC Fitness",
    "url": "https://abcfinancial.wd5.myworkdayjobs.com/abcfinancialservices/job/Remote-United-States/Data-Conversion-Analyst_REQ-1696",
@@ -24730,6 +26190,25 @@
    "score": 43,
    "reasons": [
     "role: business analyst"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "Commercial Analyst",
+   "company": "FanDuel",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=8412171",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-10",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 43,
+   "reasons": [
+    "role: analyst",
+    "preferred location"
    ],
    "resume": "Analyst resume"
   },
@@ -25046,6 +26525,26 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Financial Data Analyst Intern",
+   "company": "Atlassian",
+   "url": "https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-02",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 43,
+   "reasons": [
+    "role: data analyst"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "Data Analyst Intern",
    "company": "Tapestry",
    "url": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
@@ -25357,6 +26856,25 @@
     "role: artificial intelligence"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Business Analyst - Data and Analytics",
+   "company": "Omnicom Group",
+   "url": "https://interpublic.wd5.myworkdayjobs.com/omc/job/New-York-New-York-United-States-of-America/Analyst--Business-Analytics_12235-SL",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-15",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 43,
+   "reasons": [
+    "role: business analyst",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
   },
   {
    "title": "Finance & Strategy Analyst",
@@ -26300,6 +27818,25 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Engineer 1 - Automation and Custom Applications",
+   "company": "Magnite",
+   "url": "https://osv-rubicon.wd5.myworkdayjobs.com/en-US/MagniteCareers/job/New-York---New-York/Engineer-I_R-01440",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-05",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 42,
+   "reasons": [
+    "role: automation",
+    "preferred location"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "AI Developer Intern",
    "company": "Trimble",
    "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/AI-Developer-Intern_R58195",
@@ -26424,6 +27961,24 @@
    "url": "https://nationsbenefits.breezy.hr/p/d667fdca1c59/apply",
    "locations": [
     "Plantation, FL"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-17",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 41,
+   "reasons": [
+    "role: data engineer"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Data Engineer",
+   "company": "Triumph Labs",
+   "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
+   "locations": [
+    "SF"
    ],
    "source": "Simplify list",
    "type": "New grad",
@@ -26688,6 +28243,26 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "Digital Analytics & Reporting Analyst",
+   "company": "Loft",
+   "url": "https://knitwellgroup.wd1.myworkdayjobs.com/US_Corporate_Jobs/job/Times-Square-Tower-ANN-New-York-NY-10036/Digital-Analytics---Reporting-Analyst_R-2041770",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-04",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 41,
+   "reasons": [
+    "role: analyst",
+    "skills: git",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "Data Engineer",
    "company": "FedWriters",
    "url": "https://careers-fedwriters.icims.com/jobs/2536/job?mobile=true&needsRedirect=false",
@@ -26698,6 +28273,27 @@
    "type": "New grad",
    "posted": "2026-10-16",
    "terms": [],
+   "sponsorship": "Other",
+   "score": 41,
+   "reasons": [
+    "role: data engineer",
+    "preferred location"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Data Engineer Intern",
+   "company": "Jain Global",
+   "url": "https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Engineer-Intern_JR100605-1",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-05",
+   "terms": [
+    "Summer 2027"
+   ],
    "sponsorship": "Other",
    "score": 41,
    "reasons": [
@@ -26807,6 +28403,27 @@
    "reasons": [
     "role: data engineer",
     "skills: python, sql, agent, stakeholder"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
+   "title": "Data Engineering Intern",
+   "company": "Jane Street",
+   "url": "https://job-boards.greenhouse.io/janestreet/jobs/8631973002",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-07-14",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 41,
+   "reasons": [
+    "role: data engineer",
+    "preferred location"
    ],
    "resume": "Data Science resume"
   },
@@ -27606,6 +29223,24 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "Business Analyst - Rops",
+   "company": "DaVita",
+   "url": "https://davita.wd1.myworkdayjobs.com/DKC_External/job/09528---Georgia-Remote/Analyst--Business--ROPS-_R0489321",
+   "locations": [
+    "Georgia"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-08",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: business analyst"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "Business Analyst",
    "company": "Axcelis Technologies",
    "url": "https://axcelis.wd1.myworkdayjobs.com/axcelis/job/Beverly-MA/Business-Analyst_12204",
@@ -27620,6 +29255,25 @@
    "score": 39,
    "reasons": [
     "role: business analyst"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "OTC Derivatives Analyst",
+   "company": "S&P Global",
+   "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/New-York-NY/OTC-Derivatives-Analyst_331927-1",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-12-03",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: analyst",
+    "preferred location"
    ],
    "resume": "Analyst resume"
   },
@@ -27840,6 +29494,24 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Part-Time AI Research Evaluator",
+   "company": "Engramme",
+   "url": "https://jobs.ashbyhq.com/engramme/19941069-b865-48ad-a19f-0de38745817f/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-27",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Research Scientist Intern - Audio AI",
    "company": "Meta",
    "url": "https://www.metacareers.com/jobs/1160814043168431",
@@ -27882,6 +29554,26 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "AI Research Intern",
+   "company": "Atlassian",
+   "url": "https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-26",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Associate AI Research & Operations Analyst",
    "company": "Internet Brands",
    "url": "https://jobs.jobvite.com/internetbrands/job/oChZAfwc?nl=1&nl=1&fr=false",
@@ -27898,6 +29590,44 @@
     "role: ai"
    ],
    "resume": "Analyst resume"
+  },
+  {
+   "title": "AI Newsroom Developer Fellow",
+   "company": "Hearst",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466321009",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-26",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Frontier AI & Robotics Intern - Undergraduate",
+   "company": "Amazon",
+   "url": "https://amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-10-23",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
   },
   {
    "title": "Data Engineering Intern - AI & Analytics",
@@ -28040,6 +29770,24 @@
     "role: ai"
    ],
    "resume": "AI Engineer resume"
+  },
+  {
+   "title": "Leadership Development Program Technology Consultant 2",
+   "company": "Allstate",
+   "url": "https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Leadershhip-Development-Program-Technology-Consultant-II_R36314",
+   "locations": [
+    "Illinois"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-21",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: technology consult"
+   ],
+   "resume": "AI consulting resume"
   },
   {
    "title": "Research Scientist Intern - Multimodal Behavioral AI",
@@ -29163,6 +30911,26 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "AI Application Engineer",
+   "company": "Ema",
+   "url": "https://jobs.ashbyhq.com/ema/ab094389-25ec-417b-b646-06969d166d06/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-08-18",
+   "terms": [
+    "N/A"
+   ],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Research Scientist - DPU & AI Infrastructure",
    "company": "ByteDance",
    "url": "https://jobs.bytedance.com/en/position/7673946040656267573/detail",
@@ -29695,6 +31463,24 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "AI Resident",
+   "company": "Ema",
+   "url": "https://jobs.ashbyhq.com/ema/0b289403-c2a2-4544-b244-5e9e042af883/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-08-01",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Associate AI Builder",
    "company": "Artera",
    "url": "https://jobs.lever.co/artera-2/eae88c70-fbf5-4525-890c-d3f9377418b0/apply",
@@ -29787,6 +31573,24 @@
    "resume": "AI Engineer resume"
   },
   {
+   "title": "Software Engineer \u2013 Early Career - AI",
+   "company": "Notion",
+   "url": "https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28/application",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-07-06",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
    "title": "Platform Engineer - AI",
    "company": "True Anomaly",
    "url": "https://job-boards.greenhouse.io/trueanomalyinc/jobs/5166540007",
@@ -29797,6 +31601,42 @@
    "source": "Simplify list",
    "type": "New grad",
    "posted": "2026-06-17",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Content Analyst",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4266638009",
+   "locations": [
+    "Utah"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "AI Content Specialist",
+   "company": "Innodata",
+   "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4266649009",
+   "locations": [
+    "Vermont"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-06-11",
    "terms": [],
    "sponsorship": "Other",
    "score": 39,
@@ -29912,6 +31752,26 @@
    "type": "New grad",
    "posted": "2026-05-16",
    "terms": [],
+   "sponsorship": "Other",
+   "score": 39,
+   "reasons": [
+    "role: ai"
+   ],
+   "resume": "AI Engineer resume"
+  },
+  {
+   "title": "AI Research Fellowship Intern",
+   "company": "DoorDash",
+   "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-04-30",
+   "terms": [
+    "N/A"
+   ],
    "sponsorship": "Other",
    "score": 39,
    "reasons": [
@@ -30342,6 +32202,24 @@
    "resume": "Data Science resume"
   },
   {
+   "title": "Data Engineer 2",
+   "company": "The Home Depot",
+   "url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/GEORGIA---VIRTUAL---GA01/Data-Engineer-II--Remote-_Req200367",
+   "locations": [
+    "Georgia"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-30",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 37,
+   "reasons": [
+    "role: data engineer"
+   ],
+   "resume": "Data Science resume"
+  },
+  {
    "title": "Data Analytics Intern",
    "company": "Molina Healthcare",
    "url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040160",
@@ -30371,6 +32249,24 @@
    "source": "Simplify list",
    "type": "New grad",
    "posted": "2026-10-28",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 37,
+   "reasons": [
+    "role: data analyst"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "Research Data Analyst 1",
+   "company": "UCSF",
+   "url": "https://iazuqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10802",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-10-27",
    "terms": [],
    "sponsorship": "Other",
    "score": 37,
@@ -30918,6 +32814,26 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "Financial Analyst - Corporate Valuation Advisory Services - Complex Securities",
+   "company": "Houlihan Lokey",
+   "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/XMLNAME-2027-Financial-Analyst--Corporate-Valuation-Advisory-Services--Complex-Securities---Multiple-Locations_R3792",
+   "locations": [
+    "LA",
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-24",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 36,
+   "reasons": [
+    "role: analyst",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "Consumer Banking Financial Product Analyst New Grad - Consumer & Community Banking - Financial Product Focused",
    "company": "JP Morgan Chase",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810495",
@@ -30996,6 +32912,25 @@
    "resume": "Analyst resume"
   },
   {
+   "title": "Securities Valuation Analyst - PricingDirect - Securitized Products Group",
+   "company": "JP Morgan Chase",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809457",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "New grad",
+   "posted": "2026-11-16",
+   "terms": [],
+   "sponsorship": "Other",
+   "score": 36,
+   "reasons": [
+    "role: analyst",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
    "title": "2027 Early Career Test & Evaluation Operations Analyst",
    "company": "Anduril Industries",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5296757007?gh_jid=5296757007",
@@ -31011,6 +32946,48 @@
    "reasons": [
     "role: analyst",
     "skills: evaluation, git, stakeholder"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "Index Analyst Intern",
+   "company": "Syntax",
+   "url": "https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe/apply",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-14",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 36,
+   "reasons": [
+    "role: analyst",
+    "preferred location"
+   ],
+   "resume": "Analyst resume"
+  },
+  {
+   "title": "Product Analyst Intern",
+   "company": "Addepar",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8910306002",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-11-13",
+   "terms": [
+    "Summer 2027"
+   ],
+   "sponsorship": "Other",
+   "score": 36,
+   "reasons": [
+    "role: analyst",
+    "preferred location"
    ],
    "resume": "Analyst resume"
   },
@@ -31086,27 +33063,6 @@
    "score": 36,
    "reasons": [
     "role: analyst",
-    "preferred location"
-   ],
-   "resume": "Analyst resume"
-  },
-  {
-   "title": "KYB/AML Analyst, Sweden",
-   "company": "Ramp",
-   "url": "https://jobs.ashbyhq.com/ramp/50770187-f226-468a-823e-fe193287c59f",
-   "locations": [
-    "Stockholm, SWE",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "FullTime",
-   "posted": "2026-10-26",
-   "terms": [],
-   "sponsorship": "",
-   "score": 36,
-   "reasons": [
-    "role: analyst",
-    "skills: workflow",
     "preferred location"
    ],
    "resume": "Analyst resume"
