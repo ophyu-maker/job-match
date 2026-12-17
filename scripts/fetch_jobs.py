@@ -171,10 +171,19 @@ def fetch_ashby(src: dict) -> list[Job]:
     return jobs
 
 
+WORKDAY_DEADLINE = time.time() + 12 * 60  # Workday is slow; never let it hold up the run past this
+
+
+class OutOfTime(Exception):
+    pass
+
+
 def polite(method: str, url: str, **kw) -> requests.Response:
-    """Workday rate-limits bursts (HTTP 429): pause between calls and back off on 429."""
-    for wait in (0, 10, 30, 60):
-        time.sleep(wait or 0.7)
+    """Workday rate-limits bursts (HTTP 429): pause between calls and back off briefly on 429."""
+    for wait in (0, 5, 15):
+        if time.time() > WORKDAY_DEADLINE:
+            raise OutOfTime("Workday time budget used up")
+        time.sleep(wait or 0.5)
         r = requests.request(method, url, headers=HEADERS, timeout=TIMEOUT, **kw)
         if r.status_code != 429:
             r.raise_for_status()
@@ -199,10 +208,10 @@ def fetch_workday(src: dict, terms: list[str], wanted) -> list[Job]:
             if len(page) < 20:
                 break
     jobs = []
-    for p in postings[:30]:
+    for p in postings[:25]:
         try:
             info = polite("GET", api + p["externalPath"]).json().get("jobPostingInfo", {})
-        except (requests.RequestException, ValueError):
+        except (requests.RequestException, ValueError, OutOfTime):
             info = {}
         locs = [info.get("location") or p.get("locationsText", "")] + (info.get("additionalLocations") or [])
         jobs.append(Job(
