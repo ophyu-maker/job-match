@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-19T15:45+00:00",
- "scanned": 17199,
+ "updated": "2026-12-19T20:04+00:00",
+ "scanned": 17186,
  "sponsor_data": "",
  "failed_sources": [
+  "workday:humana: HTTPError",
+  "workday:howard: HTTPError",
   "workday:northeastern: HTTPError"
  ],
  "jobs": [
