@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T17:36+00:00",
- "scanned": 17081,
+ "updated": "2026-12-25T17:31+00:00",
+ "scanned": 17228,
  "sponsor_data": "",
  "failed_sources": [
   "workday:humana: HTTPError",
@@ -1295,6 +1295,37 @@
    "opt_ok": false
   },
   {
+   "title": "Artificial Intelligence Engineering Intern Co-op",
+   "company": "Hendrickson",
+   "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906",
+   "locations": [
+    "Woodridge, IL"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-25",
+   "terms": [
+    "N/A"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 77,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
    "title": "Applied AI Engineer",
    "company": "Lilac Solutions",
    "url": "https://ats.rippling.com/lilac-solutions/jobs/818033be-b363-4a68-ba6a-701dba8b5c56",
@@ -1509,66 +1540,6 @@
     "Asks for 1+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
    "resume": "Data Science resume",
-   "opt_ok": false
-  },
-  {
-   "title": "AI Engineering Co-op",
-   "company": "Skyworks",
-   "url": "https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors",
-   "locations": [
-    "United States"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-17",
-   "terms": [
-    "Summer 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 77,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "AI Engineer New Grad",
-   "company": "Micron Technology",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949",
-   "locations": [
-    "Boise, ID"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-12-17",
-   "terms": [],
-   "work_mode": "",
-   "salary": "",
-   "score": 77,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
    "opt_ok": false
   },
   {
@@ -2125,6 +2096,37 @@
    "opt_ok": false
   },
   {
+   "title": "Manufacturing Science AI/ML Intern",
+   "company": "Takeda",
+   "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740",
+   "locations": [
+    "Round Lake, IL"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-23",
+   "terms": [
+    "Summer 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 75,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
    "title": "IT Data Engineer 1 - AI/LLM",
    "company": "Aflac",
    "url": "https://careers.aflac.com/job/IT-Data-Engineer-I-(AILLM's)-GA-31999/1459299500/?ats=successfactors",
@@ -2280,11 +2282,11 @@
    "opt_ok": false
   },
   {
-   "title": "Edge AI Intern",
-   "company": "Planet Labs",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
+   "title": "AI Engineering Co-op",
+   "company": "Skyworks",
+   "url": "https://careers.skyworksinc.com/job/Woburn-AI-Engineering-SummerFall-Co-Op-MA-01801/1459638700/?ats=successfactors",
    "locations": [
-    "SF"
+    "United States"
    ],
    "source": "Simplify list",
    "type": "Internship",
@@ -2311,18 +2313,16 @@
    "opt_ok": false
   },
   {
-   "title": "Industrial VLM & Knowledge AI Intern",
-   "company": "Hitachi",
-   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118",
+   "title": "AI Engineer New Grad",
+   "company": "Micron Technology",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949",
    "locations": [
-    "Novi, MI"
+    "Boise, ID"
    ],
    "source": "Simplify list",
-   "type": "Internship",
+   "type": "Full-time",
    "posted": "2026-12-17",
-   "terms": [
-    "N/A"
-   ],
+   "terms": [],
    "work_mode": "",
    "salary": "",
    "score": 75,
@@ -2332,7 +2332,7 @@
    "flag_rank": 4,
    "enrollment_check": "",
    "timing": "",
-   "level": "Internship",
+   "level": "Entry-level",
    "met": [],
    "gaps": [],
    "notes": [
@@ -3118,6 +3118,35 @@
    "opt_ok": false
   },
   {
+   "title": "AI Solutions Consultant",
+   "company": "Atlantic Bay Mortgage Group",
+   "url": "https://abmgrp.rec.pro.ukg.net/ATL1013ABMG/JobBoard/011a3f2d-a5cb-41dd-9381-960336b9c020/OpportunityDetail?opportunityId=1d021dde-3802-409e-b5ed-fbecbde9a7a0",
+   "locations": [
+    "Virginia Beach, VA"
+   ],
+   "source": "Simplify list",
+   "type": "Full-time",
+   "posted": "2026-12-25",
+   "terms": [],
+   "work_mode": "",
+   "salary": "",
+   "score": 73,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
    "title": "AI/ML Computational Scientist Intern",
    "company": "Accenture",
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mountain-View-650-Castro-Corp/AI-ML-Computational-Scientist---Advanced-Degree-Intern---NAELFY27_R00382863",
@@ -3173,6 +3202,68 @@
    "salary": "",
    "score": 73,
    "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Edge AI Intern",
+   "company": "Planet Labs",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
+   "locations": [
+    "SF"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-17",
+   "terms": [
+    "Summer 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 73,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Industrial VLM & Knowledge AI Intern",
+   "company": "Hitachi",
+   "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Novi-Michigan-United-States/Industrial-VLM---Knowledge-AI-Intern_R0156118",
+   "locations": [
+    "Novi, MI"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-17",
+   "terms": [
+    "N/A"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 73,
+   "group": "ai",
    "flag": "UNKNOWN",
    "flag_detail": "",
    "flag_rank": 4,
@@ -3450,37 +3541,6 @@
   },
   {
    "title": "AI Intern",
-   "company": "CNX Resources",
-   "url": "https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630",
-   "locations": [
-    "Canonsburg, PA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-07",
-   "terms": [
-    "N/A"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 73,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "AI Intern",
    "company": "McKinstry",
    "url": "https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false",
    "locations": [
@@ -3501,37 +3561,6 @@
    "flag_rank": 4,
    "enrollment_check": "",
    "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
-   "company": "KLA",
-   "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
-   "locations": [
-    "Ann Arbor, MI"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-03",
-   "terms": [
-    "N/A"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 73,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
    "level": "Internship",
    "met": [],
    "gaps": [],
@@ -3682,35 +3711,6 @@
    "enrollment_check": "",
    "timing": "",
    "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "AI/ML Engineer & Applied Researcher - Early Stage Projects",
-   "company": "X Development",
-   "url": "https://x.company/careers/8959513002?gh_jid=8959513002",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-11-24",
-   "terms": [],
-   "work_mode": "",
-   "salary": "",
-   "score": 73,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
    "met": [],
    "gaps": [],
    "notes": [
@@ -4203,77 +4203,6 @@
    "opt_ok": false
   },
   {
-   "title": "Applied AI/ML Research Solutions Intern",
-   "company": "Nokia",
-   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
-   "locations": [
-    "New Providence, NJ"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-17",
-   "terms": [
-    "Summer 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 72,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Risk Discovery Analyst, Agentic Risks",
-   "company": "OpenAI",
-   "url": "https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015",
-   "locations": [
-    "San Francisco",
-    "New York City",
-    "Seattle",
-    "Washington, DC",
-    "Remote"
-   ],
-   "source": "Ashby",
-   "type": "Full-time",
-   "posted": "2026-12-03",
-   "terms": [],
-   "work_mode": "Hybrid",
-   "salary": "$198K – $320K • Offers Equity",
-   "score": 72,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Mid-level: check requirements",
-   "met": [
-    "python",
-    "sql",
-    "ai agents",
-    "statistics",
-    "testing",
-    "stakeholder management"
-   ],
-   "gaps": [],
-   "notes": [
-    "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
    "title": "Researcher, Safety Training Evals",
    "company": "OpenAI",
    "url": "https://jobs.ashbyhq.com/openai/99d92063-fe22-45ba-a5a1-1cca05b9ab88",
@@ -4598,15 +4527,50 @@
    "opt_ok": false
   },
   {
-   "title": "Machine Learning Scientist - Frontier Research, AI for Drug Discovery",
-   "company": "Genentech",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458",
+   "title": "Research Intern - Machine Learning for Power Systems",
+   "company": "Siemens",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
    "locations": [
-    "NYC"
+    "Remote in USA"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-25",
+   "terms": [
+    "Spring 2027"
+   ],
+   "work_mode": "Remote",
+   "salary": "",
+   "score": 71,
+   "group": "ml",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Software Development Engineer - Machine Learning/Automated Reasoning",
+   "company": "Amazon",
+   "url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "locations": [
+    "Seattle, WA",
+    "Arlington County, Arlington, VA",
+    "NYC",
+    "Bellevue, WA",
+    "Sunnyvale, CA"
    ],
    "source": "Simplify list",
    "type": "Full-time",
-   "posted": "2026-12-17",
+   "posted": "2026-12-24",
    "terms": [],
    "work_mode": "",
    "salary": "",
@@ -4623,7 +4587,7 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume",
+   "resume": "Data Science / ML resume",
    "opt_ok": false
   },
   {
@@ -4640,6 +4604,37 @@
     "Spring 2027"
    ],
    "work_mode": "Remote",
+   "salary": "",
+   "score": 71,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and",
+   "company": "KLA",
+   "url": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
+   "locations": [
+    "Ann Arbor, MI"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-03",
+   "terms": [
+    "N/A"
+   ],
+   "work_mode": "",
    "salary": "",
    "score": 71,
    "group": "ai",
@@ -4814,22 +4809,21 @@
    "opt_ok": false
   },
   {
-   "title": "AI Intern",
-   "company": "Camping World",
-   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088",
+   "title": "Applied AI/ML Research Solutions Intern",
+   "company": "Nokia",
+   "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941",
    "locations": [
-    "Chicago, IL",
-    "Lincolnshire, IL"
+    "New Providence, NJ"
    ],
    "source": "Simplify list",
    "type": "Internship",
-   "posted": "2026-11-24",
+   "posted": "2026-12-17",
    "terms": [
     "Summer 2027"
    ],
    "work_mode": "",
    "salary": "",
-   "score": 71,
+   "score": 70,
    "group": "ai",
    "flag": "UNKNOWN",
    "flag_detail": "",
@@ -5221,102 +5215,14 @@
    "opt_ok": false
   },
   {
-   "title": "Machine Learning Intern",
-   "company": "Life Time",
-   "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181",
+   "title": "Risk Discovery Analyst, Agentic Risks",
+   "company": "OpenAI",
+   "url": "https://jobs.ashbyhq.com/openai/1c0ae0f8-2d2f-4a1d-8934-2925601e5015",
    "locations": [
-    "United States"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-03",
-   "terms": [
-    "N/A"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 70,
-   "group": "ml",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "Data Science / ML resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Machine Learning Engineer",
-   "company": "PayPal",
-   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-12-03",
-   "terms": [],
-   "work_mode": "",
-   "salary": "",
-   "score": 70,
-   "group": "ml",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "Data Science / ML resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Machine Learning Engineer - Machine Learning Engineering",
-   "company": "PayPal",
-   "url": "https://paypal.eightfold.ai/careers/job/274923791064",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-12-03",
-   "terms": [],
-   "work_mode": "",
-   "salary": "",
-   "score": 70,
-   "group": "ml",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "Data Science / ML resume",
-   "opt_ok": false
-  },
-  {
-   "title": "AI Deployment Strategist ",
-   "company": "Snowflake",
-   "url": "https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77",
-   "locations": [
-    "US-CA-Menlo Park",
-    "US-NY-New York",
-    "US-WA-Bellevue",
+    "San Francisco",
+    "New York City",
+    "Seattle",
+    "Washington, DC",
     "Remote"
    ],
    "source": "Ashby",
@@ -5324,20 +5230,27 @@
    "posted": "2026-12-03",
    "terms": [],
    "work_mode": "Hybrid",
-   "salary": "$124K – $178.2K",
+   "salary": "$198K – $320K • Offers Equity",
    "score": 70,
-   "group": "other",
+   "group": "ai",
    "flag": "UNKNOWN",
    "flag_detail": "",
    "flag_rank": 4,
    "enrollment_check": "",
    "timing": "",
-   "level": "Level not stated",
+   "level": "Mid-level: check requirements",
    "met": [
+    "python",
+    "sql",
+    "ai agents",
+    "statistics",
+    "testing",
     "stakeholder management"
    ],
    "gaps": [],
-   "notes": [],
+   "notes": [
+    "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
+   ],
    "resume": "AI Engineer resume",
    "opt_ok": false
   },
@@ -5451,6 +5364,35 @@
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
    "resume": "Data Science / ML resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Machine Learning Scientist - Frontier Research, AI for Drug Discovery",
+   "company": "Genentech",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Full-time",
+   "posted": "2026-12-17",
+   "terms": [],
+   "work_mode": "",
+   "salary": "",
+   "score": 69,
+   "group": "ml",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
    "opt_ok": false
   },
   {
@@ -5735,159 +5677,6 @@
    "opt_ok": false
   },
   {
-   "title": "AI/ML Resident - Human Centered Machine Learning",
-   "company": "Apple",
-   "url": "https://jobs.apple.com/en-us/details/200700397",
-   "locations": [
-    "Pittsburgh, PA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-17",
-   "terms": [
-    "Summer 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 68,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "AI/ML Resident - Machine Intelligence Neural Design",
-   "company": "Apple",
-   "url": "https://jobs.apple.com/en-us/details/200700015",
-   "locations": [
-    "Cupertino, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-17",
-   "terms": [
-    "Summer 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 68,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "AI/ML Resident - Multimodal Intelligence",
-   "company": "Apple",
-   "url": "https://jobs.apple.com/en-us/details/200700448",
-   "locations": [
-    "Cupertino, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-17",
-   "terms": [
-    "Summer 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 68,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "AI/ML Resident - Machine Learning Research",
-   "company": "Apple",
-   "url": "https://jobs.apple.com/en-us/details/200700410",
-   "locations": [
-    "SF"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-12-17",
-   "terms": [],
-   "work_mode": "",
-   "salary": "",
-   "score": 68,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
-   "company": "Genentech",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185",
-   "locations": [
-    "South SF"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-11",
-   "terms": [
-    "Summer 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 68,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
    "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
    "company": "Microsoft",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
@@ -5948,6 +5737,127 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Machine Learning Intern",
+   "company": "Life Time",
+   "url": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/AI-Software-Engineer---Internship_R-178181",
+   "locations": [
+    "United States"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-03",
+   "terms": [
+    "N/A"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 68,
+   "group": "ml",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Machine Learning Engineer",
+   "company": "PayPal",
+   "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer_R0139483",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "source": "Simplify list",
+   "type": "Full-time",
+   "posted": "2026-12-03",
+   "terms": [],
+   "work_mode": "",
+   "salary": "",
+   "score": 68,
+   "group": "ml",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Machine Learning Engineer - Machine Learning Engineering",
+   "company": "PayPal",
+   "url": "https://paypal.eightfold.ai/careers/job/274923791064",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "source": "Simplify list",
+   "type": "Full-time",
+   "posted": "2026-12-03",
+   "terms": [],
+   "work_mode": "",
+   "salary": "",
+   "score": 68,
+   "group": "ml",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
+  },
+  {
+   "title": "AI Deployment Strategist ",
+   "company": "Snowflake",
+   "url": "https://jobs.ashbyhq.com/snowflake/1ffb26ad-9459-4eef-bf85-944abe55ee77",
+   "locations": [
+    "US-CA-Menlo Park",
+    "US-NY-New York",
+    "US-WA-Bellevue",
+    "Remote"
+   ],
+   "source": "Ashby",
+   "type": "Full-time",
+   "posted": "2026-12-03",
+   "terms": [],
+   "work_mode": "Hybrid",
+   "salary": "$124K – $178.2K",
+   "score": 68,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Level not stated",
+   "met": [
+    "stakeholder management"
+   ],
+   "gaps": [],
+   "notes": [],
    "resume": "AI Engineer resume",
    "opt_ok": false
   },
@@ -6625,37 +6535,6 @@
    "opt_ok": false
   },
   {
-   "title": "Artificial Intelligence and Complex Systems Intern",
-   "company": "Johns Hopkins Applied Physics Laboratory",
-   "url": "https://careers.jhuapl.edu/jobs/60935?icims=1&lang=en-us",
-   "locations": [
-    "Laurel, MD"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-24",
-   "terms": [
-    "Summer 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 67,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
    "title": "Full-Stack Software Engineer, (Forward Deployed), GPS",
    "company": "Scale AI",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4751645005",
@@ -7151,6 +7030,99 @@
    "opt_ok": false
   },
   {
+   "title": "Artificial Intelligence Co-op",
+   "company": "American Trim",
+   "url": "https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d",
+   "locations": [
+    "Sidney, OH"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-25",
+   "terms": [
+    "N/A"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 66,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Machine Learning Co-op",
+   "company": "Hendrickson",
+   "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106",
+   "locations": [
+    "Canton, OH"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-25",
+   "terms": [
+    "Summer 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 66,
+   "group": "ml",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Machine Learning Co-op - Spring 2027",
+   "company": "Hendrickson",
+   "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001226973406",
+   "locations": [
+    "Canton, OH"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-25",
+   "terms": [
+    "Spring 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 66,
+   "group": "ml",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
+  },
+  {
    "title": "Research Intern - Agentic Browser Research Engineer",
    "company": "Samsung Research America",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
@@ -7370,11 +7342,11 @@
    "opt_ok": false
   },
   {
-   "title": "Machine Learning Software Engineer Intern - Information Security",
-   "company": "Tesla",
-   "url": "https://www.tesla.com/careers/search/job/293242",
+   "title": "AI/ML Resident - Human Centered Machine Learning",
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/details/200700397",
    "locations": [
-    "Bellevue, WA"
+    "Pittsburgh, PA"
    ],
    "source": "Simplify list",
    "type": "Internship",
@@ -7385,7 +7357,7 @@
    "work_mode": "",
    "salary": "",
    "score": 66,
-   "group": "ml",
+   "group": "other",
    "flag": "UNKNOWN",
    "flag_detail": "",
    "flag_rank": 4,
@@ -7397,15 +7369,77 @@
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "Data Science / ML resume",
+   "resume": "AI Engineer resume",
    "opt_ok": false
   },
   {
-   "title": "AI and Machine Learning Resident - Siri Speech",
+   "title": "AI/ML Resident - Machine Intelligence Neural Design",
    "company": "Apple",
-   "url": "https://jobs.apple.com/en-us/details/200700430",
+   "url": "https://jobs.apple.com/en-us/details/200700015",
    "locations": [
     "Cupertino, CA"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-17",
+   "terms": [
+    "Summer 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 66,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "AI/ML Resident - Multimodal Intelligence",
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/details/200700448",
+   "locations": [
+    "Cupertino, CA"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-17",
+   "terms": [
+    "Summer 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 66,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "AI/ML Resident - Machine Learning Research",
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/details/200700410",
+   "locations": [
+    "SF"
    ],
    "source": "Simplify list",
    "type": "Full-time",
@@ -7414,7 +7448,7 @@
    "work_mode": "",
    "salary": "",
    "score": 66,
-   "group": "ml",
+   "group": "other",
    "flag": "UNKNOWN",
    "flag_detail": "",
    "flag_rank": 4,
@@ -7743,6 +7777,40 @@
    "opt_ok": false
   },
   {
+   "title": "AI Software Engineer Intern",
+   "company": "IBM",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214",
+   "locations": [
+    "San Jose, CA",
+    "Durham, NC",
+    "NYC",
+    "Poughkeepsie, NY"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-25",
+   "terms": [
+    "Summer 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 64,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
    "title": "AI Deployment Analyst Intern",
    "company": "Silna Health",
    "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
@@ -7837,109 +7905,51 @@
    "opt_ok": false
   },
   {
-   "title": "Software Engineer Intern - AI Foundry & Digital Growth",
-   "company": "Prophet",
-   "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
+   "title": "Machine Learning Software Engineer Intern - Information Security",
+   "company": "Tesla",
+   "url": "https://www.tesla.com/careers/search/job/293242",
    "locations": [
-    "NYC"
+    "Bellevue, WA"
    ],
    "source": "Simplify list",
    "type": "Internship",
    "posted": "2026-12-17",
    "terms": [
-    "N/A"
+    "Summer 2027"
    ],
    "work_mode": "",
    "salary": "",
    "score": 64,
-   "group": "other",
+   "group": "ml",
    "flag": "UNKNOWN",
    "flag_detail": "",
    "flag_rank": 4,
    "enrollment_check": "",
-   "timing": "",
+   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
    "level": "Internship",
    "met": [],
    "gaps": [],
    "notes": [
     "Feed has no description: open the posting to check requirements"
    ],
-   "resume": "AI Engineer resume",
+   "resume": "Data Science / ML resume",
    "opt_ok": false
   },
   {
-   "title": "AI Field Developer",
-   "company": "WhiteMatter",
-   "url": "https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae",
+   "title": "AI and Machine Learning Resident - Siri Speech",
+   "company": "Apple",
+   "url": "https://jobs.apple.com/en-us/details/200700430",
    "locations": [
-    "Remote in USA"
+    "Cupertino, CA"
    ],
    "source": "Simplify list",
    "type": "Full-time",
    "posted": "2026-12-17",
    "terms": [],
-   "work_mode": "Remote",
+   "work_mode": "",
    "salary": "",
    "score": 64,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Generalist AI Trainer - Visual Evaluator",
-   "company": "Weekday AI",
-   "url": "https://apply.workable.com/weekday-1/j/B479FCC76D/apply",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-12-17",
-   "terms": [],
-   "work_mode": "Remote",
-   "salary": "",
-   "score": 64,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Associate AI Software Engineer",
-   "company": "Evio",
-   "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
-   "locations": [
-    "Remote in USA"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-12-17",
-   "terms": [],
-   "work_mode": "Remote",
-   "salary": "",
-   "score": 64,
-   "group": "other",
+   "group": "ml",
    "flag": "UNKNOWN",
    "flag_detail": "",
    "flag_rank": 4,
@@ -8485,6 +8495,124 @@
    "gaps": [],
    "notes": [
     "Asks for 5+ years: your graduate AI/ML projects and enterprise IT years may count"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Software Engineer Intern - AI Foundry & Digital Growth",
+   "company": "Prophet",
+   "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-17",
+   "terms": [
+    "N/A"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 62,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "AI Field Developer",
+   "company": "WhiteMatter",
+   "url": "https://ats.rippling.com/quilr-inc/jobs/86a88386-f1a3-4179-b408-08a9bf6148ae",
+   "locations": [
+    "Remote in USA"
+   ],
+   "source": "Simplify list",
+   "type": "Full-time",
+   "posted": "2026-12-17",
+   "terms": [],
+   "work_mode": "Remote",
+   "salary": "",
+   "score": 62,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Generalist AI Trainer - Visual Evaluator",
+   "company": "Weekday AI",
+   "url": "https://apply.workable.com/weekday-1/j/B479FCC76D/apply",
+   "locations": [
+    "Remote in USA"
+   ],
+   "source": "Simplify list",
+   "type": "Full-time",
+   "posted": "2026-12-17",
+   "terms": [],
+   "work_mode": "Remote",
+   "salary": "",
+   "score": 62,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Associate AI Software Engineer",
+   "company": "Evio",
+   "url": "https://job-boards.greenhouse.io/evio/jobs/4765515005",
+   "locations": [
+    "Remote in USA"
+   ],
+   "source": "Simplify list",
+   "type": "Full-time",
+   "posted": "2026-12-17",
+   "terms": [],
+   "work_mode": "Remote",
+   "salary": "",
+   "score": 62,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
    ],
    "resume": "AI Engineer resume",
    "opt_ok": false
@@ -9059,66 +9187,6 @@
    "opt_ok": false
   },
   {
-   "title": "Associate Commercial Data Scientist Intern",
-   "company": "Alexander Group",
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/2165194",
-   "locations": [
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-03",
-   "terms": [
-    "N/A"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 62,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "Data Science resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Engineer Data Science",
-   "company": "Oshkosh",
-   "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Engineer---Data-Science_R50362",
-   "locations": [
-    "Hagerstown, MD"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-12-03",
-   "terms": [],
-   "work_mode": "",
-   "salary": "",
-   "score": 62,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "Data Science resume",
-   "opt_ok": false
-  },
-  {
    "title": "Machine Learning for Molecule Design Intern",
    "company": "Calico Labs",
    "url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
@@ -9298,37 +9366,6 @@
    "flag_rank": 4,
    "enrollment_check": "",
    "timing": "",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "Data Science / ML resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
-   "company": "General Dynamics Information Technology",
-   "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023",
-   "locations": [
-    "Bossier City, LA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-24",
-   "terms": [
-    "Summer 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 62,
-   "group": "other",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
    "level": "Internship",
    "met": [],
    "gaps": [],
