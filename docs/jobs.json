@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T16:47+00:00",
- "scanned": 17939,
+ "updated": "2026-12-26T20:41+00:00",
+ "scanned": 17972,
  "sponsor_data": "",
  "failed_sources": [
   "workday:humana: HTTPError",
@@ -2162,6 +2162,37 @@
    "url": "https://merl.clearcompany.com/careers/jobs/8850695f-c510-e592-9f89-88dc9896f798/apply",
    "locations": [
     "Cambridge, MA"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-26",
+   "terms": [
+    "N/A"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 75,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Data Analytics AI Intern",
+   "company": "Air Transport Services Group",
+   "url": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685",
+   "locations": [
+    "Wilmington, OH"
    ],
    "source": "Simplify list",
    "type": "Internship",
