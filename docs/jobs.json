@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T20:41+00:00",
- "scanned": 17972,
+ "updated": "2026-12-27T17:18+00:00",
+ "scanned": 18030,
  "sponsor_data": "",
  "failed_sources": [
   "workday:humana: HTTPError",
@@ -346,35 +346,6 @@
    "opt_ok": false
   },
   {
-   "title": "AI Engineer Associate",
-   "company": "General Dynamics Information Technology",
-   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
-   "locations": [
-    "Falls Church, VA"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-12-19",
-   "terms": [],
-   "work_mode": "",
-   "salary": "",
-   "score": 82,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
    "title": "Machine Learning Engineer, Core Experimentation",
    "company": "OpenAI",
    "url": "https://jobs.ashbyhq.com/openai/9d4d2727-27f3-4a63-857c-a96466130645",
@@ -711,6 +682,35 @@
    "enrollment_check": "",
    "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
    "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "AI Engineer Associate",
+   "company": "General Dynamics Information Technology",
+   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1",
+   "locations": [
+    "Falls Church, VA"
+   ],
+   "source": "Simplify list",
+   "type": "Full-time",
+   "posted": "2026-12-19",
+   "terms": [],
+   "work_mode": "",
+   "salary": "",
+   "score": 80,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
    "met": [],
    "gaps": [],
    "notes": [
@@ -1327,6 +1327,35 @@
    "opt_ok": false
   },
   {
+   "title": "Junior AI Engineer",
+   "company": "OpenBots",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d08d19fedb018d6c4443033b30&id=8a7887a8a1f5f44e01a2079a7ebc0454",
+   "locations": [
+    "Sunrise, FL"
+   ],
+   "source": "Simplify list",
+   "type": "Full-time",
+   "posted": "2026-12-27",
+   "terms": [],
+   "work_mode": "",
+   "salary": "",
+   "score": 77,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Entry-level",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
    "title": "Student-Applied AI Engineer Co-op - Group",
    "company": "MIT Lincoln Laboratory",
    "url": "https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors",
@@ -1858,37 +1887,6 @@
    ],
    "notes": [],
    "resume": "Forward-deployed / FDSE resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Machine Learning Engineer Intern",
-   "company": "Seven Research",
-   "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
-   "locations": [
-    "NYC"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-05",
-   "terms": [
-    "Summer 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 76,
-   "group": "ml",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "Data Science / ML resume",
    "opt_ok": false
   },
   {
@@ -2487,38 +2485,6 @@
    "flag_rank": 4,
    "enrollment_check": "",
    "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Physical Systems & AI Intern - Austin",
-   "company": "Exowatt",
-   "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply",
-   "locations": [
-    "Austin, TX",
-    "Miami, FL"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-12-19",
-   "terms": [
-    "Spring 2027"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 75,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
    "level": "Internship",
    "met": [],
    "gaps": [],
@@ -3221,6 +3187,37 @@
   },
   {
    "title": "Machine Learning Engineer Intern",
+   "company": "Seven Research",
+   "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-05",
+   "terms": [
+    "Summer 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 74,
+   "group": "ml",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "Data Science / ML resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Machine Learning Engineer Intern",
    "company": "Netflix",
    "url": "https://explore.jobs.netflix.net/careers/job/790319819644",
    "locations": [
@@ -3381,6 +3378,38 @@
    "enrollment_check": "",
    "timing": "",
    "level": "Entry-level",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Physical Systems & AI Intern - Austin",
+   "company": "Exowatt",
+   "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply",
+   "locations": [
+    "Austin, TX",
+    "Miami, FL"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-19",
+   "terms": [
+    "Spring 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 73,
+   "group": "ai",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
    "met": [],
    "gaps": [],
    "notes": [
@@ -3986,35 +4015,6 @@
    "opt_ok": false
   },
   {
-   "title": "AI Engineer New Grad - AI/ML and Agent Harnessing",
-   "company": "Scout AI",
-   "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "source": "Simplify list",
-   "type": "Full-time",
-   "posted": "2026-11-26",
-   "terms": [],
-   "work_mode": "",
-   "salary": "",
-   "score": 73,
-   "group": "ai",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Entry-level",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "AI Engineer resume",
-   "opt_ok": false
-  },
-  {
    "title": "AI Labs Rotational Fellowship, Emerging Talent",
    "company": "Salesforce",
    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1",
@@ -4254,6 +4254,37 @@
     "Feed has no description: open the posting to check requirements"
    ],
    "resume": "Data Science / ML resume",
+   "opt_ok": false
+  },
+  {
+   "title": "Data Science and AI/Machine Learning Intern",
+   "company": "Fishbeck",
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421",
+   "locations": [
+    "Grand Rapids, MI"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-26",
+   "terms": [
+    "N/A"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 72,
+   "group": "ml",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "Data Science resume",
    "opt_ok": false
   },
   {
@@ -8532,6 +8563,37 @@
    "opt_ok": false
   },
   {
+   "title": "Conversational AI & Member Experience Intern",
+   "company": "CLEAR",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+   "locations": [
+    "NYC"
+   ],
+   "source": "Simplify list",
+   "type": "Internship",
+   "posted": "2026-12-27",
+   "terms": [
+    "Summer 2027"
+   ],
+   "work_mode": "",
+   "salary": "",
+   "score": 64,
+   "group": "other",
+   "flag": "UNKNOWN",
+   "flag_detail": "",
+   "flag_rank": 4,
+   "enrollment_check": "",
+   "timing": "Runs after your 2027 graduation: check it accepts post-completion OPT, not CPT",
+   "level": "Internship",
+   "met": [],
+   "gaps": [],
+   "notes": [
+    "Feed has no description: open the posting to check requirements"
+   ],
+   "resume": "AI Engineer resume",
+   "opt_ok": false
+  },
+  {
    "title": "Engineering Intern - AI Software",
    "company": "Hubbell",
    "url": "https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors",
@@ -10126,37 +10188,6 @@
     "Asks for 3+ years: your graduate AI/ML projects and enterprise IT years may count"
    ],
    "resume": "Forward-deployed / FDSE resume",
-   "opt_ok": false
-  },
-  {
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "company": "Microsoft",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "source": "Simplify list",
-   "type": "Internship",
-   "posted": "2026-11-26",
-   "terms": [
-    "N/A"
-   ],
-   "work_mode": "",
-   "salary": "",
-   "score": 62,
-   "group": "ml",
-   "flag": "UNKNOWN",
-   "flag_detail": "",
-   "flag_rank": 4,
-   "enrollment_check": "",
-   "timing": "",
-   "level": "Internship",
-   "met": [],
-   "gaps": [],
-   "notes": [
-    "Feed has no description: open the posting to check requirements"
-   ],
-   "resume": "Data Science / ML resume",
    "opt_ok": false
   },
   {
